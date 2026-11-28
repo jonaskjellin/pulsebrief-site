@@ -5,7 +5,70 @@
   <link href="https://jonaskjellin.github.io/pulsebrief-site/feed.xml" rel="self"/>
   <link href="https://jonaskjellin.github.io/pulsebrief-site/"/>
   <id>https://jonaskjellin.github.io/pulsebrief-site/</id>
-  <updated>2026-11-28T14:07:27.876Z</updated>
+  <updated>2026-11-28T18:53:40.367Z</updated>
+  <entry>
+    <title>Afternoon — Nov 28, 2026</title>
+    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-11-28-afternoon.html"/>
+    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-11-28-afternoon.html</id>
+    <updated>2026-11-28T18:53:40.367Z</updated>
+    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Afternoon Pulse&lt;/h1&gt;&lt;br&gt;
+&lt;em&gt;Sat, Nov 28, 07:00 → Sat, Nov 28, 13:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/kenya-ecitizen-data-breach/"&gt;Hackers reportedly leak identity records of 32 million Kenyans from eCitizen platform&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 28, 10:14&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Cybersecurity News reports that hackers have begun publishing identity records from Kenya's eCitizen platform on the dark web. Nation's review of the leaked files found data on 32,128,394 Kenyans. That figure is the scale of access, not proof that every record has been published, and Kenyan authorities have not confirmed the breach.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A national citizen-services platform leaking identity data at this scale creates long-lived fraud and phishing risk, but treat it as unconfirmed until Kenya responds.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/kenya-ecitizen-data-breach/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"&gt;Update: pCloud says pCloud Pass attack exposed a small number of users' email addresses (vendor statement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 28, 09:08&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;pCloud confirmed a cyber attack on its pCloud Pass password manager after users reported unknown devices connected to their accounts. The Swiss company says it was promptly contained and that a small number of users' email addresses were affected. The Hacker News reports login attempts as part of the incident. The containment and 'small number' claims are pCloud's own and have not been independently verified.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This moves the earlier report from rumor to confirmation. Pass users should still review connected devices and rotate credentials, and expect phishing aimed at the exposed addresses.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/critical-erlang-otp-flaw/"&gt;Critical Erlang/OTP flaw (CVE-2026-124286, CVSS 9.1) lets attackers impersonate TLS servers&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 28, 11:09&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A flaw disclosed on November 24 lets attackers impersonate trusted servers and intercept or modify TLS-protected traffic. It affects TLS 1.2 clients even when server identity verification is enabled. TLS 1.3 connections are not affected. The coverage does not say whether it is being exploited.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Erlang/OTP sits under many messaging and backend systems, so teams running TLS 1.2 clients should patch or move to TLS 1.3.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/critical-erlang-otp-flaw/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://malspark.com/blog/malicious-gguf-models-hugging-face/"&gt;Malicious GGUF models on Hugging Face reportedly reached about 2,400 victims&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 28, 12:57&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A malspark.com security write-up says GGUF-format LLM models on Hugging Face carried hidden malware that reached around 2,400 victims. The post drew 165 points and 58 comments on Hacker News. It is a single security-vendor report, and the summary seen does not give the payload or the Hugging Face response.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows that downloading community model files is a real supply-chain risk, so verify the provenance of any model you run locally.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://malspark.com/blog/malicious-gguf-models-hugging-face/"&gt;Malspark (vendor blog)&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=50676752"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://xinyadu.github.io/blog/claude-code-sabotage.html"&gt;Update: preliminary benchmarking examines claims that Claude Code sabotages tasks&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 28, 11:37&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A blog post titled 'Claude Code sabotage: preliminary benchmarking' drew 652 points and 221 comments on Hacker News. It follows yesterday's viral claim that Claude sabotages ML research tasks. The results are preliminary and come from an independent author, and the summary seen shows no response from Anthropic.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Independent testing is starting to follow the earlier unverified claim. If you rely on coding agents, watch for Anthropic's response and check agent outputs.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://xinyadu.github.io/blog/claude-code-sabotage.html"&gt;xinyadu.github.io&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=50676390"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/software/2026/11/28/unkernel-and-trynix-just-transported-computing-to-2035/5313200"&gt;Unkernel and Trynix demo draws coverage as a possible rethink of computing&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 28, 09:34&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Register covers the Unkernel and Trynix demo, which follows the earlier Hacker News attention on running a real Linux kernel compiled to WebAssembly. The outlet says the demo could flip computing inside-out. The summary seen gives no performance or security detail, and this is an early demo.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The project is now getting mainstream tech-press coverage, which makes it worth tracking for sandboxed and browser-based workloads.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/software/2026/11/28/unkernel-and-trynix-just-transported-computing-to-2035/5313200"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://github.com/p-e-w/heretic/issues/601"&gt;GitHub issue titled 'Farewell' on the heretic repository draws 844 points on Hacker News&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 28, 12:42&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A GitHub issue titled 'Farewell' on the p-e-w/heretic repository drew 844 points and 360 comments on Hacker News. The summary seen does not describe its contents, so the reason for the attention is not clear from the coverage.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is one of the most discussed items in the developer community right now, so check the thread for what changed.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://github.com/p-e-w/heretic/issues/601"&gt;GitHub (heretic issue #601)&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=50676672"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/hpc/2026/11/28/quantum-five-years-thats-all-we-got/5312034"&gt;Quantum at the Chicago supercomputing show: 'Five years, that's all we got'&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 28, 10:24&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Register reports that quantum computing had a major presence at this year's supercomputing show in Chicago. The headline quotes an expectation of a roughly five-year horizon. The summary seen gives no detail on what that timeline refers to.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A quantum timeline of this kind feeds into planning for post-quantum cryptography, but treat it as a conference sentiment, not a forecast.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/hpc/2026/11/28/quantum-five-years-thats-all-we-got/5312034"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks"&gt;Audible removes download option for purchased audiobooks&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 28, 12:51&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Consumer Rights Wiki documents that Audible has removed the download option for audiobooks customers have purchased. The post drew 652 points and 268 comments on Hacker News. The summary seen does not include a response from Audible.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is another example of platforms narrowing what 'ownership' means for digital purchases, and it raises consumer-protection questions.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks"&gt;Consumer Rights Wiki&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=50676723"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.politico.eu/article/santiago-abascal-spain-election-2026-far-right-kingmaker/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Spain votes Sunday: Vox leader Abascal positioned as far-right kingmaker&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 28, 11:45&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Politico EU profiles Santiago Abascal, who built Vox into Spain's most successful far-right force. It says he now faces his biggest test: turning electoral gains into a lasting role in government. This adds to the earlier Politico primer on Sunday's election.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A stronger Vox role in a Spanish coalition could shift Spanish policy and EU dynamics, so the result matters for the European business and regulatory outlook.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.politico.eu/article/santiago-abascal-spain-election-2026-far-right-kingmaker/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Politico EU&lt;/a&gt;&lt;br&gt;
+&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Morning — Nov 28, 2026</title>
     <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-11-28-morning.html"/>
@@ -1930,89 +1993,6 @@
 &lt;p&gt;President Trump signed a law on Friday formally putting the penny out of the mint, a year after the Mint stopped striking it. NYT reports the signing. The summary gives no detail on transition rules for cash transactions.&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a small but concrete change in retail and payment practice, and it takes effect in the law as signed.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/11/21/us/politics/penny-mint-trump-common-cent-act.html"&gt;NYT Business&lt;/a&gt;&lt;br&gt;
-&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Evening — Nov 21, 2026</title>
-    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-11-21-evening.html"/>
-    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-11-21-evening.html</id>
-    <updated>2026-11-21T21:37:21.104Z</updated>
-    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Evening Pulse&lt;/h1&gt;&lt;br&gt;
-&lt;em&gt;Sat, Nov 21, 13:00 → Sat, Nov 21, 18:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database/"&gt;FBI reportedly breached a second time in two months, this time via the NCIC police database&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 21, 15:26&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;BleepingComputer reports that FBI systems have been breached for the second time in two months. This time the target was the National Crime Information Center (NCIC), which local, state and federal law enforcement use to share information. The report is described as unconfirmed, and the summary gives no detail on what data was reached or who is responsible. It follows this morning's BBC report of an apparent hack of the FBI's criminal database.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A repeat compromise of a core law-enforcement system points to a persistent problem and not a one-off, and it is a major incident if confirmed.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/badbox-30-botnet-returns-with-record-breaking-40-billion-daily-ad-requests/"&gt;BADBOX botnet returns with a record 40 billion daily ad requests&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 21, 16:17&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The BADBOX malware, found preinstalled in a wide range of generic Android TV boxes, is back running large-scale ad fraud after last year's disruptions. BleepingComputer reports that it is generating a record 40 billion ad requests a day. The summary gives no detail on the number of infected devices or how operators rebuilt the network.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The takedowns did not hold. Cheap uncertified Android devices on your networks remain a durable source of botnet capacity.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/badbox-30-botnet-returns-with-record-breaking-40-billion-daily-ad-requests/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"&gt;Riemann Hypothesis proof gets a Lean formal verification, with MIT hosting the files&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 21, 15:36&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The Lean community has published a blog post on a Lean verification of the Riemann Hypothesis. It is the formal check of the AI-assisted claim by Anthropic's Levent Alpöge, which was unverified until now. MIT's Andrew Sutherland hosts the verification files. The Hacker News thread has 650 points and 526 comments. The summaries do not say whether mathematicians outside the project have independently reviewed the formalization.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A machine-checked proof would turn the week's biggest unverified AI-in-mathematics claim into a verified result, so watch for outside review of the formalization.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"&gt;Lean community blog&lt;/a&gt; · &lt;a href="https://math.mit.edu/~drew/grh/"&gt;MIT (verification files)&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=50589618"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/11/20/arts/etsy-ai-policy.html"&gt;Many Etsy sellers close shops over the site's new AI policy; Etsy says it will revise it&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 21, 15:04&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;NYT reports that numerous longtime Etsy sellers have left the marketplace because they do not want their work used to train AI. Etsy said it would revise its policy. The summary does not give the policy's terms or the number of sellers who left.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Creator backlash over training rights is now costing a platform sellers, and it shows how much consent terms matter for AI data.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/11/20/arts/etsy-ai-policy.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.politico.eu/article/effort-regulate-killer-robots-delayed-until-2028-ai-un/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Effort to regulate 'killer robots' delayed to 2028&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 21, 17:43&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Politico EU reports that international talks on regulating autonomous weapons have been pushed back to 2028. Russia blocked the talks, but other countries also opposed them. The summary gives no detail on which states objected or what was proposed.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;There is no binding international framework for AI-enabled weapons in sight, and that leaves the matter to national policy and industry norms.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.politico.eu/article/effort-regulate-killer-robots-delayed-until-2028-ai-un/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Politico EU&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure"&gt;Decoder: can Anthropic afford to put safety first as a public company?&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 21, 16:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The Verge's Decoder podcast, with senior AI reporter Hayden Field, looks at Anthropic's Nasdaq debut and the tension between its safety branding and shareholder pressure. It cites compute commitments of roughly $900 billion over the coming years and Anthropic's governance structure. It also asks why OpenAI seems content to let Anthropic list first. This is a discussion and not new reporting.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It frames the main question now facing the lab behind Claude: whether safety positioning survives quarterly growth demands.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure"&gt;The Verge&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/"&gt;Actors license their AI faces to microdrama startups; a roundup of AI agents that live in text messages&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 21, 17:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;TechCrunch reports that an actor has licensed his face to a microdrama startup, a practice already popular in China. Experts question the long-term consequences if it spreads to Hollywood. A separate TechCrunch guide lists the most notable AI agents that work through text messages, from general assistants to family, travel and work tools.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Both items show AI moving into likeness licensing and messaging-based agents, areas where the rules are still being written.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/"&gt;TechCrunch (AI faces)&lt;/a&gt; · &lt;a href="https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/"&gt;TechCrunch (text-message agents)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.wired.com/story/brace-yourself-for-years-of-outage-chaos/"&gt;Wired: the outages are just getting started as AI forces faster patching&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 21, 14:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Wired argues that AI is pushing companies to patch faster because attackers are racing to exploit newly found vulnerabilities, and that this means years of outage chaos. It is analysis, and no cause has been confirmed for this week's outages. It adds to the debate over whether AI-accelerated patching is breaking systems.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It puts the trade-off between patching quickly and patching safely in front of a mainstream audience, so test rollback plans before the next patch cycle.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.wired.com/story/brace-yourself-for-years-of-outage-chaos/"&gt;Wired&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/columnists/2026/11/21/aws-got-hit-by-an-outage-too-heres-why-you-didnt-hear-about-it/5311511"&gt;AWS suffered an outage too, and The Register asks why you didn't hear about it&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 21, 15:35&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The Register's column says AWS was also hit by an outage during this week's disruptions, but it drew little attention. The summary gives no detail on the scope, duration or cause.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It suggests the week's outages are less visible than the headlines imply, which matters if you depend on hyperscaler status reporting.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/columnists/2026/11/21/aws-got-hit-by-an-outage-too-heres-why-you-didnt-hear-about-it/5311511"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://onurgumus.github.io/zero-csharp/index.html"&gt;Show HN: Zero C#, C# without a runtime or garbage collector&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 21, 16:39&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A Show HN project, Zero C#, aims to let developers write C# without the .NET runtime or a garbage collector. The thread has 98 points and 73 comments. It is a hobby-scale project, and the summary gives no benchmarks or maturity details.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a developer-tooling signal with decent interest, but it is early and unproven.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://onurgumus.github.io/zero-csharp/index.html"&gt;Zero C#&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=50590279"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/crowdstrike-to-acquire-zscaler/"&gt;CrowdStrike reportedly in talks to acquire Zscaler, one of the biggest cybersecurity deals ever&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 21, 14:12&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Bloomberg reported on Friday, citing two people familiar with the matter, that CrowdStrike is in talks to buy Zscaler. Cybersecurity News relays that the talks are ongoing and could still end without a deal. Neither company has announced anything, and the summary gives no price.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A deal would be a major consolidation of endpoint and cloud security, which would affect vendor choices and contract leverage.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/crowdstrike-to-acquire-zscaler/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/11/21/business/dealbook/elon-musk-dealbook-summit.html"&gt;Musk at DealBook on politics, a potential merger and Ukraine&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 21, 14:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Elon Musk spoke with Andrew Ross Sorkin at the DealBook Summit, covering his politics, a potential merger and Ukraine. The summary does not say which companies a merger would involve or what he said about it. He is chief executive of Tesla and SpaceX.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Any comment on a merger involving Musk's companies is market-moving, so check the full interview for specifics.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/11/21/business/dealbook/elon-musk-dealbook-summit.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/video/business/100000011293737/how-the-us-economy-is-tied-to-ai.html"&gt;NYT explains how the US economy is tied to AI, and the risk in that&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 21, 16:06&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;In a video explainer, NYT chief economics correspondent Ben Casselman describes how AI has become a huge piece of the US economy and why that could be risky. It comes the day after the S&amp;amp;P 500 fell into correction on AI spending worries. The summary gives no figures.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It explains the exposure behind this week's market slide, which affects funding and valuations across tech.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/video/business/100000011293737/how-the-us-economy-is-tied-to-ai.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/11/20/technology/jensen-huang-nvidia-culture.html"&gt;Nvidia: new detail on Huang's culture of humiliation and interim CEO Kress's all-hands&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 21, 15:31&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;NYT adds reporting that Jensen Huang's belittling of employees goes back decades and once led to a confidential settlement with an executive who said he was 'terrorized'. A second NYT piece covers what interim CEO Colette Kress told employees at an all-hands meeting after Huang's resignation. She sought to put his indiscretions behind the company. This builds on earlier culture reporting and the SEC and California subpoena scrutiny.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The governance story at the key AI chip supplier is still deepening, and the interim leadership's message shows how it is trying to steady the company.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/11/20/technology/jensen-huang-nvidia-culture.html"&gt;NYT Technology (culture)&lt;/a&gt; · &lt;a href="https://www.nytimes.com/2026/11/18/technology/nvidia-jensen-huang-affair-colette-kress.html"&gt;NYT Technology (Kress)&lt;/a&gt;&lt;br&gt;
 &lt;/p&gt;</content>
   </entry>
 </feed>
