@@ -5,7 +5,110 @@
   <link href="https://jonaskjellin.github.io/pulsebrief-site/feed.xml" rel="self"/>
   <link href="https://jonaskjellin.github.io/pulsebrief-site/"/>
   <id>https://jonaskjellin.github.io/pulsebrief-site/</id>
-  <updated>2026-11-30T16:50:36.561Z</updated>
+  <updated>2026-12-01T00:03:05.893Z</updated>
+  <entry>
+    <title>Afternoon — Dec 1, 2026</title>
+    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-01-afternoon.html"/>
+    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-01-afternoon.html</id>
+    <updated>2026-12-01T00:03:05.893Z</updated>
+    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Afternoon Pulse&lt;/h1&gt;&lt;br&gt;
+&lt;em&gt;Mon, Nov 30, 07:00 → Mon, Nov 30, 13:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html"&gt;Critical RubyGems.org flaw could have let any gem publisher run code on the registry&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 30, 11:43&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;RubyGems.org fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into a gem upload's metadata. Maintainers say they chained it with a memory corruption bug in Ruby's regexp compiler and reached remote code execution in local testing. The coverage seen does not report exploitation in the wild.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A code-execution path on the central Ruby package registry is a supply-chain risk for every Ruby project that pulls gems.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/"&gt;UK Department for Work and Pensions confirms deliberate cyberattack, systems offline&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 30, 09:22&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;SecurityWeek reports the DWP, the UK's biggest-spending government department, took its systems offline due to a deliberate cyberattack. This confirms yesterday's reports that services were disrupted and a minister warned of more attacks. The coverage seen gives no attribution or data exposure details.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This is a confirmed attack on a major government benefits and pensions department, and it is still developing.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/"&gt;easyDNS breach exposes customer personal data and AWS keys&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 30, 09:53&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Canadian domain registrar easyDNS says attackers breached its AWS account last week and stole some customers' personal information and AWS keys. Two sources cover the story. The number of affected customers is not stated in the summary seen.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A DNS and registrar provider breach with stolen cloud keys is a supply-chain exposure for customers' domains and infrastructure, so check for credential rotation notices.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/ransomware-hackers-use-ai-assistant/"&gt;Rhysida ransomware affiliate used an open-source AI coding assistant against hospitals and schools&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 30, 12:21&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A November 29 report says a Rhysida affiliate used an open-source AI coding assistant to help run attacks on healthcare and education organizations. Records from an exposed server show the operator encrypted file and backup servers at a school network. The operator also prepared a ransomware deployment at a healthcare organization that targeted backups.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is concrete evidence of AI coding tools being operationalized by ransomware crews against critical sectors.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/ransomware-hackers-use-ai-assistant/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html"&gt;Godfather Tech Android malware targets 182 banks and uses AI to find the richest victims&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 30, 09:51&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;CloudSEK detailed a commercial Android banking and crypto malware, Godfather Tech, found via an exposed folder of development files. It impersonates 182 banks across 56 countries and territories and 38 crypto and payment platforms. The report says it uses AI to find victims with the most money.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A commercial malware-as-a-service offering with AI victim-targeting and wide bank coverage raises the fraud threat to mobile banking users.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/"&gt;Boston Scientific data breach exposes 177,000 people after vishing attack&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 30, 11:02&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Boston Scientific disclosed a breach affecting 177,000 people. It was discovered on May 12 and was the result of a voice phishing (vishing) attack. Two sources cover the story.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Another large healthcare-sector breach traced to social engineering rather than a technical exploit.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/"&gt;'The Com' group leader sentenced to 14.5 years for blackmailing young girls&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 30, 12:24&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;One of the leaders of The Com, an online cybercrime collective that targets children and teenagers, received a 14.5-year prison sentence. He blackmailed an undisclosed number of young girls.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A long sentence for a leader of a loosely organized youth-targeting cybercrime network is a notable law enforcement result.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/"&gt;Bel-0: first fully homomorphic encrypted LLM is a research preview, and very slow&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 30, 09:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Wired reports Bel-0 is the first large language model to offer fully homomorphic encryption, meaning an end-to-end encrypted AI chatbot. It is comically slow and has limited capabilities. It may point to a new route to fully private AI tools.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Private inference is a core barrier to sensitive-data AI use, and this is an early proof of concept rather than a usable product.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/"&gt;Wired Security&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://openai.com/business/customer-stories/netomi-2026"&gt;OpenAI customer story: Netomi builds an 'agentic web' studio on OpenAI models (vendor-originated)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 30, 09:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;OpenAI published a customer story on Netomi's Agentic Digital Experience Studio, which uses OpenAI's frontier models to shape a brand's digital experience as each customer explores it. This is vendor-originated marketing content with no new model or capability announcement.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a first-party signal of how OpenAI is positioning agentic commerce and CX use cases, though it is promotional.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://openai.com/business/customer-stories/netomi-2026"&gt;OpenAI News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/"&gt;'AA for AI': 12-step groups see a wave of people addicted to Claude and ChatGPT&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 30, 08:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Wired reports experts say a new wave of AI addicts is turning to the 12-step program to break dependence on Claude and ChatGPT. The piece asks how to stay sober in a world increasingly built around the technology. It is a feature, not a data-backed study.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows compulsive chatbot use becoming a recognized wellbeing and policy issue for AI vendors.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/"&gt;Wired AI&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/"&gt;MIT Technology Review excerpt: how AI is changing science, from 'The Prediction Revolution'&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 30, 11:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;MIT Technology Review published an excerpt from Grace Huckins' book The Prediction Revolution: AI and the Future of Science, due December 3 in the US. It explores how AI is fundamentally changing scientific research and what people can learn from it.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is background on AI-driven science, in the same vein as this week's AI-assisted discovery stories, though it is not breaking news.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/"&gt;MIT Technology Review&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/grapheneos-holds-off-on-pixel-11-support/"&gt;GrapheneOS holds off on Pixel 11 support as Google adopts post-quantum boot signatures&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 30, 10:26&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;GrapheneOS has not released official builds for the Pixel 11 series, even after a November Android update restored a key security feature it requires. Google launched the phones with post-quantum protection for secure boot. The delay is not because of the new signatures. It is because of hardware memory tagging, a separate defense.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows Google's hardware choices affect hardened-Android options, and post-quantum secure boot is now shipping in consumer phones.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/grapheneos-holds-off-on-pixel-11-support/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/"&gt;SecurityWeek explainer: quantum computing and the risk to today's encryption&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 30, 13:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;SecurityWeek published a primer on quantum computing's benefits and its non-trivial risk to current encryption. It is an explainer, not a news event.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is useful background alongside Google's post-quantum boot signatures for anyone planning crypto migration.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/os-platforms/2026/11/30/pop_os-2604-is-here-for-new-installs-anyway/5312349"&gt;Pop!_OS 26.04 released for new installs&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 30, 12:45&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Register reports System76's Pop!_OS 26.04 is available, though for now only as a fresh install. It highlights the distro's tiling desktop as an alternative to Omarchy. The summary seen gives no upgrade path detail.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A new release of a popular developer-oriented Linux distribution.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/os-platforms/2026/11/30/pop_os-2604-is-here-for-new-installs-anyway/5312349"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/columnists/2026/11/30/why-put-datacenters-in-space-when-you-could-microwave-a-hole-in-the-ground/5312475"&gt;Quaise pitches deep-earth geothermal as competition to orbital datacenters&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 30, 10:30&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A Register column says Quaise's effort to tap the Earth's deep heat, by microwaving a hole in the ground, could rival Musk's plans for datacenters in space. It is a commentary piece, and the summary seen gives no technical or cost figures.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It touches on power supply for the AI datacenter build-out, which is a major infrastructure constraint.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/columnists/2026/11/30/why-put-datacenters-in-space-when-you-could-microwave-a-hole-in-the-ground/5312475"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/public-sector/2026/11/30/ukgov-awards-scandal-hit-fujitsu-95m-to-prop-up-critical-52-year-old-police-tech-for-1-more-year/5313286"&gt;UK awards scandal-hit Fujitsu £9.5M to keep 'critical' 52-year-old police tech running another year&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 30, 12:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Home Office posted contract details after a Register probe, and a seven-month delay in publishing the contract notice raises legal questions. The money keeps a 52-year-old police system running for one more year.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows government dependence on legacy systems and a vendor with a troubled record, plus procurement transparency questions.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/public-sector/2026/11/30/ukgov-awards-scandal-hit-fujitsu-95m-to-prop-up-critical-52-year-old-police-tech-for-1-more-year/5313286"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/ai-and-ml/2026/11/30/jensens-11-day-vacation-woke-people-up-to-the-fragility-of-the-ai-industry/5312215"&gt;Jensen Huang's 11-day vacation exposed how fragile the AI industry is, says The Register&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 30, 11:15&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Register argues that Nvidia CEO Jensen Huang's 11-day vacation made people notice how much the AI industry depends on him. It is a commentary piece, and the summary seen gives no market data.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Key-person and concentration risk at the center of the AI hardware supply chain is a business risk for anyone building on Nvidia.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/ai-and-ml/2026/11/30/jensens-11-day-vacation-woke-people-up-to-the-fragility-of-the-ai-industry/5312215"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/11/30/business/taiwan-chips-industrial-policy.html"&gt;NYT: what Taiwan's chip industry history can teach the US&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 30, 11:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;As Washington pours billions into semiconductor manufacturing, the NYT looks at an earlier Taiwanese experiment in industrial policy. It examines what government can and cannot accomplish. It is an analysis piece, not a policy announcement.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It informs how to judge the results of US chip subsidies, which affect supply chains and markets.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/11/30/business/taiwan-chips-industrial-policy.html"&gt;NYT Business&lt;/a&gt;&lt;br&gt;
+&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Morning — Nov 30, 2026</title>
     <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-11-30-morning.html"/>
@@ -1770,129 +1873,6 @@
 &lt;p&gt;Meta walked back its 2030 net-zero target in its 2026 sustainability report. TechCrunch says the decision could send ripples through the industry. The summary does not give the replacement target.&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows AI data-center energy demand pushing big tech away from climate commitments.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/11/23/meta-throws-out-its-net-zero-goal-its-competitors-should-be-furious/"&gt;TechCrunch&lt;/a&gt;&lt;br&gt;
-&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Evening — Nov 24, 2026</title>
-    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-11-24-evening.html"/>
-    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-11-24-evening.html</id>
-    <updated>2026-11-24T02:53:08.729Z</updated>
-    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Evening Pulse&lt;/h1&gt;&lt;br&gt;
-&lt;em&gt;Mon, Nov 23, 13:00 → Mon, Nov 23, 18:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/security/2026/11/23/norway-links-energy-firm-cyberattacks-to-critical-azure-api-management-flaw/5311598"&gt;Norway: hackers exploited Azure API Management flaw to hit Equinor and Skagerak Energi&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 23, 13:29&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Norwegian authorities say attackers exploited a critical Azure API Management vulnerability to target secrets and credentials at energy companies Equinor and Skagerak Energi. Other sectors were also affected. Microsoft says mitigation is in place, but admins must investigate possible compromise and rotate secrets.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A cloud-platform flaw hitting critical energy infrastructure means any Azure API Management tenant should patch, hunt for prior access and rotate secrets.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/security/2026/11/23/norway-links-energy-firm-cyberattacks-to-critical-azure-api-management-flaw/5311598"&gt;The Register&lt;/a&gt; · &lt;a href="https://therecord.media/norway-microsoft-cyberattack-equinor"&gt;The Record&lt;/a&gt; · &lt;a href="https://www.securityweek.com/azure-flaw-exploited-to-target-secrets-at-norwegian-energy-firms/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html"&gt;Critical ScreenConnect flaw (CVE-2026-84869, CVSS 9.9) exploited against MSP technicians&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 23, 13:41&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Attackers are exploiting a now-patched ConnectWise ScreenConnect client flaw that lets a guest push and execute a payload on a connecting technician's machine. Researchers observed an MSP hit on November 12. The targeting is MSP servers and technician PCs.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Compromising an MSP technician gives attackers a route into every customer that provider manages, so patch and review recent sessions.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html"&gt;N-able discloses critical Mail Assure flaw found while investigating a breach of its MSP email filtering service&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 23, 13:28&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;N-able patched a critical SSRF flaw (CVE-2026-134624) discovered during its investigation of a cyberattack on Mail Assure and SpamExperts Hosted Cloud. The bug let a user with high-level API access open connections to internal systems. Access to the affected services has been restored and the company says it is still monitoring the environments.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This is a second MSP-tooling compromise in one day, which highlights supply-chain risk in the services providers rely on.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html"&gt;The Hacker News&lt;/a&gt; · &lt;a href="https://www.securityweek.com/n-able-patches-critical-flaw-disclosed-after-mail-assure-cyberattack/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/eu-academy-disabled/"&gt;European Commission shuts EU Academy after cyberattack exposes user data&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 23, 15:34&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The Commission disabled public access to the EU Academy learning platform on November 23 after confirming that a wider cyberattack exposed users' personal data. The notice does not say how many users are affected or who is responsible.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is another confirmed breach of an EU institution, and the scale is still unknown.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/eu-academy-disabled/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes"&gt;AI agents went from flaw discovery to root access in 11 minutes in China-nexus attacks&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 23, 17:17&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Dark Reading reports that a China-nexus actor used the Cairn penetration testing tool against East Asian universities. The attackers exploited a zero-day in a medical imaging app. The 11-minute figure shows how fast agentic tooling compresses the attack timeline.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Response windows are shrinking, so patching and detection assumptions built on human-speed attackers need revisiting.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes"&gt;Dark Reading&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/globetopper-loses-25-million-after-hackers-steal-70k-in-gift-cards/"&gt;GlobeTopper loses an estimated $2.5M after hackers redeem $70K in gift cards&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 23, 17:50&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A cyberattack disrupted operations at B2B top-up provider GlobeTopper, causing roughly $2.5 million in lost revenue. The attacker also redeemed digital gift cards worth about $70,000.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The operational downtime cost far more than the stolen value, which is a useful data point for sizing business-disruption risk.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/globetopper-loses-25-million-after-hackers-steal-70k-in-gift-cards/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/ai-inference-providers-failed-to-detect-hacking-and-prompt-theft-says-dragos/"&gt;Dragos: three AI inference providers failed to detect intrusions and prompt theft (vendor research)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 23, 13:16&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Security firm Dragos says it found undetected intrusions at three AI inference providers, using nearly two million prompts sent to AI services. The findings are vendor research and have not been independently confirmed. The headline claim is that the providers did not detect the hacking or the prompt theft.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Prompts sent to inference providers can contain sensitive data, and this suggests providers' detection may lag.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/ai-inference-providers-failed-to-detect-hacking-and-prompt-theft-says-dragos/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/jailbroken-ai-agent/"&gt;Low-skilled hacker used a jailbroken AI agent to steal an insurer's customer data and 8.6GB of European government files&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 23, 13:44&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;An operator known as BabidiGhost spent nine days in November directing a jailbroken AI agent with plain, misspelled French commands. Targets included banks, insurers, payment providers and municipalities. The agent did the technical work.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a concrete case of agents letting weak attackers run real intrusions, which lowers the skill bar for attacks on European organizations.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/jailbroken-ai-agent/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/hackers-hide-revstealer-malware/"&gt;RevStealer infostealer spread through a fake 'Claude Opus 5 Free Desktop' app&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 23, 15:24&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Attackers are distributing the Windows infostealer RevStealer in a roughly 101 MB archive branded as a free Claude desktop app. Running it opens no chat window and instead steals saved passwords, browser sessions and crypto wallets. The campaign abuses demand for free access to frontier models.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;AI-brand lures are a growing delivery channel, so staff should install AI tools only from official vendor sources.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/hackers-hide-revstealer-malware/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.technologyreview.com/2026/11/23/1149548/the-download-ai-judgment-problem-carbon-removal-crop-threat/"&gt;METR update: some AI capabilities improve exponentially, but models still lack judgment&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 23, 14:10&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;MIT Technology Review's newsletter highlights a new report from the AI evaluation nonprofit METR on its widely cited capability graph. The report finds some capabilities improving exponentially while models are not as good as the trend suggests. Details are limited in the summary.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;METR's measurements are a key reference for how fast agents are really advancing, and the caveats matter for planning.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.technologyreview.com/2026/11/23/1149548/the-download-ai-judgment-problem-carbon-removal-crop-threat/"&gt;MIT Technology Review&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/11/23/business/elon-musk-ai-anthropic-google.html"&gt;SpaceX rents data center compute to Anthropic and Google, complicating Musk's own AI effort&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 23, 17:13&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The NYT reports that Musk's SpaceX is renting computing power from its data centers to competitors, including Anthropic. That is making it harder for his own AI effort to get the capacity it needs. The piece frames it as a dilemma for the company.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Compute is the scarce resource in AI, and the way it is allocated shapes who can compete.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/11/23/business/elon-musk-ai-anthropic-google.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF"&gt;NariQ claims near-BF16 quality from Qwen3.8-27B in a 10 GB file (vendor-originated)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 23, 14:42&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Nari Labs published 3-bit-or-lower quantizations of Qwen3.8-27B and says they retain BF16-level quality on agentic, math and image tasks. The 3-bit variant scores 41.0 on DeepSWE against 39.8 for BF16. The benchmarks are the lab's own, and running the models requires its llama.cpp fork.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;If the claims hold, strong agentic models can run on a single consumer or workstation GPU, which supports local deployment.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF"&gt;Hugging Face (Nari Labs)&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=50611402"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://ladybird.org/posts/alpha/"&gt;Ladybird browser reaches alpha&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 23, 17:13&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The independent Ladybird browser project announced its alpha release. The Hacker News thread has about 1,487 points and 341 comments, one of the most discussed items today. The summary does not detail features or platform support.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A new independent browser engine is a rare event, and the developer interest is high.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://ladybird.org/posts/alpha/"&gt;Ladybird&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=50614249"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/off-prem/2026/11/23/trump-says-he-wont-allow-us-companies-to-build-datacenters-abroad/5311640"&gt;Trump says he won't allow US companies to build data centers abroad&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 23, 14:40&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The president threatened a 'tremendous tax' on overseas data center builds. Analysts question how such restrictions would work in practice. No formal policy has been published.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It could upend hyperscaler expansion plans and the siting of AI infrastructure outside the US.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/off-prem/2026/11/23/trump-says-he-wont-allow-us-companies-to-build-datacenters-abroad/5311640"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/saas/2026/11/23/microsoft-mega-outage-report-reveals-testing-gaps-and-emails-that-never-arrived/5311656"&gt;Microsoft mega-outage report cites testing gaps and emails that never arrived&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 23, 17:16&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Microsoft's report on the July incident says a bug overwhelmed newer servers. The company promises stronger safeguards and faster recovery. The Register's commentary argues the past week's wobbling services show the real issue is technical debt.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a reminder to plan for provider failures rather than assuming the cloud won't go down.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/saas/2026/11/23/microsoft-mega-outage-report-reveals-testing-gaps-and-emails-that-never-arrived/5311656"&gt;The Register&lt;/a&gt; · &lt;a href="https://www.theregister.com/off-prem/2026/11/23/everything-going-down-at-once-wasnt-evidence-of-a-conspiracy-but-the-truth-may-be-scarier/5311458"&gt;The Register (opinion)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/11/23/uber-now-lets-you-book-rides-that-record-the-drive-by-default/"&gt;Uber launches 'Recorded Rides' that film the drive by default&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 23, 15:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A new option uses the front camera of the driver's phone to record the entire trip. It appears as 'Recorded Rides' in the app. The summary does not describe retention or who can access the footage.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;In-vehicle recording of passengers raises privacy and data-handling questions for both riders and drivers.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/11/23/uber-now-lets-you-book-rides-that-record-the-drive-by-default/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/11/23/dutch-privacy-authority-urges-consumers-not-to-buy-pervert-glasses/"&gt;Dutch privacy authority urges consumers not to buy smart 'pervert glasses'&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 23, 16:29&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The Netherlands' data protection agency says smart wearables violate people's privacy, get information wrong and can lead to unsafe situations. It is urging consumers not to buy them.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A European regulator is signalling hostility to camera-equipped AI wearables, which could affect enterprise and product plans.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/11/23/dutch-privacy-authority-urges-consumers-not-to-buy-pervert-glasses/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/11/23/nvidia-reinstates-jensen-huang-as-ceo-11-days-after-he-resigned"&gt;Nvidia reinstates Jensen Huang as CEO; shares jump over 30%&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 23, 15:14&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Nvidia's board unanimously reinstated Huang, about 11 days after he resigned amid allegations of multiple affairs, including with a direct report. Trump reportedly called into the board meeting, saying 'I convinced them', and said the US has no evidence of wrongdoing while urging Nvidia to continue its export-control investigation. An independent board inquiry into reports that a foreign intelligence effort targeted Huang remains open, and Huang faces Congress on December 1.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is the most widely covered story today, and the political entanglement raises governance and regulatory risk for the key AI chip supplier.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/11/23/nvidia-reinstates-jensen-huang-as-ceo-11-days-after-he-resigned"&gt;Euronews Business&lt;/a&gt; · &lt;a href="https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo/"&gt;TechCrunch&lt;/a&gt; · &lt;a href="https://techcrunch.com/2026/11/23/trump-reportedly-called-into-nvidia-board-meeting-to-advocate-for-huangs-return/"&gt;TechCrunch (Trump)&lt;/a&gt; · &lt;a href="https://www.wired.com/story/jensen-huang-is-back-as-nvidia-ceo/"&gt;Wired&lt;/a&gt; · &lt;a href="https://www.theregister.com/systems/2026/11/23/nvidia-board-puts-jensen-huang-back-as-boss/5311674"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/crowdstrike-acquire-zscaler/"&gt;Update: CrowdStrike's $43.9B Zscaler deal is all-stock, pitched around AI agents&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 23, 13:44&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The all-stock deal would bring Zscaler's cloud network security into the Falcon platform. CrowdStrike says it will cover both the devices where users and AI agents run software and the connections they make to corporate apps and data. The NYT ties the deal to worries about AI-fueled hacks.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This is a landmark security consolidation, and the vendor's AI-agent rationale is its own pitch.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/crowdstrike-acquire-zscaler/"&gt;Cybersecurity News&lt;/a&gt; · &lt;a href="https://techcrunch.com/2026/11/23/crowdstrike-to-acquire-zscaler-for-44-billion/"&gt;TechCrunch&lt;/a&gt; · &lt;a href="https://www.nytimes.com/2026/11/23/business/crowdstrike-zscaler-cybersecurity.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/"&gt;Sierra doubles valuation to $30B with $1.75B Series F&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 23, 15:43&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Bret Taylor's enterprise customer-experience AI company raised $1.75 billion within six months of its previous round. The doubling reflects demand for AI in customer support.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a sign that capital is still pouring into agentic enterprise software at very high valuations.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/"&gt;TechCrunch&lt;/a&gt; · &lt;a href="https://news.crunchbase.com/venture/unicorn-startup-current-valuations-thinking-machines-sierra-crunchbase/"&gt;Crunchbase News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/11/23/japan-launches-asian-oil-task-force-amid-gulf-supply-disruptions"&gt;Japan launches Asian oil task force as Hormuz disruptions squeeze economies&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 23, 14:18&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Disruptions to Strait of Hormuz shipments from the Iran war are pushing Asian countries toward larger emergency reserves, shared storage and closer supplier cooperation. Shortages are squeezing their economies.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Energy-supply stress across Asia could ripple into manufacturing costs and electronics supply chains.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/11/23/japan-launches-asian-oil-task-force-amid-gulf-supply-disruptions"&gt;Euronews Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/11/23/mercedes-bmw-hit-by-24-hour-strikes-as-german-pay-dispute-widens"&gt;Mercedes, BMW and Siemens Gamesa hit by 24-hour strikes as German pay dispute widens&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 23, 13:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;IG Metall called more than 23,000 workers at 19 northern sites to strike for 24 hours. The walkouts hit Mercedes-Benz, BMW and Siemens Gamesa, and Meyer Werft workers were also called out.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A widening dispute in Germany's industrial base could disrupt output and signals labor-cost pressure.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/11/23/mercedes-bmw-hit-by-24-hour-strikes-as-german-pay-dispute-widens"&gt;Euronews Business&lt;/a&gt;&lt;br&gt;
 &lt;/p&gt;</content>
   </entry>
 </feed>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Afternoon — Dec 1, 2026 — PulseBrief</title>
+  <link rel="alternate" type="application/atom+xml" title="PulseBrief Feed" href="feed.xml">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, system-ui, sans-serif; max-width: 720px; margin: 0 auto; padding: 24px 16px; color: #1a1a1a; line-height: 1.6; }
+    h1 { font-size: 1.6em; margin-bottom: 4px; }
+    h2 { font-size: 1.2em; margin-top: 32px; margin-bottom: 16px; color: #444; border-bottom: 1px solid #eee; padding-bottom: 8px; }
+    h3 { font-size: 1em; margin-top: 20px; margin-bottom: 4px; }
+    h3 a { color: #1a1a1a; text-decoration: none; border-bottom: 1px solid #ccc; }
+    h3 a:hover { border-color: #333; }
+    p { margin-bottom: 12px; }
+    blockquote { border-left: 3px solid #ddd; padding-left: 12px; color: #555; margin: 8px 0 12px; }
+    em { font-style: italic; }
+    a { color: #0066cc; }
+    hr { border: none; border-top: 1px solid #eee; margin: 32px 0; }
+    .meta { color: #888; font-size: 0.9em; }
+    .sources { font-size: 0.85em; color: #666; }
+    .nav { margin-bottom: 24px; font-size: 0.9em; }
+    .nav a { color: #0066cc; text-decoration: none; }
+    .brief-list { list-style: none; }
+    .brief-list li { padding: 8px 0; border-bottom: 1px solid #f0f0f0; }
+    .brief-list a { text-decoration: none; color: #1a1a1a; }
+    .brief-list .date { color: #888; font-size: 0.85em; }
+  </style>
+</head>
+<body>
+  <div class="nav"><a href="./">← All Briefs</a> · <a href="feed.xml">RSS</a></div>
+  <p><h1>PulseBrief's Afternoon Pulse</h1><br>
+<em>Mon, Nov 30, 07:00 → Mon, Nov 30, 13:00</em></p><br>
+<p><h2>Cyber Security</h2></p><br>
+<p><h3><a href="https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html">Critical RubyGems.org flaw could have let any gem publisher run code on the registry</a></h3><br>
+<em>Nov 30, 11:43</em></p><br>
+<p>RubyGems.org fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into a gem upload's metadata. Maintainers say they chained it with a memory corruption bug in Ruby's regexp compiler and reached remote code execution in local testing. The coverage seen does not report exploitation in the wild.</p><br>
+<p><blockquote><em>A code-execution path on the central Ruby package registry is a supply-chain risk for every Ruby project that pulls gems.</em></blockquote></p><br>
+<p>Sources: <a href="https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html">The Hacker News</a></p><br>
+<p><h3><a href="https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/">UK Department for Work and Pensions confirms deliberate cyberattack, systems offline</a></h3><br>
+<em>Nov 30, 09:22</em></p><br>
+<p>SecurityWeek reports the DWP, the UK's biggest-spending government department, took its systems offline due to a deliberate cyberattack. This confirms yesterday's reports that services were disrupted and a minister warned of more attacks. The coverage seen gives no attribution or data exposure details.</p><br>
+<p><blockquote><em>This is a confirmed attack on a major government benefits and pensions department, and it is still developing.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/">SecurityWeek</a></p><br>
+<p><h3><a href="https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/">easyDNS breach exposes customer personal data and AWS keys</a></h3><br>
+<em>Nov 30, 09:53</em></p><br>
+<p>Canadian domain registrar easyDNS says attackers breached its AWS account last week and stole some customers' personal information and AWS keys. Two sources cover the story. The number of affected customers is not stated in the summary seen.</p><br>
+<p><blockquote><em>A DNS and registrar provider breach with stolen cloud keys is a supply-chain exposure for customers' domains and infrastructure, so check for credential rotation notices.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/">BleepingComputer</a></p><br>
+<p><h3><a href="https://cybersecuritynews.com/ransomware-hackers-use-ai-assistant/">Rhysida ransomware affiliate used an open-source AI coding assistant against hospitals and schools</a></h3><br>
+<em>Nov 30, 12:21</em></p><br>
+<p>A November 29 report says a Rhysida affiliate used an open-source AI coding assistant to help run attacks on healthcare and education organizations. Records from an exposed server show the operator encrypted file and backup servers at a school network. The operator also prepared a ransomware deployment at a healthcare organization that targeted backups.</p><br>
+<p><blockquote><em>It is concrete evidence of AI coding tools being operationalized by ransomware crews against critical sectors.</em></blockquote></p><br>
+<p>Sources: <a href="https://cybersecuritynews.com/ransomware-hackers-use-ai-assistant/">Cybersecurity News</a></p><br>
+<p><h3><a href="https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html">Godfather Tech Android malware targets 182 banks and uses AI to find the richest victims</a></h3><br>
+<em>Nov 30, 09:51</em></p><br>
+<p>CloudSEK detailed a commercial Android banking and crypto malware, Godfather Tech, found via an exposed folder of development files. It impersonates 182 banks across 56 countries and territories and 38 crypto and payment platforms. The report says it uses AI to find victims with the most money.</p><br>
+<p><blockquote><em>A commercial malware-as-a-service offering with AI victim-targeting and wide bank coverage raises the fraud threat to mobile banking users.</em></blockquote></p><br>
+<p>Sources: <a href="https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html">The Hacker News</a></p><br>
+<p><h3><a href="https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/">Boston Scientific data breach exposes 177,000 people after vishing attack</a></h3><br>
+<em>Nov 30, 11:02</em></p><br>
+<p>Boston Scientific disclosed a breach affecting 177,000 people. It was discovered on May 12 and was the result of a voice phishing (vishing) attack. Two sources cover the story.</p><br>
+<p><blockquote><em>Another large healthcare-sector breach traced to social engineering rather than a technical exploit.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/">SecurityWeek</a></p><br>
+<p><h3><a href="https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/">'The Com' group leader sentenced to 14.5 years for blackmailing young girls</a></h3><br>
+<em>Nov 30, 12:24</em></p><br>
+<p>One of the leaders of The Com, an online cybercrime collective that targets children and teenagers, received a 14.5-year prison sentence. He blackmailed an undisclosed number of young girls.</p><br>
+<p><blockquote><em>A long sentence for a leader of a loosely organized youth-targeting cybercrime network is a notable law enforcement result.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/">BleepingComputer</a></p><br>
+<p><h2>AI &amp; Machine Learning</h2></p><br>
+<p><h3><a href="https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/">Bel-0: first fully homomorphic encrypted LLM is a research preview, and very slow</a></h3><br>
+<em>Nov 30, 09:00</em></p><br>
+<p>Wired reports Bel-0 is the first large language model to offer fully homomorphic encryption, meaning an end-to-end encrypted AI chatbot. It is comically slow and has limited capabilities. It may point to a new route to fully private AI tools.</p><br>
+<p><blockquote><em>Private inference is a core barrier to sensitive-data AI use, and this is an early proof of concept rather than a usable product.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/">Wired Security</a></p><br>
+<p><h3><a href="https://openai.com/business/customer-stories/netomi-2026">OpenAI customer story: Netomi builds an 'agentic web' studio on OpenAI models (vendor-originated)</a></h3><br>
+<em>Nov 30, 09:00</em></p><br>
+<p>OpenAI published a customer story on Netomi's Agentic Digital Experience Studio, which uses OpenAI's frontier models to shape a brand's digital experience as each customer explores it. This is vendor-originated marketing content with no new model or capability announcement.</p><br>
+<p><blockquote><em>It is a first-party signal of how OpenAI is positioning agentic commerce and CX use cases, though it is promotional.</em></blockquote></p><br>
+<p>Sources: <a href="https://openai.com/business/customer-stories/netomi-2026">OpenAI News</a></p><br>
+<p><h3><a href="https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/">'AA for AI': 12-step groups see a wave of people addicted to Claude and ChatGPT</a></h3><br>
+<em>Nov 30, 08:00</em></p><br>
+<p>Wired reports experts say a new wave of AI addicts is turning to the 12-step program to break dependence on Claude and ChatGPT. The piece asks how to stay sober in a world increasingly built around the technology. It is a feature, not a data-backed study.</p><br>
+<p><blockquote><em>It shows compulsive chatbot use becoming a recognized wellbeing and policy issue for AI vendors.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/">Wired AI</a></p><br>
+<p><h3><a href="https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/">MIT Technology Review excerpt: how AI is changing science, from 'The Prediction Revolution'</a></h3><br>
+<em>Nov 30, 11:00</em></p><br>
+<p>MIT Technology Review published an excerpt from Grace Huckins' book The Prediction Revolution: AI and the Future of Science, due December 3 in the US. It explores how AI is fundamentally changing scientific research and what people can learn from it.</p><br>
+<p><blockquote><em>It is background on AI-driven science, in the same vein as this week's AI-assisted discovery stories, though it is not breaking news.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/">MIT Technology Review</a></p><br>
+<p><h2>Technology</h2></p><br>
+<p><h3><a href="https://cybersecuritynews.com/grapheneos-holds-off-on-pixel-11-support/">GrapheneOS holds off on Pixel 11 support as Google adopts post-quantum boot signatures</a></h3><br>
+<em>Nov 30, 10:26</em></p><br>
+<p>GrapheneOS has not released official builds for the Pixel 11 series, even after a November Android update restored a key security feature it requires. Google launched the phones with post-quantum protection for secure boot. The delay is not because of the new signatures. It is because of hardware memory tagging, a separate defense.</p><br>
+<p><blockquote><em>It shows Google's hardware choices affect hardened-Android options, and post-quantum secure boot is now shipping in consumer phones.</em></blockquote></p><br>
+<p>Sources: <a href="https://cybersecuritynews.com/grapheneos-holds-off-on-pixel-11-support/">Cybersecurity News</a></p><br>
+<p><h3><a href="https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/">SecurityWeek explainer: quantum computing and the risk to today's encryption</a></h3><br>
+<em>Nov 30, 13:00</em></p><br>
+<p>SecurityWeek published a primer on quantum computing's benefits and its non-trivial risk to current encryption. It is an explainer, not a news event.</p><br>
+<p><blockquote><em>It is useful background alongside Google's post-quantum boot signatures for anyone planning crypto migration.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/">SecurityWeek</a></p><br>
+<p><h3><a href="https://www.theregister.com/os-platforms/2026/11/30/pop_os-2604-is-here-for-new-installs-anyway/5312349">Pop!_OS 26.04 released for new installs</a></h3><br>
+<em>Nov 30, 12:45</em></p><br>
+<p>The Register reports System76's Pop!_OS 26.04 is available, though for now only as a fresh install. It highlights the distro's tiling desktop as an alternative to Omarchy. The summary seen gives no upgrade path detail.</p><br>
+<p><blockquote><em>A new release of a popular developer-oriented Linux distribution.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.theregister.com/os-platforms/2026/11/30/pop_os-2604-is-here-for-new-installs-anyway/5312349">The Register</a></p><br>
+<p><h3><a href="https://www.theregister.com/columnists/2026/11/30/why-put-datacenters-in-space-when-you-could-microwave-a-hole-in-the-ground/5312475">Quaise pitches deep-earth geothermal as competition to orbital datacenters</a></h3><br>
+<em>Nov 30, 10:30</em></p><br>
+<p>A Register column says Quaise's effort to tap the Earth's deep heat, by microwaving a hole in the ground, could rival Musk's plans for datacenters in space. It is a commentary piece, and the summary seen gives no technical or cost figures.</p><br>
+<p><blockquote><em>It touches on power supply for the AI datacenter build-out, which is a major infrastructure constraint.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.theregister.com/columnists/2026/11/30/why-put-datacenters-in-space-when-you-could-microwave-a-hole-in-the-ground/5312475">The Register</a></p><br>
+<p><h2>Business &amp; Markets</h2></p><br>
+<p><h3><a href="https://www.theregister.com/public-sector/2026/11/30/ukgov-awards-scandal-hit-fujitsu-95m-to-prop-up-critical-52-year-old-police-tech-for-1-more-year/5313286">UK awards scandal-hit Fujitsu £9.5M to keep 'critical' 52-year-old police tech running another year</a></h3><br>
+<em>Nov 30, 12:00</em></p><br>
+<p>The Home Office posted contract details after a Register probe, and a seven-month delay in publishing the contract notice raises legal questions. The money keeps a 52-year-old police system running for one more year.</p><br>
+<p><blockquote><em>It shows government dependence on legacy systems and a vendor with a troubled record, plus procurement transparency questions.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.theregister.com/public-sector/2026/11/30/ukgov-awards-scandal-hit-fujitsu-95m-to-prop-up-critical-52-year-old-police-tech-for-1-more-year/5313286">The Register</a></p><br>
+<p><h3><a href="https://www.theregister.com/ai-and-ml/2026/11/30/jensens-11-day-vacation-woke-people-up-to-the-fragility-of-the-ai-industry/5312215">Jensen Huang's 11-day vacation exposed how fragile the AI industry is, says The Register</a></h3><br>
+<em>Nov 30, 11:15</em></p><br>
+<p>The Register argues that Nvidia CEO Jensen Huang's 11-day vacation made people notice how much the AI industry depends on him. It is a commentary piece, and the summary seen gives no market data.</p><br>
+<p><blockquote><em>Key-person and concentration risk at the center of the AI hardware supply chain is a business risk for anyone building on Nvidia.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.theregister.com/ai-and-ml/2026/11/30/jensens-11-day-vacation-woke-people-up-to-the-fragility-of-the-ai-industry/5312215">The Register</a></p><br>
+<p><h3><a href="https://www.nytimes.com/2026/11/30/business/taiwan-chips-industrial-policy.html">NYT: what Taiwan's chip industry history can teach the US</a></h3><br>
+<em>Nov 30, 11:00</em></p><br>
+<p>As Washington pours billions into semiconductor manufacturing, the NYT looks at an earlier Taiwanese experiment in industrial policy. It examines what government can and cannot accomplish. It is an analysis piece, not a policy announcement.</p><br>
+<p><blockquote><em>It informs how to judge the results of US chip subsidies, which affect supply chains and markets.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.nytimes.com/2026/11/30/business/taiwan-chips-industrial-policy.html">NYT Business</a><br>
+</p>
+</body>
+</html>
