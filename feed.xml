@@ -5,7 +5,115 @@
   <link href="https://jonaskjellin.github.io/pulsebrief-site/feed.xml" rel="self"/>
   <link href="https://jonaskjellin.github.io/pulsebrief-site/"/>
   <id>https://jonaskjellin.github.io/pulsebrief-site/</id>
-  <updated>2026-12-01T06:44:20.735Z</updated>
+  <updated>2026-12-01T23:44:47.848Z</updated>
+  <entry>
+    <title>Morning — Dec 2, 2026</title>
+    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-01-morning.html"/>
+    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-01-morning.html</id>
+    <updated>2026-12-01T23:44:47.848Z</updated>
+    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Morning Pulse&lt;/h1&gt;&lt;br&gt;
+&lt;em&gt;Mon, Nov 30, 18:00 → Tue, Dec 1, 07:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/"&gt;Turnitin confirms student data exposed; attackers had access October 1 to November 23&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 30, 22:26&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Turnitin updated last week's breach disclosure and confirmed that threat actors accessed certain systems between October 1 and November 23, exposing student data. The coverage seen does not give the number of affected students or the data types. It lands the same day College Board said attackers used an AI tool to reach student accounts on its registration and financial-aid system.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Education platforms holding student records are being hit in quick succession, and the access window here ran for almost two months.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/"&gt;BleepingComputer&lt;/a&gt; · &lt;a href="https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html"&gt;NYT Business (College Board)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"&gt;CISA adds Rejetto HFS and TYPO3 flaws to KEV; attackers using HFS to target Check Point servers&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 1, 06:10&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;CISA added two actively exploited flaws to its Known Exploited Vulnerabilities catalog on Monday. One is a weak pseudo-random number generator bug in Rejetto HTTP File Server (CVE-2026-61500, CVSS v4 9.3), and the other affects TYPO3. The Hacker News reports attackers are exploiting Rejetto HFS against Check Point servers.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Confirmed exploitation plus a KEV listing starts federal patch deadlines. Check whether any HFS or TYPO3 instances are exposed.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/"&gt;'4HTTP2SHELL' Cacti SQL injection exploited in the wild&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 30, 19:38&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;SecurityWeek reports attackers are exploiting a SQL injection bug in Cacti, nicknamed 4HTTP2SHELL. It lets unauthenticated users execute commands on the Cacti server. The summary seen does not give affected versions or the scale of exploitation.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Network monitoring servers have broad internal reach, and an unauthenticated remote command path that is already being exploited is a priority patch.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/"&gt;pCloud says hackers accessed user emails and encrypted password manager data&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 30, 19:55&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;pCloud says attackers could see user emails and an encrypted copy of pCloud Pass data. It says the master passwords protecting the vault were not exposed. The summary seen gives no user count or intrusion method.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Encrypted vault data in attacker hands depends on master-password strength, and it is a reminder that password managers are targets.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/"&gt;German retailer dm discloses customer data exposed in Bazaarvoice breach&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 30, 21:18&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;dm told customers their personal information was exposed in a breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. The coverage seen does not say which data types or how many customers were affected.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is another third-party supplier breach that exposes a brand's customers, so review which vendors hold your customer data.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html"&gt;Anthropic (vendor announcement): unreleased Claude models found a quantum attack on ML-KEM and ML-DSA math, but it is far from practical&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 30, 19:02&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Anthropic said its unreleased Claude models found a quantum algorithm that can in theory solve some of the math problems behind NIST's ML-KEM and ML-DSA faster than any previously known method as key sizes grow. An independent group of 21 cryptographers who assessed the results found no practical threat. Wired and The Register stress that today's widely used encryption is not broken and the attack is slower and more expensive.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This resolves the encryption-breakthrough rumor from earlier today. It still shows AI contributing to cryptanalysis of the post-quantum standards, which matters for migration planning.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html"&gt;The Hacker News&lt;/a&gt; · &lt;a href="https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"&gt;Wired Security&lt;/a&gt; · &lt;a href="https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://venturebeat.com/security/anthropic-ceo-says-next-major-ai-model-will-be-delayed-for-6-weeks-to-improve-safety-what-does-it-mean-for-customers"&gt;Anthropic's next frontier model delayed to January 2027 at earliest; delay may extend (update)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 30, 20:13&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;VentureBeat adds detail to the earlier delay report. Anthropic had planned to begin pretraining in November but now says January 2027 at the earliest, according to CEO Dario Amodei. The extra time is for securing model weights and improving how reliably the system behaves as intended, and Amodei said the delay will be extended if that work falls short.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It gives customers a concrete timeline and shows weight security and reliability, not only capability, now gating frontier releases.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://venturebeat.com/security/anthropic-ceo-says-next-major-ai-model-will-be-delayed-for-6-weeks-to-improve-safety-what-does-it-mean-for-customers"&gt;VentureBeat&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html"&gt;Google (vendor announcement) lets users opt out of AI training without losing Search history&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 1, 06:27&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Google said Monday it is adding a granular setting that lets users keep Search Services History on while opting out of having future Search activity used to train AI models. Two outlets cover it. It follows the policy reversal Google made earlier in the day.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a first-party change to data-use controls at a major AI vendor, and it came after public pressure.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html"&gt;Weight2Shell: AI model backdoors that activate only on specific hardware&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 30, 18:53&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;CertiK detailed a technique called Weight2Shell in which two machines loading identical AI model weights produce different behavior. It undermines the assumption that identical weights mean an identical model. The summary seen does not say whether it has been used in real attacks.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Checking weight hashes may not be enough to verify a model, which complicates AI supply-chain assurance.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"&gt;Amazon launches AI agent-driven productivity software, another try after its last office suite&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 30, 19:59&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Amazon is taking another shot at productivity software, this time built around AI agents that can edit and comment on documents, spreadsheets and presentations. Ars Technica and The Register both cover it, and The Register mocks Amazon for killing its last office suite. Pricing and availability are not in the summaries seen.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a new AI-agent entrant against Microsoft and Google in workplace software, and agents with edit access to documents raise data-access questions.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"&gt;Ars Technica&lt;/a&gt; · &lt;a href="https://www.theregister.com/saas/2026/11/30/amazon-wants-you-to-forget-it-killed-its-last-office-suite-so-youll-try-its-new-office-suite/5313451"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"&gt;AI helped crack what MIT Technology Review calls the No. 1 problem in math&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 30, 19:19&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;MIT Technology Review's The Algorithm newsletter reports on remarks by Fields medalist Timothy Gowers at a conference in the UK Parliament last week about AI's role in cracking a top open math problem. The summary seen does not give the problem or the method.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is another sign of AI producing real research results, alongside the AI-assisted science stories this week.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"&gt;MIT Technology Review&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/"&gt;Google Authenticator update crashes on iOS 27 at launch, locking users out of 2FA codes&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 1, 00:16&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A Google Authenticator update released today crashes immediately on iPhones running iOS 27. Users cannot reach their two-factor codes, and some are locked out of accounts. Two outlets cover it. The summary seen does not mention a fix or workaround.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A broken 2FA app is an account-lockout risk. If iOS 27 users depend on it, make sure they have backup codes or another authenticator.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/ai-and-ml/2026/12/01/aws-gives-itself-kick-in-the-paas-by-adding-agents-for-easier-deployments/5313574"&gt;AWS adds agents to Amplify for easier app deployments (vendor-driven move)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 1, 06:51&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Register reports AWS is adding AI agents to its Amplify service to make deployments easier, which it frames as AWS admitting developers need help getting apps running. The summary seen gives no pricing or general-availability details.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows hyperscalers pushing agents into the deployment path of their platform-as-a-service offerings.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/ai-and-ml/2026/12/01/aws-gives-itself-kick-in-the-paas-by-adding-agents-for-easier-deployments/5313574"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026"&gt;KubeCon 2026: open source tools for securing agentic AI workloads&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 30, 20:15&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Dark Reading summarizes KubeCon 2026 takeaways for security teams, including new open source tools for adopting agentic AI securely. The summary seen does not name the tools. It is a conference roundup rather than a single announcement.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The cloud-native community is moving toward shared tooling for agent security, which could set the default controls for AI workloads.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026"&gt;Dark Reading&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/ai-and-ml/2026/11/30/token-seller-proposes-encrypting-your-ai-prompts-so-nobody-can-read-them/5313448"&gt;New York Token Exchange pitches encrypting AI prompts with confidential computing (vendor pitch)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 30, 20:28&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Register reports that a token seller, the New York Token Exchange, is proposing confidential computing so that nobody can read customers' AI prompts. The company is promoting its own service, and the summary seen gives no technical or adoption details.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Prompt confidentiality is a barrier to using AI with sensitive business data, and vendors are now selling hardware-backed answers to it.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/ai-and-ml/2026/11/30/token-seller-proposes-encrypting-your-ai-prompts-so-nobody-can-read-them/5313448"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html"&gt;Wall Street ends a third straight losing month as the AI trade unravels&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 30, 22:05&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The S&amp;amp;P 500 had its worst monthly performance since March, even with a rally in the last week, according to the NYT. The article ties the slide to the unwinding of the AI trade.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A market pullback in AI-linked stocks affects funding, valuations and spending plans across the sector.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/11/30/business/dealbook/jensen-huang-washington-hearings.html"&gt;Nvidia's Jensen Huang to testify on Capitol Hill this week over chips reaching China&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 30, 18:41&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Nvidia's newly reinstated CEO is set to testify before Congress this week, and lawmakers want to know how advanced Nvidia chips ended up in China. It follows Nvidia's announcement of a chief compliance officer and GPU location-tracking requirements for overseas buyers. The Register reports the tracking mandate covers non-US neoclouds.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The hearings could shape export-control rules and compliance burdens for anyone buying or reselling AI hardware.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/11/30/business/dealbook/jensen-huang-washington-hearings.html"&gt;NYT Business&lt;/a&gt; · &lt;a href="https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents"&gt;Proofpoint's Varonis deal bet hinges on taming AI agents&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 1, 00:02&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Dark Reading reports the Proofpoint-Varonis combination pairs email and data security to control what AI agents can reach. Analysts say the 'intent-based' approach faces a tough test. The summary seen does not give deal terms.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a vendor consolidation move built around AI-agent data access, and analysts are skeptical that it will work.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents"&gt;Dark Reading&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/11/30/business/media/netflix-mike-deluca-pam-abdy.html"&gt;Netflix hires fired Warner Bros. film chiefs to run a new film label&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Nov 30, 20:13&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Pamela Abdy and Michael De Luca, fired from Warner Bros., will run their own film label at Netflix, which will produce five movies a year, according to the NYT.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a notable talent move that shows Netflix expanding its film slate while legacy studios lose executives.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/11/30/business/media/netflix-mike-deluca-pam-abdy.html"&gt;NYT Business&lt;/a&gt;&lt;br&gt;
+&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Evening — Dec 1, 2026</title>
     <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-01-evening.html"/>
@@ -1770,104 +1878,6 @@
 &lt;p&gt;The Register says the record cybersecurity deal promises tighter integration, but sysadmins fear price increases and vendor lock-in. This follows the all-stock deal announced yesterday.&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Customer reaction to the biggest security consolidation yet shows the buyer-side risk of platform bundling.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.theregister.com/security/2026/11/24/crowdstrike-splashes-44b-on-zscaler-customers-brace-for-the-bill/5311877"&gt;The Register&lt;/a&gt;&lt;br&gt;
-&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Afternoon — Nov 24, 2026</title>
-    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-11-24-afternoon.html"/>
-    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-11-24-afternoon.html</id>
-    <updated>2026-11-24T21:08:34.859Z</updated>
-    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Afternoon Pulse&lt;/h1&gt;&lt;br&gt;
-&lt;em&gt;Tue, Nov 24, 07:00 → Tue, Nov 24, 13:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.wired.com/story/3-billion-usernames-passwords-and-documents-leaked-online/"&gt;3.5 billion usernames, passwords and documents exposed in two unsecured databases&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 24, 12:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Wired reports that a pair of unsecured databases exposed sensitive information on hundreds of millions of people. The data includes material that could let attackers take over a victim's digital life. The summary does not say who owned the databases or whether they have been secured.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Leaks of credentials at this scale feed credential stuffing and account-takeover campaigns, so check exposure for staff and customer accounts.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.wired.com/story/3-billion-usernames-passwords-and-documents-leaked-online/"&gt;Wired Security&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html"&gt;Update: Microsoft fixes Azure API Management flaw as actor hunts customer secrets&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 24, 11:44&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Norway's NSM says an unknown actor has been actively searching Azure API Management for access tokens, secrets and named values. Equinor and Skagerak Energi are among the affected businesses. Microsoft has now fixed the flaw, which affects the Classic tier. NSM says it is still uncertain how the actor gained access.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A patch alone does not close this one: tenants still need to hunt for prior access and rotate any secrets stored in APIM.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html"&gt;CISA KEV adds N-able MailAssure and MONAI Label flaws, after VMware vCenter, SAP, Cisco and Apache Roller&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 24, 07:02&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;CISA added the critical N-able MailAssure SSRF flaw (CVE-2026-134624, CVSS 9.3) and a MONAI Label vulnerability to its KEV catalog on Monday, citing active exploitation. The Hacker News reports the MONAI Label zero-day was exploited by AI agents. A separate November 20 addition covered VMware vCenter, SAP NetWeaver, Cisco Expressway and Apache Roller, with federal patching due November 23.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Six actively exploited flaws across widely deployed enterprise products make this a patch-now checklist, and the AI-agent exploitation adds to the speed concerns.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html"&gt;The Hacker News&lt;/a&gt; · &lt;a href="https://cybersecuritynews.com/cisa-warns-vmware-sap-cisco-apache-roller-flaws-exploited/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/cyber-crime/2026/11/24/european-commission-confirms-personal-data-stolen-in-ai-assisted-cyberattack/5311834"&gt;European Commission confirms personal data stolen in AI-assisted cyberattack&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 24, 12:32&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The Commission confirmed that EU Academy users' names and email addresses were exposed. Users were warned through a website notice rather than contacted directly. The Register reports it as an AI-assisted attack, and the number of people affected and the attacker are still unknown.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This follows the Academy shutdown reported yesterday and is another confirmed breach of an EU institution where attackers used AI tooling.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/cyber-crime/2026/11/24/european-commission-confirms-personal-data-stolen-in-ai-assisted-cyberattack/5311834"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/1-5-million-impacted-by-data-breach-at-south-korean-electric-company-kepco/"&gt;Energy sector hit again: KEPCO breach detailed, Peninsula Energy halts trading, Suzlon discloses incident&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 24, 12:50&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;SecurityWeek says hackers took KEPCO personal data from its customer portal and its supplier relationship management platform, affecting 1.5 million people. Peninsula Energy halted trading after a cyber incident at its Wyoming uranium project that will temporarily affect operations. Indian wind turbine maker Suzlon Energy disclosed an incident on November 23 and said it had seen no impact on business-critical applications.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Utilities and energy suppliers are being hit in several countries in the same week, alongside the Norwegian Azure attacks.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/1-5-million-impacted-by-data-breach-at-south-korean-electric-company-kepco/"&gt;SecurityWeek (KEPCO)&lt;/a&gt; · &lt;a href="https://www.securityweek.com/peninsula-energy-halts-trading-after-cyber-incident-hits-us-uranium-mine/"&gt;SecurityWeek (Peninsula Energy)&lt;/a&gt; · &lt;a href="https://cybersecuritynews.com/suzlon-energy-cyberattack/"&gt;Cybersecurity News (Suzlon)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/critical-google-chrome-flaw/"&gt;Google patches critical Chrome flaw (CVE-2026-134401) that could escape the browser sandbox&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 24, 10:37&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Google released a desktop Chrome Stable update on November 23 for Windows, macOS and Linux. It fixes CVE-2026-134401, which could let a remote attacker run malicious code outside the browser sandbox. The update carries one security fix and will roll out over the coming days. No exploitation is reported.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Chrome is on nearly every endpoint, so confirm that managed browsers pick up the update promptly.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/critical-google-chrome-flaw/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.wired.com/story/ai-solved-maths-most-famous-problem/"&gt;Wired: Anthropic researcher's AI solution to the Riemann hypothesis is a 17-million-line 'alien' proof&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 24, 11:15&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Wired reports that an Anthropic researcher used AI to produce a 17-million-line solution to the Riemann hypothesis. It says mathematicians will need months to understand it. The Register's earlier coverage described a roughly 250,000-page proof and called it unreadable. The result comes from the vendor side and has not been independently verified.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;If humans cannot check an AI result, verification becomes the bottleneck for any high-stakes use of AI output.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.wired.com/story/ai-solved-maths-most-famous-problem/"&gt;Wired AI&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://openai.com/index/searching-for-distant-planets-with-astra"&gt;OpenAI shows amateur astronomers using Codex and Astra to find potential exoplanets (vendor announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 24, 12:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;OpenAI published a story on two amateur astronomers who used Codex and its Astra model to search public Kepler and TESS data for potential exoplanets. It is vendor-originated showcase content. The candidates have not been independently confirmed.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a first-party example of how OpenAI is positioning its coding agents and Astra for scientific work by non-experts.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://openai.com/index/searching-for-distant-planets-with-astra"&gt;OpenAI News (vendor)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/ai-and-ml/2026/11/24/uk-gov-invests-in-defense-startup-making-virtual-training-ground-for-ai/5311707"&gt;UK government invests in defense startup building a virtual training ground for military AI&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 24, 10:16&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The UK government is backing a defense startup that makes a virtual environment for testing AI. Britain wants a sovereign capability to check whether military AI works before it is deployed for real. The summary does not give the investment size or the company's name.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows governments moving to evaluate AI systems before deployment, which is a precedent for AI assurance requirements.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/ai-and-ml/2026/11/24/uk-gov-invests-in-defense-startup-making-virtual-training-ground-for-ai/5311707"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/"&gt;Data centers are building their own natural gas power plants&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 24, 12:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Grid connection approvals can take as long as a decade. Some developers are building off-grid or behind-the-meter gas plants instead to power AI facilities. MIT Technology Review cites xAI among those taking this route.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Power, not chips, is increasingly the limit on AI capacity, and self-built gas generation ties AI expansion to fossil fuels.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/"&gt;MIT Technology Review&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/11/whmcs-sql-injection-flaw-could-expose.html"&gt;WHMCS SQL injection lets anyone pull customer records and admin password hashes without login&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 24, 09:34&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A flaw in the WHMCS shopping cart, the billing and automation platform many web hosting companies run on, can expose customer records and administrator password hashes. No login is needed. WHMCS disclosed it with two other flaws that require a logged-in client, and released fixes. No exploitation has been reported.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Hosting providers hold their customers' data in this platform, so patch quickly, since unauthenticated SQL injection bugs tend to be exploited fast.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/11/whmcs-sql-injection-flaw-could-expose.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/hackers-bypass-alpine-linux-ssh-authentication/"&gt;'SSHole' OpenSSH flaw (CVE-2026-123158) lets attackers log into some Alpine Linux accounts with a 257-byte password&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 24, 12:25&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Remote attackers can sign in to certain Alpine Linux accounts without a valid password or SSH key. The flaw affects unpatched servers that use the musl C library, run without PAM and allow SSH password logins. OpenSSH has released a fix.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Alpine is common in containers and minimal servers, so review any host that still allows SSH password authentication.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/hackers-bypass-alpine-linux-ssh-authentication/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/elecbrakes-bluetooth-vulnerabilities-expose-trailers-to-forced-braking/"&gt;Elecbrakes Bluetooth flaws could let nearby attackers force trailer brakes on&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 24, 11:44&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Critical Bluetooth vulnerabilities in Elecbrakes controllers could let an attacker within range force trailer braking, potentially causing accidents. The summary does not say whether a patch is available.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This is a physical-safety example of weak wireless authentication in vehicle and trailer equipment.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/elecbrakes-bluetooth-vulnerabilities-expose-trailers-to-forced-braking/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/science/2026/11/24/bepicolombo-takes-the-long-way-around-mercury-after-software-glitch/5311825"&gt;BepiColombo takes a longer orbit around Mercury after a software glitch&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 24, 12:06&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A shortened burn left the probe in a 75-hour orbit. ESA says the December separation remains on schedule.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a reminder that software faults can degrade even well-planned missions, though ESA reports no schedule impact.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/science/2026/11/24/bepicolombo-takes-the-long-way-around-mercury-after-software-glitch/5311825"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/11/24/how-jensen-huangs-return-to-nvidia-made-the-world-trillions-richer"&gt;Huang's return added about $950B to Nvidia's value in one day&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 24, 12:37&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Euronews reports that Jensen Huang's return as CEO made him roughly $34 billion richer and lifted Nvidia's value by about $950 billion in a single day. Markets from New York to Seoul gained, and Europe got a smaller lift. Huang still faces the US Senate next week over the political fallout.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The size of the market reaction shows how much of the AI trade rests on one executive, while the political scrutiny remains open.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/11/24/how-jensen-huangs-return-to-nvidia-made-the-world-trillions-richer"&gt;Euronews Business&lt;/a&gt; · &lt;a href="https://www.euronews.com/2026/11/24/the-man-behind-nvidia-jensen-huangs-rise-and-dramatic-return"&gt;Euronews Business (profile)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/11/24/france-to-create-strategic-reserves-of-rare-earths-and-critical-metals"&gt;France to create strategic reserves of rare earths and critical metals&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 24, 12:47&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Macron announced the plan on Monday at a closed-door meeting with industrialists at the Élysée. The stockpiles will come with a 'joint purchases' mechanism. The summary does not give volumes or a budget.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is another sign of Western governments building supply-chain buffers for the minerals behind chips, batteries and defense.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/11/24/france-to-create-strategic-reserves-of-rare-earths-and-critical-metals"&gt;Euronews Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/11/24/business/kalshi-nyc-council.html"&gt;NYC Council investigation: 18-to-20-year-olds are losing money on Kalshi at a high rate&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 24, 11:04&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A City Council investigation into prediction-market companies found that young New Yorkers aged 18 to 20 are losing money at a high rate. The NYT reports the findings. The summary does not describe what action the council plans.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It adds to regulatory pressure on prediction markets and could shape age restrictions and consumer-protection rules.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/11/24/business/kalshi-nyc-council.html"&gt;NYT Business&lt;/a&gt;&lt;br&gt;
 &lt;/p&gt;</content>
   </entry>
 </feed>
