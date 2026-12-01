@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evening — Dec 1, 2026 — PulseBrief</title>
+  <link rel="alternate" type="application/atom+xml" title="PulseBrief Feed" href="feed.xml">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, system-ui, sans-serif; max-width: 720px; margin: 0 auto; padding: 24px 16px; color: #1a1a1a; line-height: 1.6; }
+    h1 { font-size: 1.6em; margin-bottom: 4px; }
+    h2 { font-size: 1.2em; margin-top: 32px; margin-bottom: 16px; color: #444; border-bottom: 1px solid #eee; padding-bottom: 8px; }
+    h3 { font-size: 1em; margin-top: 20px; margin-bottom: 4px; }
+    h3 a { color: #1a1a1a; text-decoration: none; border-bottom: 1px solid #ccc; }
+    h3 a:hover { border-color: #333; }
+    p { margin-bottom: 12px; }
+    blockquote { border-left: 3px solid #ddd; padding-left: 12px; color: #555; margin: 8px 0 12px; }
+    em { font-style: italic; }
+    a { color: #0066cc; }
+    hr { border: none; border-top: 1px solid #eee; margin: 32px 0; }
+    .meta { color: #888; font-size: 0.9em; }
+    .sources { font-size: 0.85em; color: #666; }
+    .nav { margin-bottom: 24px; font-size: 0.9em; }
+    .nav a { color: #0066cc; text-decoration: none; }
+    .brief-list { list-style: none; }
+    .brief-list li { padding: 8px 0; border-bottom: 1px solid #f0f0f0; }
+    .brief-list a { text-decoration: none; color: #1a1a1a; }
+    .brief-list .date { color: #888; font-size: 0.85em; }
+  </style>
+</head>
+<body>
+  <div class="nav"><a href="./">← All Briefs</a> · <a href="feed.xml">RSS</a></div>
+  <p><h1>PulseBrief's Evening Pulse</h1><br>
+<em>Mon, Nov 30, 13:00 → Mon, Nov 30, 18:00</em></p><br>
+<p><h2>Cyber Security</h2></p><br>
+<p><h3><a href="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/">Hackers actively exploiting critical WP Rocket flaw to run PHP on WordPress sites</a></h3><br>
+<em>Nov 30, 17:20</em></p><br>
+<p>Attackers are exploiting CVE-2026-125812, a critical flaw in the WP Rocket caching plugin that allows arbitrary PHP code execution on WordPress sites. Two sources cover it. The summaries seen do not give affected versions or the number of compromised sites.</p><br>
+<p><blockquote><em>This is a critical flaw with confirmed in-the-wild exploitation in a widely deployed plugin, so patch status needs checking now.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/">BleepingComputer</a></p><br>
+<p><h3><a href="https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html">Critical RabbitMQ OAuth2 flaw lets attackers mint admin tokens without credentials</a></h3><br>
+<em>Nov 30, 13:23</em></p><br>
+<p>Anyone who can reach the management port can obtain privileged tokens on deployments using the management plugin's OAuth2 login. They could then read, forge or delete messages. Maintainers disclosed it November 27 (GHSA-cfvg-5q96-8mhm). Fixed releases 4.4.1 and 4.3.8 have been available since November 16, and three outlets covered it. Exploitation in the wild is not reported.</p><br>
+<p><blockquote><em>Message brokers sit in the middle of production systems, and a no-credential admin path is a serious exposure if the management port is reachable.</em></blockquote></p><br>
+<p>Sources: <a href="https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html">The Hacker News</a> · <a href="https://cybersecuritynews.com/hackers-exploit-critical-rabbitmq-flaw/">Cybersecurity News</a></p><br>
+<p><h3><a href="https://www.theregister.com/cyber-crime/2026/11/30/microsoft-keeps-agent-framework-offline-after-malware-mess/5313365">Microsoft keeps Agent Framework repo offline after credential-stealing PyPI releases; 'TrojanPony' hits AI coding tools</a></h3><br>
+<em>Nov 30, 15:45</em></p><br>
+<p>The Register reports Microsoft has no timetable for restoring repo access to its Agent Framework after credential-stealing PyPI releases triggered cleanup warnings. Separately, Dark Reading reports the 'TrojanPony' campaign is spreading malware through poisoned coding-agent skills and plug-ins across 400+ repos, and MopsStealer infections are still spreading.</p><br>
+<p><blockquote><em>Together these show the AI agent and coding-tool supply chain is now an active target, including a major vendor's own framework.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.theregister.com/cyber-crime/2026/11/30/microsoft-keeps-agent-framework-offline-after-malware-mess/5313365">The Register</a> · <a href="https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos">Dark Reading</a></p><br>
+<p><h3><a href="https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/">AI-powered 'React2Keys' campaign stole 50,000+ credentials from 400 organizations</a></h3><br>
+<em>Nov 30, 13:39</em></p><br>
+<p>An automated, AI-driven credential theft campaign dubbed React2Keys took more than 50,000 credentials from 19,000 hosts across 400 organizations. A separate report counted 8,105 hosts running autonomous AI hacking frameworks as of a November 24 snapshot. That count measures infrastructure, not victims.</p><br>
+<p><blockquote><em>This is a large-scale example of AI-automated secret theft, so rotate exposed keys and tokens.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/">BleepingComputer</a> · <a href="https://cybersecuritynews.com/autonomous-ai-hacking-frameworks/">Cybersecurity News</a></p><br>
+<p><h3><a href="https://therecord.media/cyberattack-college-board-ai">College Board says attackers used 'sophisticated AI tools' to breach user accounts</a></h3><br>
+<em>Nov 30, 17:45</em></p><br>
+<p>The nonprofit behind the SAT and AP exams disclosed a cyberattack in which hackers used what it calls sophisticated AI tools. The summary seen gives no scale, data types or method details.</p><br>
+<p><blockquote><em>It is a high-profile breach of an education platform holding student data, and the company attributes it to AI-assisted attackers.</em></blockquote></p><br>
+<p>Sources: <a href="https://therecord.media/cyberattack-college-board-ai">The Record</a></p><br>
+<p><h3><a href="https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html">easyDNS breach update: customer AWS keys and mail password hashes exposed, key misuse reported</a></h3><br>
+<em>Nov 30, 17:02</em></p><br>
+<p>This updates earlier reports. easyDNS says it found an unauthorized login to its own AWS account last Wednesday. Customers reported unauthorized use of their stored AWS keys the same morning. Contact data and password hashes from easyMail were also exposed.</p><br>
+<p><blockquote><em>If you store cloud keys with a registrar or DNS provider, rotate them now, because misuse is confirmed.</em></blockquote></p><br>
+<p>Sources: <a href="https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html">The Hacker News</a></p><br>
+<p><h2>AI &amp; Machine Learning</h2></p><br>
+<p><h3><a href="https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/">Anthropic delays next model's pretraining six weeks as Amodei calls for laws to slow the frontier</a></h3><br>
+<em>Nov 30, 16:59</em></p><br>
+<p>TechCrunch reports Anthropic has delayed pretraining its next model by six weeks while CEO Dario Amodei calls for laws to slow frontier development. Critics say the company's lobbying and a leaked draft bill tell a different story. The delay and policy position are as reported by TechCrunch, and the coverage includes critics' views.</p><br>
+<p><blockquote><em>A leading lab pausing a frontier run and pushing for legal limits is a major signal on model timelines and AI regulation.</em></blockquote></p><br>
+<p>Sources: <a href="https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/">TechCrunch</a></p><br>
+<p><h3><a href="https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/">Rumor: a frontier lab may hold a factoring breakthrough that threatens encryption</a></h3><br>
+<em>Nov 30, 17:40</em></p><br>
+<p>MIT Technology Review explains the rumored math breakthrough that would make factoring large numbers far easier than thought. The story is unconfirmed and no lab is named in the summary seen. If true, it would have major consequences for widely used public-key encryption.</p><br>
+<p><blockquote><em>Even an unverified claim raises the urgency of post-quantum and crypto-migration planning.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/">MIT Technology Review</a></p><br>
+<p><h3><a href="https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/">Google backtracks on controversial AI training policy</a></h3><br>
+<em>Nov 30, 17:44</em></p><br>
+<p>Google reversed a contested AI training policy after criticism from consumer advocates and a law firm's investigation into its AI training practices. The summary seen does not describe the exact terms that changed.</p><br>
+<p><blockquote><em>Training-data and consent policies at the biggest AI vendors are under visible pressure, and this one gave way.</em></blockquote></p><br>
+<p>Sources: <a href="https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/">TechCrunch</a></p><br>
+<p><h3><a href="https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/">Google and Molecule.one use AI to discover a commercially relevant chemical reaction</a></h3><br>
+<em>Nov 30, 18:00</em></p><br>
+<p>Google and Molecule.one used AI to find a commercially relevant reaction, which TechCrunch frames as a step toward automated labs for drug discovery and materials science. Details on the reaction and validation are limited in the summary seen.</p><br>
+<p><blockquote><em>It is a concrete case of AI producing usable scientific output, not just assisting with it.</em></blockquote></p><br>
+<p>Sources: <a href="https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/">TechCrunch</a></p><br>
+<p><h3><a href="https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/">Apple signs news publisher deals to make Siri AI more useful</a></h3><br>
+<em>Nov 30, 16:05</em></p><br>
+<p>Apple is forging partnerships with major media brands and local outlets for its Siri AI. Other AI companies face lawsuits over their use of news content. Terms and partner names are not given in the summary seen.</p><br>
+<p><blockquote><em>Licensing instead of litigating is a contrast to other AI vendors and may become a model for content access.</em></blockquote></p><br>
+<p>Sources: <a href="https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/">TechCrunch</a></p><br>
+<p><h3><a href="https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html">ThreatBook pulls open-source CyberStrikeAI after attackers use it to automate attacks</a></h3><br>
+<em>Nov 30, 13:04</em></p><br>
+<p>China-based ThreatBook, which acquired the AI penetration-testing platform in late September, says it is discontinuing the tool and has removed it from GitHub and other open-source communities. It cited abuse by threat actors. This is a vendor statement. Separately, a forum seller is offering to install the ARTEX AI pentest platform for $250, though those claims are unverified.</p><br>
+<p><blockquote><em>Dual-use AI offensive tooling is being weaponized quickly, and taking code down after release rarely stops copies.</em></blockquote></p><br>
+<p>Sources: <a href="https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html">The Hacker News</a> · <a href="https://cybersecuritynews.com/artex-ai-sold-as-service/">Cybersecurity News</a></p><br>
+<p><h2>Technology</h2></p><br>
+<p><h3><a href="https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks/">Google expands SMS verification to resolve wrongful automated account suspensions</a></h3><br>
+<em>Nov 30, 15:07</em></p><br>
+<p>After its automated systems wrongly locked out a user (@itsnoahd), Google confirmed the error and said it is expanding SMS verification for suspended accounts. It said the case had nothing to do with Gemini or Antigravity. Three sources cover the story.</p><br>
+<p><blockquote><em>Automated lockouts of a core identity account are a business-continuity risk, and Google is changing the recovery path.</em></blockquote></p><br>
+<p>Sources: <a href="https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks/">TechCrunch</a> · <a href="https://cybersecuritynews.com/google-confirms-account-suspension-error/">Cybersecurity News</a></p><br>
+<p><h3><a href="https://www.theregister.com/networks/2026/11/30/us-tells-network-operator-retn-to-pack-its-bags/5313402">US orders UK-based network operator RETN to end covered services by January 1</a></h3><br>
+<em>Nov 30, 18:00</em></p><br>
+<p>The Register reports the US told RETN, headquartered in the UK, to end covered services by January 1 over undisclosed security concerns. No details of the concerns are given in the summary seen.</p><br>
+<p><blockquote><em>It is a government action against a carrier on security grounds that could affect network paths and telecom supply-chain decisions.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.theregister.com/networks/2026/11/30/us-tells-network-operator-retn-to-pack-its-bags/5313402">The Register</a></p><br>
+<p><h3><a href="https://www.nytimes.com/2026/11/30/podcasts/the-daily/ai-gemini-schools-remove-google-search.html">Why AI is pitting schools against Google</a></h3><br>
+<em>Nov 30, 16:11</em></p><br>
+<p>Google's refusal to unbundle AI features from search for students has led some large US school districts to consider removing Google from classrooms, according to the NYT. The summary seen does not name the districts.</p><br>
+<p><blockquote><em>Bundled AI features are creating real procurement pushback from institutional customers.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.nytimes.com/2026/11/30/podcasts/the-daily/ai-gemini-schools-remove-google-search.html">NYT Technology</a></p><br>
+<p><h3><a href="https://www.theregister.com/networks/2026/11/30/ai-barely-dents-mobile-traffic-as-ericsson-warns-of-heavier-demands-ahead/5313321">Ericsson: AI barely dents mobile traffic so far, but heavier demand is coming</a></h3><br>
+<em>Nov 30, 16:30</em></p><br>
+<p>On one network, generative-app share grew fivefold over 18 months, with uploads making up 30% of that traffic. Ericsson warns heavier demands are ahead. The data is from a single network.</p><br>
+<p><blockquote><em>It gives early evidence of how AI use is reshaping network load, which matters for carrier and infrastructure planning.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.theregister.com/networks/2026/11/30/ai-barely-dents-mobile-traffic-as-ericsson-warns-of-heavier-demands-ahead/5313321">The Register</a></p><br>
+<p><h3><a href="https://www.theregister.com/security/2026/11/30/norways-biggest-universities-resist-an-identity-crisis-made-in-america/5313264">Norway's biggest universities resist a mandated US-owned identity access system</a></h3><br>
+<em>Nov 30, 15:23</em></p><br>
+<p>NTNU and Oslo oppose the mandated US-owned access system over costs, missing features and data control. The Register covers the dispute. Outcome and vendor details are not in the summary seen.</p><br>
+<p><blockquote><em>Data sovereignty concerns over US-owned identity infrastructure are shaping European public-sector tech choices.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.theregister.com/security/2026/11/30/norways-biggest-universities-resist-an-identity-crisis-made-in-america/5313264">The Register</a></p><br>
+<p><h2>Business &amp; Markets</h2></p><br>
+<p><h3><a href="https://www.nytimes.com/2026/11/30/business/nvidia-compliance-officer-chips.html">Nvidia tightens chip controls with a chief compliance officer and location-tracking requirements</a></h3><br>
+<em>Nov 30, 17:08</em></p><br>
+<p>Nvidia will hire a chief compliance officer and require overseas chip buyers to track the location of its technology. The company said it looks forward to working with Congress and the Administration to combat smuggling and diversion. Separately, Gigabyte says Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer. Two outlets cover the Nvidia move, and the actions are company statements.</p><br>
+<p><blockquote><em>Smuggling pressure is forcing the dominant AI chip vendor to add compliance controls that affect buyers and distributors worldwide.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.nytimes.com/2026/11/30/business/nvidia-compliance-officer-chips.html">NYT Business</a> · <a href="https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/">TechCrunch</a> · <a href="https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/">TechCrunch (Gigabyte)</a></p><br>
+<p><h3><a href="https://www.euronews.com/2026/11/30/eu-tells-washington-not-to-impose-its-china-chip-restrictions-on-europe">EU tells Washington not to impose China chip restrictions on Europe</a></h3><br>
+<em>Nov 30, 17:57</em></p><br>
+<p>EU trade Commissioner Maroš Šefčovič defended the bloc's export controls, insisting there was no leakage. A US bill threatens restrictions that could hit Dutch chip-equipment giant ASML.</p><br>
+<p><blockquote><em>A US-EU split over chip export controls could hit semiconductor equipment supply chains and market access.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.euronews.com/2026/11/30/eu-tells-washington-not-to-impose-its-china-chip-restrictions-on-europe">Euronews Business</a></p><br>
+<p><h3><a href="https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/">Eight-month-old CPU startup Nuvacore hits $2.2B valuation on $200M Series A</a></h3><br>
+<em>Nov 30, 15:11</em></p><br>
+<p>Nuvacore raised a $200 million Series A led by Coatue, valuing the next-generation CPU startup at $2.2 billion. The summary seen gives no product or customer details.</p><br>
+<p><blockquote><em>It shows investors are still funding challengers in AI-era compute at very high valuations.</em></blockquote></p><br>
+<p>Sources: <a href="https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/">TechCrunch</a></p><br>
+<p><h3><a href="https://news.crunchbase.com/ai/enterprise-ai-roi-pilots-spending-predictions-madrona-matt-mcilwain/">Madrona survey: 74% of execs expect higher AI spend, but 83% put under half of pilots into use (VC firm's own survey)</a></h3><br>
+<em>Nov 30, 13:00</em></p><br>
+<p>Madrona surveyed 150 senior executives. 74% expect to spend more on AI over the next year, yet 83% moved fewer than half of their AI pilots into everyday use. The data comes from a venture firm's own report, not an independent study.</p><br>
+<p><blockquote><em>It points to a gap between enterprise AI budgets and production results.</em></blockquote></p><br>
+<p>Sources: <a href="https://news.crunchbase.com/ai/enterprise-ai-roi-pilots-spending-predictions-madrona-matt-mcilwain/">Crunchbase News</a></p><br>
+<p><h3><a href="https://www.theregister.com/security/2026/11/30/ofcom-slaps-porn-providers-with-875k-in-fines-for-skipping-age-checks/5313325">Ofcom fines porn providers £875K for skipping age checks</a></h3><br>
+<em>Nov 30, 13:52</em></p><br>
+<p>The UK regulator issued £875K in fines to porn providers that skipped age checks. The Register notes Ofcom has plenty of practice issuing penalties but less success collecting them overseas.</p><br>
+<p><blockquote><em>It is a live test of whether the UK's age-verification rules can be enforced against offshore operators.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.theregister.com/security/2026/11/30/ofcom-slaps-porn-providers-with-875k-in-fines-for-skipping-age-checks/5313325">The Register</a><br>
+</p>
+</body>
+</html>
