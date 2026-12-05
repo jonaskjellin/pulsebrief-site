@@ -5,7 +5,75 @@
   <link href="https://jonaskjellin.github.io/pulsebrief-site/feed.xml" rel="self"/>
   <link href="https://jonaskjellin.github.io/pulsebrief-site/"/>
   <id>https://jonaskjellin.github.io/pulsebrief-site/</id>
-  <updated>2026-12-05T14:15:40.975Z</updated>
+  <updated>2026-12-05T19:13:46.524Z</updated>
+  <entry>
+    <title>Afternoon — Dec 5, 2026</title>
+    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-05-afternoon.html"/>
+    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-05-afternoon.html</id>
+    <updated>2026-12-05T19:13:46.524Z</updated>
+    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Afternoon Pulse&lt;/h1&gt;&lt;br&gt;
+&lt;em&gt;Sat, Dec 5, 07:00 → Sat, Dec 5, 13:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"&gt;Veeam and OpenEMR flaws under active exploitation; Canadian Cyber Centre flags two critical Veeam Service Provider Console bugs&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 5, 12:04&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Canadian Centre for Cyber Security says two flaws in Veeam Service Provider Console, patched in August in version 9.3.0.35057, are now exploited in the wild. One is CVE-2026-58072 (CVSS 9.0), an arbitrary file write on the management server. The Hacker News groups this with the OpenEMR exploitation reported earlier, ten flaws in all. This adds CVE and version detail to the earlier Veeam and OpenEMR coverage.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Backup and health-record systems are being hit after patches exist, so confirm Veeam is on 9.3.0.35057 or later and OpenEMR is current.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/teamcity-vulnerability-exploited/"&gt;Update: TeamCity exploitation traced to December 3 by watchTowr; no account needed to impersonate a build agent&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 5, 12:52&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Attackers targeted CVE-2026-136858 in JetBrains TeamCity On-Premises one day after disclosure. watchTowr's decoy network detected attempts on December 3. The flaw lets an unauthenticated attacker impersonate an authorized build agent. Cybersecurity News and earlier reports from BleepingComputer and SecurityWeek agree on the exploitation.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A hijacked CI/CD server is a supply-chain foothold, so patch on-prem TeamCity and review builds since December 3.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/teamcity-vulnerability-exploited/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability/"&gt;Update: CISA KEV entry for Azure API Management flaw CVE-2026-139934 requires forensic review as well as patching&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 5, 07:30&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;CISA added the critical Azure API Management authorization flaw to its Known Exploited Vulnerabilities catalog on December 4. It allows unauthorized administrative operations, and the federal deadline is December 7. The entry also requires forensic steps. This is the Microsoft flaw from the earlier three-flaw KEV addition, now with its CVE.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;If you run Azure API Management, check for unauthorized admin changes as well as applying the fix.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/nist-quantum-vulnerable-encryption/"&gt;NIST to speed retirement of quantum-vulnerable cryptography after Anthropic research&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 5, 07:47&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;In a December 3 statement, NIST said it will soon publish a tighter phaseout schedule for cryptography that future quantum computers could break. It urged public and private organizations to move their highest-risk systems to post-quantum cryptography first. Cybersecurity News ties the statement to Anthropic's research. It follows the NSA and CISA warnings and Chrome's plan to distrust P-256 CA keys from March 15, 2027.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A federal standards body is now setting a firmer timeline, so cryptographic inventories and migration plans need owners and dates.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/nist-quantum-vulnerable-encryption/"&gt;Cybersecurity News&lt;/a&gt; · &lt;a href="https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.anthropic.com/news/joint-statement-cryptography"&gt;Anthropic and OpenAI issue joint statement on cryptography weaknesses (vendor announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 5, 10:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Both labs published matching statements on recent advances in cryptography. Anthropic says its researchers separately found weaknesses in some cryptography used online while testing unreleased models. Both back the US government's call to move quickly to NIST's post-quantum standards, which they say are unaffected. The statements do not name the affected algorithms in the summaries seen.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Two rival frontier labs are jointly confirming that AI testing found real cryptographic weaknesses, which settles the speculation about the browser and agency moves.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.anthropic.com/news/joint-statement-cryptography"&gt;Anthropic News&lt;/a&gt; · &lt;a href="https://openai.com/index/joint-statement-recent-advances-cryptography"&gt;OpenAI News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems"&gt;Google Play Integrity locks out alternative operating systems&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 5, 07:44&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A Consumer Rights Wiki entry documenting how Google Play Integrity blocks apps on alternative Android-based operating systems drew 653 points and 296 comments on Hacker News. It is a community-maintained page, not a Google announcement.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Attestation checks that lock out non-standard operating systems affect anyone running de-Googled or custom devices that need banking or work apps.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems"&gt;Consumer Rights Wiki (via Hacker News)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647"&gt;UK MPs probe energy and community costs of Britain's AI infrastructure push&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 5, 10:24&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A parliamentary committee wants to know what very large data centres will mean for energy bills and local communities. The Register reports the inquiry as scrutiny of the government's AI infrastructure ambitions. It is an inquiry, not a policy decision.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Power and local acceptance are limiting factors for data centre capacity, and this inquiry shows political pressure building on both.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://calmatters.digitaldemocracy.org/bills/b-29278"&gt;California bill would require businesses to offer customers human support&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 5, 09:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A California bill that would require businesses to give customers access to human support drew 526 points and 319 comments on Hacker News. The post links to the bill text on CalMatters' Digital Democracy. The summary seen does not give the bill's status or scope.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;If it passes, companies that have replaced support with chatbots would need a human fallback, and the bill is a sign of consumer-protection rules aimed at automated service.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://calmatters.digitaldemocracy.org/bills/b-29278"&gt;CalMatters Digital Democracy (via Hacker News)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html"&gt;House releases transcript of Jensen Huang's nearly 11-hour closed-door testimony&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 5, 09:22&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The House released the transcript of Huang's closed-door testimony, given Tuesday, and the NYT published five takeaways from it. This comes after his Senate Banking Committee appearance, Nvidia's delayed quarterly filing and talk of a possible return to Congress.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The transcript gives the first full record of what Nvidia's CEO told lawmakers about chips smuggled into China, which could shape further scrutiny and export enforcement.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html"&gt;Chinese reaction to Huang's grilling: sympathy, some alleging a racial dimension, and a hardening US consensus on chip controls&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 5, 10:55&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The NYT reports that some Chinese commentators saw a racial dimension in the hearings. Analysts it quotes see a hardening bipartisan US consensus for tougher controls on advanced chip exports. The racial framing is from commentators, not an established finding.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The reaction points to a more hostile environment for chip export policy, which affects AI hardware supply and US-China tech relations.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/05/business/ps5-gta-6-sony-buyers.html"&gt;Grand Theft Auto VI demand leaves PlayStation 5 'sold out everywhere'&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 5, 11:01&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The NYT reports fans who waited more than a decade for the game are finding PS5 consoles sold out and listed at very high prices online. The summary seen gives no unit or sales figures from Sony.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A single game release is driving hardware shortages and resale prices, which is a consumer demand signal for Sony and the games industry heading into the holidays.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/05/business/ps5-gta-6-sony-buyers.html"&gt;NYT Business&lt;/a&gt;&lt;br&gt;
+&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Morning — Dec 5, 2026</title>
     <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-05-morning.html"/>
@@ -1855,89 +1923,6 @@
 &lt;p&gt;Politico EU published a guide to Spain's election this Sunday, covering the key players and how to follow the results. The summary seen gives no polling details.&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The outcome of the election will shape Spanish policy and EU dynamics, and the result lands over the weekend.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.politico.eu/article/nine-things-you-need-to-read-spanish-election/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Politico EU&lt;/a&gt;&lt;br&gt;
-&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Evening — Nov 28, 2026</title>
-    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-11-28-evening.html"/>
-    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-11-28-evening.html</id>
-    <updated>2026-11-28T00:00:09.666Z</updated>
-    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Evening Pulse&lt;/h1&gt;&lt;br&gt;
-&lt;em&gt;Fri, Nov 27, 13:00 → Fri, Nov 27, 18:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/hackers-break-u-s-air-force-cloud/"&gt;US Air Force Cloud One platform reportedly breached, latest in a string of federal hacks&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 27, 15:01&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Hackers reportedly broke into Cloud One, the Air Force's main cloud computing platform, putting military, personnel and logistics data at risk. Reuters, citing three people familiar, says two of them said it was discovered during upgrade work. Attribution has not been determined, and the Air Force has not been quoted in the coverage seen. BleepingComputer ties it to a recent wave of attacks on US agencies including the FBI, CIA and Treasury.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A breach of core military cloud infrastructure, on top of other federal intrusions this month, is a top-tier government-security story.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/hackers-break-u-s-air-force-cloud/"&gt;Cybersecurity News&lt;/a&gt; · &lt;a href="https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/freezer-control-cyberattack/"&gt;Hackers set freezer controls to 100°C at Slovenian meat plant, then lock technicians out&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 27, 15:52&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Attackers changed a freezer chamber's temperature setting to 100°C at Salamerija Alpija, a meat processing plant in Tolmin, Slovenia. When a service technician tried to sign in to the cooling control system, access was blocked and his screen showed a photo of Italian minister Matteo Salvini with a caption. Coverage is a single source and gives no attacker or damage details.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a physical-impact OT attack on food-chain infrastructure, following this week's Wyoming uranium shutdown.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/freezer-control-cyberattack/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html"&gt;Suspected Vietnam-linked 'WeaveLotus' group targets Southeast Asian governments and militaries&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 27, 17:36&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;SOCRadar attributes a previously undocumented set of intrusions to a Vietnam-sponsored group it calls WeaveLotus. The targets are military, government and legislative organizations, and the aim is intelligence on South China Sea defense and military agreements. The activity comprises five intrusions, including in Thailand.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a new state-linked espionage cluster in a geopolitically sensitive region, and the attribution is from a single vendor report.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer"&gt;Credit card skimming scripts using WebRTC reported on popular shopping sites&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 27, 16:40&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A report from InfoHawk says Black Friday skimmers are using WebRTC to steal card data on popular shopping sites. The post drew 390 points and 200 comments on Hacker News. The summary seen gives no list of affected sites, so details remain to be verified.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;WebRTC-based exfiltration can slip past defenses that watch ordinary web requests, and it lands in peak shopping season.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer"&gt;InfoHawk&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=50668145"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc"&gt;'God Mode' flaws in visa and immigration systems could have disrupted border entry in six countries&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 27, 15:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Dark Reading reports that several vulnerabilities in online visa and immigration systems could have let attackers disrupt traveler entry into Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji and Ghana. The coverage says 'could have', so it does not describe confirmed exploitation.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Border-control platforms are critical national infrastructure, and web-app flaws there carry outsized operational risk.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc"&gt;Dark Reading&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://therecord.media/japan-education-ministry-cyberattack"&gt;Japan's education ministry discloses breach of government procurement system&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 27, 15:15&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Hackers breached the ministry's procurement system, potentially exposing records containing business information and email addresses. The ministry disclosed it earlier this week. No attacker or scale has been reported.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Exposed supplier contact data is useful for follow-on phishing against government vendors.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://therecord.media/japan-education-ministry-cyberattack"&gt;The Record&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.politico.eu/article/wed-be-stupid-not-to-poland-defends-300m-military-ai-deal-with-palantir/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Poland defends $300M military AI deal with Palantir despite US-dependence concerns&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 27, 15:41&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Poland's defense minister said it would be 'wrong' not to use the software and that Warsaw would be 'stupid' not to. The deal is worth about $300M. Critics are worried about reliance on American technology.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows how military AI procurement is colliding with Europe's tech-sovereignty debate, which is also visible in this morning's coverage of Europe's AI stack.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.politico.eu/article/wed-be-stupid-not-to-poland-defends-300m-military-ai-deal-with-palantir/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Politico EU&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/off-prem/2026/11/27/uk-government-rejects-national-consultation-on-ai-datacenters/5312501"&gt;UK government rejects national consultation on AI datacenters&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 27, 13:38&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Ministers point to project-level environmental checks instead of a national consultation. A petition calling for one has passed 39,000 signatures.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It signals the UK is prioritizing speed of AI infrastructure build-out over broader public review, a trend also seen in local fights in the US.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/off-prem/2026/11/27/uk-government-rejects-national-consultation-on-ai-datacenters/5312501"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/applications/2026/11/27/lloyds-and-bank-of-scotland-apps-fall-over-on-payday/5312566"&gt;Lloyds and Bank of Scotland apps fail on payday&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 27, 13:01&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The Lloyds and Bank of Scotland apps went down on Black Friday payday. The Register notes it is not the first time for the bank. No cause has been given in the coverage seen.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Repeated outages at a major UK retail bank on a peak-demand day are a resilience concern for customers and regulators.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/applications/2026/11/27/lloyds-and-bank-of-scotland-apps-fall-over-on-payday/5312566"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/public-sector/2026/11/27/bill-for-birminghams-oracle-debacle-reaches-128m/5312563"&gt;Bill for Birmingham's Oracle ERP debacle reaches £128M&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 27, 15:03&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The cost of the Birmingham City Council Oracle implementation has hit £128M. The Register says the true cost may be much higher given the delayed replacement of the SAP system that helped bankrupt the city.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a cautionary example of ERP migration risk in the public sector.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/public-sector/2026/11/27/bill-for-birminghams-oracle-debacle-reaches-128m/5312563"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/personal-tech/2026/11/27/smartphone-shipments-face-another-bleak-year-before-modest-2028-comeback/5312580"&gt;Smartphone shipments face another weak year before a modest 2028 recovery, Counterpoint says&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 27, 16:33&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Counterpoint forecasts a further 6% drop in shipments in 2027. Volumes are still expected to stay below 2025 levels by the end of the decade.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A prolonged handset slump affects device refresh cycles and supplier planning across the industry.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/personal-tech/2026/11/27/smartphone-shipments-face-another-bleak-year-before-modest-2028-comeback/5312580"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/11/27/business/fatih-birol-iea-cop31-electrification.html"&gt;IEA chief: climate talks imploded, but the 'age of electricity' rolls on&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 27, 16:18&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Fatih Birol, head of the International Energy Agency, said market forces, data centers and energy security are driving the clean transition regardless of the COP31 outcome.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It ties AI data center demand to energy-market direction, which feeds into infrastructure costs.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/11/27/business/fatih-birol-iea-cop31-electrification.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/11/27/trump-tariffs-brought-eu-and-indonesia-closer-on-trade-minister-tells-euronews"&gt;Trump tariffs pushed EU and Indonesia closer, Indonesian minister says&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 27, 15:29&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Indonesia's economic affairs minister Airlangga Hartarto told Euronews that US tariffs brought the two sides together. After a decade of talks they signed a trade deal last week, which he expects to lift trade by 50% in three years.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is another sign of trade partners diversifying away from the US, following the CPTPP expansion talks.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/11/27/trump-tariffs-brought-eu-and-indonesia-closer-on-trade-minister-tells-euronews"&gt;Euronews Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks"&gt;Matters.AI lands India's largest cybersecurity pre-Series A round (vendor-originated framing)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 27, 16:27&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The security startup combines four legacy security tools into an autonomous platform that uses AI to trace data lineage, analyze user intent and remediate threats. The funding amount is not in the summary seen, and the product description comes from the company's own framing as relayed by Dark Reading.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a funding signal for AI-driven data-security consolidation, but the claims are vendor-originated.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks"&gt;Dark Reading&lt;/a&gt;&lt;br&gt;
 &lt;/p&gt;</content>
   </entry>
 </feed>
