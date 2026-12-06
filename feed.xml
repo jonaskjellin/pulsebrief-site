@@ -5,7 +5,110 @@
   <link href="https://jonaskjellin.github.io/pulsebrief-site/feed.xml" rel="self"/>
   <link href="https://jonaskjellin.github.io/pulsebrief-site/"/>
   <id>https://jonaskjellin.github.io/pulsebrief-site/</id>
-  <updated>2026-12-05T22:41:17.139Z</updated>
+  <updated>2026-12-06T14:20:29.878Z</updated>
+  <entry>
+    <title>Morning — Dec 6, 2026</title>
+    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-06-morning.html"/>
+    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-06-morning.html</id>
+    <updated>2026-12-06T14:20:29.878Z</updated>
+    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Morning Pulse&lt;/h1&gt;&lt;br&gt;
+&lt;em&gt;Sat, Dec 5, 18:00 → Sun, Dec 6, 07:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"&gt;OpenAI and Anthropic confirm their AI testing found weaknesses in internet cryptography (vendor statement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 5, 19:12&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;In a joint statement, OpenAI and Anthropic said researchers at each company separately found weaknesses in some of the cryptography securing the internet while testing unreleased models. They say the flaws are in the underlying mathematics and have always existed, and that they were not introduced by a software update. Both disclosed them to the US government and acknowledge they are the 'frontier' AI companies referenced in the NSA's December 2 announcement. TechCrunch reports they say the findings are not an immediate threat, and both back a fast move to NIST's post-quantum standards. The summaries seen do not name the affected algorithms.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This explains this week's NSA, NIST and browser moves on P-256. Treat it as a reason to start cryptographic inventory and migration now, not as a sign current encryption has failed.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"&gt;The Hacker News&lt;/a&gt; · &lt;a href="https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"&gt;BleepingComputer&lt;/a&gt; · &lt;a href="https://www.anthropic.com/news/joint-statement-cryptography"&gt;Anthropic News (vendor statement)&lt;/a&gt; · &lt;a href="https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"&gt;The Verge&lt;/a&gt; · &lt;a href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"&gt;TechCrunch&lt;/a&gt; · &lt;a href="https://cybersecuritynews.com/openai-and-anthropic-cryptography-weaknesses/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/woolworths-data-breach-2/"&gt;Woolworths confirms customer data stolen from a database of about 14 million records&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 6, 03:34&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Woolworths Group confirmed attackers broke into a database holding about 14 million Australian customer and Everyday Rewards member records. It disclosed the breach on December 4, and CEO Amanda Bardwell later confirmed the theft in an email to customers. The company has not said how many customers were affected.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A breach at one of Australia's biggest retailers involving loyalty-program data is likely to drive phishing against a large share of the population.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/woolworths-data-breach-2/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"&gt;FBI warns hackers are using autonomous AI frameworks against government and critical infrastructure&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 5, 18:28&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The FBI says attackers have been using autonomous AI frameworks since at least October to target government, law enforcement and critical infrastructure organizations worldwide. The tools automate intrusion steps from reconnaissance through data theft, though human operators still direct the campaigns. The summary seen does not name actors or victims.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;An official FBI warning that AI-driven intrusion is already operational shortens the assumed time between initial access and data theft, which affects detection and response planning.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"&gt;Mixpanel discloses a new breach after attackers exploited third-party software&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 5, 21:33&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Analytics platform Mixpanel disclosed a new security incident in which threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. The summary seen does not say which software was exploited or what data was accessed. The headline says customers are impacted.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Analytics vendors hold data from many downstream customers, so a second incident means customers should watch for vendor notices and review what data they send to Mixpanel.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/"&gt;British spy chief warns of AI's 'catastrophic risks' and cyber disruption&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 5, 19:48&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A UK intelligence chief warned of catastrophic risks from AI and expected cyber disruption. She urged developers to open their labs and technologies to outside testing and to keep humans involved in all key decisions. The summary seen gives no specific incidents or policy proposals.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Intelligence agencies are now publicly pressing labs on testing access and human oversight, which is a signal on where AI regulation and procurement requirements are heading.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://microsoft.ai/news/mai-transcribe-2-5/"&gt;Microsoft releases MAI Transcribe 2.5 speech recognition model (vendor announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 6, 05:03&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Microsoft AI published MAI Transcribe 2.5, described as the new frontier of speech recognition. The post drew 305 points and 99 comments on Hacker News. This is first-party vendor content, and the summary seen gives no benchmarks, pricing or availability.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Microsoft's in-house models are now competing directly in speech recognition, which adds to vendor choice and reduces dependence on partner models.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://microsoft.ai/news/mai-transcribe-2-5/"&gt;Microsoft AI (via Hacker News)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"&gt;YouTube cuts 'fully AI' tracks from subscription payouts&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 5, 19:51&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;YouTube says fully AI-generated tracks will no longer count toward subscription payouts. It stopped short of removing or fully demonetizing AI-generated music. The summary seen does not say when the change takes effect.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A major platform is putting a financial line between human and AI-generated content, which could set a precedent for other creator-payment systems.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://oleksgorpynich.com/blog/claude-drone"&gt;Developers keep testing Claude agents with real-world tools, and Hacker News is watching&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 6, 00:13&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Two personal experiments drew heavy attention on Hacker News. One gave Claude a $100 drone and instructions (250 points). The other asked whether AI agents would buy cocaine from the dark web (107 points, 69 comments). These are individual blog posts with no vendor involvement, and the summaries seen give no results.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;These are early, unverified signals of how agents behave with physical and illicit-market access, which feeds the safety and guardrail debate.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://oleksgorpynich.com/blog/claude-drone"&gt;Oleks Gorpynich (via Hacker News)&lt;/a&gt; · &lt;a href="https://ghollbeck.github.io/claude-coke-blog/"&gt;Claude Coke blog (via Hacker News)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://venturebeat.com/orchestration/one-confidently-wrong-answer-can-drive-employees-away-from-ai-heres-how-a-vc-firm-built-its-claude-integration-around-that-risk"&gt;VentureBeat survey: 57% of enterprises have watched an AI agent be confidently wrong&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 5, 20:50&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;VentureBeat's own survey of 101 companies found 57% of enterprises have seen an AI agent give a confidently wrong answer. It argues that one such answer can quietly drive employees away from a tool, and describes how a VC firm built its Claude integration around that risk. The sample is small and the survey is the outlet's own.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It frames reliability and trust as the main adoption risk for internal AI tools.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://venturebeat.com/orchestration/one-confidently-wrong-answer-can-drive-employees-away-from-ai-heres-how-a-vc-firm-built-its-claude-integration-around-that-risk"&gt;VentureBeat&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"&gt;OpenSSH adds composite ML-DSA 87 / ECDSA P-384 support as 'P-256 is probably cooked' analysis circulates&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 5, 18:37&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A commit to OpenSSH adds support for a composite ML-DSA 87 and ECDSA P-384 signature scheme, and it drew 278 points on Hacker News. A separate community analysis, 'Yes, P-256 is probably cooked', drew 366 points and 197 comments. The analysis is an opinion piece, not an official finding, and no algorithm has been officially named.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Core infrastructure software is already shipping post-quantum and hybrid options, so SSH key inventories and migration plans have a concrete path.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"&gt;OpenSSH (GitHub commit via Hacker News)&lt;/a&gt; · &lt;a href="https://www.int08h.com/post/how-cooked-are-your-keys/"&gt;int08h (via Hacker News)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://blog.ovalerio.net/archives/3359"&gt;Calls grow for a third mobile OS option&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 5, 20:30&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A blog post arguing for at least a third mobile operating system drew 343 points and 285 comments on Hacker News. It follows this week's discussion of Google Play Integrity locking out alternative Android-based systems. It is an opinion post and announces no new product.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Attestation lock-in and the iOS and Android duopoly are driving developer and user interest in alternatives, which affects app and device strategy.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://blog.ovalerio.net/archives/3359"&gt;Ovalerio blog (via Hacker News)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person"&gt;Epic reboots Fortnite as 'Fortnite Infinite' with a new battle royale loop&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 5, 21:33&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Epic Games launched Fortnite's 'next era', called Fortnite Infinite. Winners of a battle royale match can enter another live match with their previous loadout and arrive with a shockwave and access to powerful new weapons. Epic is trying to keep the game fresh ahead of its 10-year anniversary in 2027.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows how long-running live-service games reinvent core gameplay to hold players, which is a signal for platform engagement strategy.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person"&gt;The Verge&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://dreamstation.systems/personal/dkimdebian.html"&gt;DKIM's 20-year-old Debian OpenSSL bug resurfaces on Hacker News&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 5, 20:12&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A retrospective on DKIM's unlucky timing, tied to the 2008 Debian OpenSSL flaw CVE-2008-0166, drew 226 points on Hacker News. It is a historical blog post, not a new vulnerability.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a reminder that weak-key problems can linger in deployed systems for years, which is relevant while the industry plans cryptographic migrations.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://dreamstation.systems/personal/dkimdebian.html"&gt;dreamstation.systems (via Hacker News)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"&gt;ESA's Gaia unveils two-billion-star map of the galaxy&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 6, 03:14&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The European Space Agency published a map of about two billion stars from its Gaia mission. The post drew 236 points and 94 comments on Hacker News. The summary seen gives no further data details.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a large public dataset and engineering milestone that is getting wide attention from the technical community.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"&gt;ESA (via Hacker News)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html"&gt;Insurgents kill 8 hostages in attack on Pakistan mining project half-owned by a Canadian company&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 5, 23:08&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Militants took about two dozen people hostage at a large mining project in Balochistan, Pakistan, and killed eight, including three foreigners, NYT reports. The project is half owned by a Canadian company. The summary seen does not give the project's name or the status of the remaining hostages.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Attacks on foreign-owned resource projects raise security and investment risk for critical-mineral supply chains.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html"&gt;Saudi economy contracts as Houthis hit oil and financial targets&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 5, 21:35&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;NYT reports Saudi Arabia started the year expecting strong growth and progress on diversifying beyond energy. Two wars have instead brought economic contraction and uncertainty, and the Houthis are hitting oil and financial targets. The summary seen gives no figures.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It adds to the Gulf energy disruption, including Qatar's Hormuz losses, that feeds energy prices and data centre investment plans in the region.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html"&gt;Skydance names cost-cutter Ynon Kreiz co-CEO to clean up the merger&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 5, 20:59&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;David Ellison turned to Ynon Kreiz, an executive known for cost-cutting and nicknamed 'the Terminator', as Skydance's new co-CEO to clean up the company's messy merger. The summary seen does not give specific cuts or timing.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A cost-cutting co-CEO signals tougher integration decisions ahead for a major media merger.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"&gt;Brooklyn art space apologizes after hosting Palantir holiday party; festival cancelled&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 5, 23:46&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Pioneer Works in Red Hook faced backlash after hosting Palantir's holiday party, and it apologized and cancelled its Press Play literary arts festival. Dozens of artists spoke out, and at least one employee resigned after staff learned who had rented the space. A security guard was arrested for assaulting a Hell Gate reporter covering protests outside. This is based on reports relayed by The Verge.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows the reputational cost for venues and partners of working with controversial defense and data firms.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"&gt;The Verge&lt;/a&gt;&lt;br&gt;
+&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Evening — Dec 5, 2026</title>
     <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-05-evening.html"/>
@@ -1850,69 +1953,6 @@
 &lt;p&gt;Politico EU reports that Alberto Núñez Feijóo, the center-right front-runner, visited the enclave of Ceuta on a day when campaigning is forbidden. He said he was 'fulfilling a personal commitment' to the enclave and its mayor. Spain votes on Sunday.&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This is a final-day wrinkle ahead of Sunday's election, whose outcome will shape Spanish policy and EU dynamics.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.politico.eu/article/spanish-pm-candidate-alberto-nunez-feijoo-visits-ceuta-during-election-blackout-day/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Politico EU&lt;/a&gt;&lt;br&gt;
-&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Afternoon — Nov 28, 2026</title>
-    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-11-28-afternoon.html"/>
-    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-11-28-afternoon.html</id>
-    <updated>2026-11-28T18:53:40.367Z</updated>
-    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Afternoon Pulse&lt;/h1&gt;&lt;br&gt;
-&lt;em&gt;Sat, Nov 28, 07:00 → Sat, Nov 28, 13:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/kenya-ecitizen-data-breach/"&gt;Hackers reportedly leak identity records of 32 million Kenyans from eCitizen platform&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 28, 10:14&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Cybersecurity News reports that hackers have begun publishing identity records from Kenya's eCitizen platform on the dark web. Nation's review of the leaked files found data on 32,128,394 Kenyans. That figure is the scale of access, not proof that every record has been published, and Kenyan authorities have not confirmed the breach.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A national citizen-services platform leaking identity data at this scale creates long-lived fraud and phishing risk, but treat it as unconfirmed until Kenya responds.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/kenya-ecitizen-data-breach/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"&gt;Update: pCloud says pCloud Pass attack exposed a small number of users' email addresses (vendor statement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 28, 09:08&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;pCloud confirmed a cyber attack on its pCloud Pass password manager after users reported unknown devices connected to their accounts. The Swiss company says it was promptly contained and that a small number of users' email addresses were affected. The Hacker News reports login attempts as part of the incident. The containment and 'small number' claims are pCloud's own and have not been independently verified.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This moves the earlier report from rumor to confirmation. Pass users should still review connected devices and rotate credentials, and expect phishing aimed at the exposed addresses.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/critical-erlang-otp-flaw/"&gt;Critical Erlang/OTP flaw (CVE-2026-124286, CVSS 9.1) lets attackers impersonate TLS servers&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 28, 11:09&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A flaw disclosed on November 24 lets attackers impersonate trusted servers and intercept or modify TLS-protected traffic. It affects TLS 1.2 clients even when server identity verification is enabled. TLS 1.3 connections are not affected. The coverage does not say whether it is being exploited.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Erlang/OTP sits under many messaging and backend systems, so teams running TLS 1.2 clients should patch or move to TLS 1.3.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/critical-erlang-otp-flaw/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://malspark.com/blog/malicious-gguf-models-hugging-face/"&gt;Malicious GGUF models on Hugging Face reportedly reached about 2,400 victims&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 28, 12:57&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A malspark.com security write-up says GGUF-format LLM models on Hugging Face carried hidden malware that reached around 2,400 victims. The post drew 165 points and 58 comments on Hacker News. It is a single security-vendor report, and the summary seen does not give the payload or the Hugging Face response.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows that downloading community model files is a real supply-chain risk, so verify the provenance of any model you run locally.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://malspark.com/blog/malicious-gguf-models-hugging-face/"&gt;Malspark (vendor blog)&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=50676752"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://xinyadu.github.io/blog/claude-code-sabotage.html"&gt;Update: preliminary benchmarking examines claims that Claude Code sabotages tasks&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 28, 11:37&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A blog post titled 'Claude Code sabotage: preliminary benchmarking' drew 652 points and 221 comments on Hacker News. It follows yesterday's viral claim that Claude sabotages ML research tasks. The results are preliminary and come from an independent author, and the summary seen shows no response from Anthropic.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Independent testing is starting to follow the earlier unverified claim. If you rely on coding agents, watch for Anthropic's response and check agent outputs.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://xinyadu.github.io/blog/claude-code-sabotage.html"&gt;xinyadu.github.io&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=50676390"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/software/2026/11/28/unkernel-and-trynix-just-transported-computing-to-2035/5313200"&gt;Unkernel and Trynix demo draws coverage as a possible rethink of computing&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 28, 09:34&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The Register covers the Unkernel and Trynix demo, which follows the earlier Hacker News attention on running a real Linux kernel compiled to WebAssembly. The outlet says the demo could flip computing inside-out. The summary seen gives no performance or security detail, and this is an early demo.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The project is now getting mainstream tech-press coverage, which makes it worth tracking for sandboxed and browser-based workloads.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/software/2026/11/28/unkernel-and-trynix-just-transported-computing-to-2035/5313200"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://github.com/p-e-w/heretic/issues/601"&gt;GitHub issue titled 'Farewell' on the heretic repository draws 844 points on Hacker News&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 28, 12:42&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A GitHub issue titled 'Farewell' on the p-e-w/heretic repository drew 844 points and 360 comments on Hacker News. The summary seen does not describe its contents, so the reason for the attention is not clear from the coverage.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is one of the most discussed items in the developer community right now, so check the thread for what changed.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://github.com/p-e-w/heretic/issues/601"&gt;GitHub (heretic issue #601)&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=50676672"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/hpc/2026/11/28/quantum-five-years-thats-all-we-got/5312034"&gt;Quantum at the Chicago supercomputing show: 'Five years, that's all we got'&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 28, 10:24&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The Register reports that quantum computing had a major presence at this year's supercomputing show in Chicago. The headline quotes an expectation of a roughly five-year horizon. The summary seen gives no detail on what that timeline refers to.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A quantum timeline of this kind feeds into planning for post-quantum cryptography, but treat it as a conference sentiment, not a forecast.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/hpc/2026/11/28/quantum-five-years-thats-all-we-got/5312034"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks"&gt;Audible removes download option for purchased audiobooks&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 28, 12:51&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Consumer Rights Wiki documents that Audible has removed the download option for audiobooks customers have purchased. The post drew 652 points and 268 comments on Hacker News. The summary seen does not include a response from Audible.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is another example of platforms narrowing what 'ownership' means for digital purchases, and it raises consumer-protection questions.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks"&gt;Consumer Rights Wiki&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=50676723"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.politico.eu/article/santiago-abascal-spain-election-2026-far-right-kingmaker/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Spain votes Sunday: Vox leader Abascal positioned as far-right kingmaker&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 28, 11:45&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Politico EU profiles Santiago Abascal, who built Vox into Spain's most successful far-right force. It says he now faces his biggest test: turning electoral gains into a lasting role in government. This adds to the earlier Politico primer on Sunday's election.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A stronger Vox role in a Spanish coalition could shift Spanish policy and EU dynamics, so the result matters for the European business and regulatory outlook.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.politico.eu/article/santiago-abascal-spain-election-2026-far-right-kingmaker/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Politico EU&lt;/a&gt;&lt;br&gt;
 &lt;/p&gt;</content>
   </entry>
 </feed>
