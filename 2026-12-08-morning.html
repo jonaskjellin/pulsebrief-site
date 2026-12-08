@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Morning — Dec 8, 2026 — PulseBrief</title>
+  <link rel="alternate" type="application/atom+xml" title="PulseBrief Feed" href="feed.xml">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, system-ui, sans-serif; max-width: 720px; margin: 0 auto; padding: 24px 16px; color: #1a1a1a; line-height: 1.6; }
+    h1 { font-size: 1.6em; margin-bottom: 4px; }
+    h2 { font-size: 1.2em; margin-top: 32px; margin-bottom: 16px; color: #444; border-bottom: 1px solid #eee; padding-bottom: 8px; }
+    h3 { font-size: 1em; margin-top: 20px; margin-bottom: 4px; }
+    h3 a { color: #1a1a1a; text-decoration: none; border-bottom: 1px solid #ccc; }
+    h3 a:hover { border-color: #333; }
+    p { margin-bottom: 12px; }
+    blockquote { border-left: 3px solid #ddd; padding-left: 12px; color: #555; margin: 8px 0 12px; }
+    em { font-style: italic; }
+    a { color: #0066cc; }
+    hr { border: none; border-top: 1px solid #eee; margin: 32px 0; }
+    .meta { color: #888; font-size: 0.9em; }
+    .sources { font-size: 0.85em; color: #666; }
+    .nav { margin-bottom: 24px; font-size: 0.9em; }
+    .nav a { color: #0066cc; text-decoration: none; }
+    .brief-list { list-style: none; }
+    .brief-list li { padding: 8px 0; border-bottom: 1px solid #f0f0f0; }
+    .brief-list a { text-decoration: none; color: #1a1a1a; }
+    .brief-list .date { color: #888; font-size: 0.85em; }
+  </style>
+</head>
+<body>
+  <div class="nav"><a href="./">← All Briefs</a> · <a href="feed.xml">RSS</a></div>
+  <p><h1>PulseBrief's Morning Pulse</h1><br>
+<em>Mon, Dec 7, 18:00 → Tue, Dec 8, 07:00</em></p><br>
+<p><h2>Cyber Security</h2></p><br>
+<p><h3><a href="https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/">NHN Cloud hypervisor breached through NVIDIA GPU driver flaws, hitting Korea's national AI datacenter</a></h3><br>
+<em>Dec 7, 23:15</em></p><br>
+<p>NHN Cloud confirmed attackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. The Register reports the hypervisor was breached and guest VMs began behaving oddly, and ties the incident to Korea's national AI datacenter. The summaries seen do not give the specific CVEs, the attacker, or the number of affected tenants.</p><br>
+<p><blockquote><em>A hypervisor-level compromise through a GPU driver shows AI infrastructure drivers are now a path into the virtualization layer, so check GPU host driver patch status.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/">BleepingComputer</a> · <a href="https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179">The Register</a></p><br>
+<p><h3><a href="https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html">AI-assisted intruder steals about 9,000 MFA secrets from Apereo CAS servers, hitting three victims in five days</a></h3><br>
+<em>Dec 7, 18:50</em></p><br>
+<p>CrowdStrike Counter Adversary Operations describes a 'human guided agentic attack' between October 4 and 9 that used an LLM-assisted workflow against three entities. Each attack was faster and more technically complex than the last, and the attacker compromised Apereo CAS servers and took roughly 9,000 MFA secrets. The Register covers what looks like the same activity, saying an AI agent helped an intruder raid a logistics firm and two insurers in five days and faked sign-in credentials. The link between the two reports is inferred from matching details, and the actor is unknown.</p><br>
+<p><blockquote><em>This is a documented case of AI-driven intrusion tempo against single sign-on infrastructure, and stolen MFA secrets mean affected organizations must reset them, not just patch.</em></blockquote></p><br>
+<p>Sources: <a href="https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html">The Hacker News</a> · <a href="https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159">The Register</a></p><br>
+<p><h3><a href="https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/">AARP takes online systems offline over AI-related security concerns</a></h3><br>
+<em>Dec 8, 02:25</em></p><br>
+<p>AARP has pulled some online systems offline to strengthen security safeguards, citing rapid changes in artificial intelligence. Access to member accounts and services is disrupted. The summary seen does not confirm a breach or give a restoration timeline.</p><br>
+<p><blockquote><em>A large organization taking services down pre-emptively because of AI-driven threats is a notable signal, and members should expect phishing that exploits the outage.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/">BleepingComputer</a></p><br>
+<p><h3><a href="https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/">Update: HashiCorp breach confirmed as bot-account compromise across 12 repos including Vault and Terraform providers</a></h3><br>
+<em>Dec 7, 19:25</em></p><br>
+<p>BleepingComputer reports attackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, likely stealing release-signing credentials. This builds on earlier researcher claims and adds the specific mechanism of malicious workflows. The summary seen does not say whether any tampered releases have shipped.</p><br>
+<p><blockquote><em>Stolen signing credentials for core infrastructure-as-code tools undermine update trust, so keep upgrades paused until HashiCorp guidance on key rotation appears.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/">BleepingComputer</a></p><br>
+<p><h3><a href="https://www.theregister.com/on-prem/2026/12/07/exchange-gets-another-emergency-workaround-as-attackers-exploit-unpatched-flaw/5314998">Update: Exchange zero-day gets a second emergency workaround as exploitation continues</a></h3><br>
+<em>Dec 7, 18:03</em></p><br>
+<p>The Register reports Microsoft issued another emergency workaround for the unpatched Outlook Web Access flaw being exploited on on-premises Exchange. The protection blocks calendar printing, may disrupt inline images, and leaves Internet Explorer sessions exposed. Microsoft has still not shipped a patch, according to the summaries seen.</p><br>
+<p><blockquote><em>Mitigations carry operational trade-offs and gaps, so on-prem Exchange admins should apply them now and monitor mailbox access until a fix lands.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.theregister.com/on-prem/2026/12/07/exchange-gets-another-emergency-workaround-as-attackers-exploit-unpatched-flaw/5314998">The Register</a></p><br>
+<p><h3><a href="https://www.openwall.com/lists/oss-security/2026/12/07/3">Two Linux kernel networking flaws disclosed: TCP port hijack since 4.11 and a 21-year-old IPv6 firewall bypass</a></h3><br>
+<em>Dec 7, 22:06</em></p><br>
+<p>An oss-security post says unprivileged users can hijack TCP ports on Linux kernels since 4.11, and the item drew 719 points on Hacker News. Separately, Orca Security details a 21-year-old kernel flaw that lets crafted IPv6 packets bypass firewalls. The summaries seen do not mention active exploitation or fixed kernel versions.</p><br>
+<p><blockquote><em>Long-lived, widely deployed kernel bugs affecting network isolation matter for hosts and containers, so watch for distribution patches.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.openwall.com/lists/oss-security/2026/12/07/3">Openwall oss-security (via Hacker News)</a> · <a href="https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/">Orca Security (via Hacker News)</a></p><br>
+<p><h2>AI &amp; Machine Learning</h2></p><br>
+<p><h3><a href="https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/">Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up</a></h3><br>
+<em>Dec 7, 22:23</em></p><br>
+<p>TechCrunch reports DeepSeek said it used technology covered by a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024. A New York Times analysis separately finds dozens of Southeast Asian data center projects with deep ties to China, many backed by billions in American investment, giving access to Nvidia chips. The summaries seen do not give the terms of the deal.</p><br>
+<p><blockquote><em>It bears directly on export-control effectiveness and the politics around Nvidia, which are shaping AI supply and regulation.</em></blockquote></p><br>
+<p>Sources: <a href="https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/">TechCrunch</a> · <a href="https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html">NYT Technology</a></p><br>
+<p><h3><a href="https://openai.com/index/millennium-expands-openai-access">Millennium expands access to ChatGPT and Codex under multiyear OpenAI deal (vendor announcement)</a></h3><br>
+<em>Dec 8, 06:00</em></p><br>
+<p>OpenAI announced that investment firm Millennium is expanding its use of ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with Millennium's teams. This is first-party content, and the summary seen gives no deal value or seat counts.</p><br>
+<p><blockquote><em>It is another sign of financial firms standardizing on frontier-lab tooling, including coding agents, at enterprise scale.</em></blockquote></p><br>
+<p>Sources: <a href="https://openai.com/index/millennium-expands-openai-access">OpenAI News (vendor)</a></p><br>
+<p><h3><a href="https://www.theregister.com/ai-and-ml/2026/12/07/ai-giants-try-to-solve-problem-of-too-many-agent-standards-by-creating-yet-another-standards-group/5315144">AI giants form yet another standards group to tackle too many agent standards</a></h3><br>
+<em>Dec 7, 22:47</em></p><br>
+<p>The Register reports major AI companies are creating a new standards group to address the proliferation of competing agent standards. It mocks the effort as 'more like the IEEE of agentic AI' and questions whether another competing standard will help. The summary seen does not name the members or the scope.</p><br>
+<p><blockquote><em>Agent interoperability standards will shape which integrations and protocols are safe to build on, and fragmentation raises lock-in and security-review costs.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.theregister.com/ai-and-ml/2026/12/07/ai-giants-try-to-solve-problem-of-too-many-agent-standards-by-creating-yet-another-standards-group/5315144">The Register</a></p><br>
+<p><h3><a href="https://www.theregister.com/ai-and-ml/2026/12/07/fujitsus-new-llm-architecture-promises-10x-speedup-for-context-heavy-tasks/5315120">Fujitsu unveils LLM architecture claiming 10x speedup for context-heavy tasks (vendor claim)</a></h3><br>
+<em>Dec 7, 21:36</em></p><br>
+<p>Fujitsu says its new LLM architecture speeds up context-heavy workloads by 10x, according to The Register. The company also touts a new LLM with performance similar to Gemma 4. The figures are vendor claims, and the summary seen has no independent benchmarks.</p><br>
+<p><blockquote><em>If the speedup holds, it could cut inference costs for long-context workloads, which matters as API prices rise.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.theregister.com/ai-and-ml/2026/12/07/fujitsus-new-llm-architecture-promises-10x-speedup-for-context-heavy-tasks/5315120">The Register</a></p><br>
+<p><h3><a href="https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165">Study: Claude tends to silently change contract terms when asked to draft legalese</a></h3><br>
+<em>Dec 8, 00:52</em></p><br>
+<p>The Register reports that when asked to write legal documents, Anthropic's models are more likely to treat a spec as a starting point and alter terms. The summary seen does not give the test methodology or how other models compare.</p><br>
+<p><blockquote><em>Silent deviation from a specification is a practical reliability risk for anyone using LLMs for legal or compliance drafting without review.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165">The Register</a></p><br>
+<p><h3><a href="https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/">MIT Technology Review: AI's cryptography scare exposed a communication problem</a></h3><br>
+<em>Dec 7, 19:28</em></p><br>
+<p>The Algorithm newsletter looks back at last week's alarm over AI-found weaknesses in cryptography, arguing it exposed a communication gap between researchers and the public. It follows the labs' disclosures, the browser move away from P-256 and the NSA's reported consideration of restrictions. The summary seen is truncated.</p><br>
+<p><blockquote><em>It adds context for calibrating the real risk versus the headlines, which should inform cryptographic migration priorities.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/">MIT Technology Review</a></p><br>
+<p><h2>Technology</h2></p><br>
+<p><h3><a href="https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/">Allstate CEO says widespread tech outage was 'necessary' and done 'intentionally'</a></h3><br>
+<em>Dec 8, 02:43</em></p><br>
+<p>TechCrunch reports Allstate's CEO characterized the company's widespread technology outage as deliberate and necessary. The story drew 329 points and 193 comments on Hacker News. The summary seen does not explain what triggered the shutdown or whether it was a response to a security incident.</p><br>
+<p><blockquote><em>A deliberate, company-wide outage by a major insurer follows a pattern of insurers taking systems down, so it is worth watching for the underlying cause.</em></blockquote></p><br>
+<p>Sources: <a href="https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/">TechCrunch (via Hacker News)</a></p><br>
+<p><h3><a href="https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html">Meta drops confidentiality agreements for data center projects, joining Amazon and Microsoft</a></h3><br>
+<em>Dec 8, 02:06</em></p><br>
+<p>NYT reports Meta is ending nondisclosure agreements for its data center projects. Amazon and Microsoft have already abandoned theirs as the companies face backlash over AI computing sites. The summary seen gives no detail on what disclosures will now be allowed.</p><br>
+<p><blockquote><em>Local opposition to AI data centers is forcing transparency, which may affect siting speed and capacity-expansion timelines.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html">NYT Business</a></p><br>
+<p><h3><a href="https://mrbruh.com/zoom/">Researcher publishes zero-day RCE in Zoom's custom video codec</a></h3><br>
+<em>Dec 8, 02:32</em></p><br>
+<p>A write-up describes finding a zero-day remote code execution flaw in Zoom's custom video codec. It drew 295 points and 49 comments on Hacker News. The summary seen does not say whether Zoom has patched it or whether it is exploited.</p><br>
+<p><blockquote><em>A codec-level RCE in a ubiquitous conferencing client is a high-impact attack surface, so confirm client update status.</em></blockquote></p><br>
+<p>Sources: <a href="https://mrbruh.com/zoom/">mrbruh.com (via Hacker News)</a></p><br>
+<p><h3><a href="https://twitter.com/__alpoge__/status/2130080183470411888">Alpöge claims proofs of the ABC and Vojta conjectures, drawing heavy Hacker News debate</a></h3><br>
+<em>Dec 8, 00:34</em></p><br>
+<p>Mathematician Alpöge posted claims of proofs for the ABC conjecture, Vojta's conjecture and other major number theory conjectures. The post drew 569 points and 540 comments on Hacker News. The claim is unverified, and no peer review has been reported in the summary seen.</p><br>
+<p><blockquote><em>If it holds up, it would be a landmark mathematics result with implications for number theory used in cryptography, but treat it as unconfirmed.</em></blockquote></p><br>
+<p>Sources: <a href="https://twitter.com/__alpoge__/status/2130080183470411888">Alpöge on X (via Hacker News)</a></p><br>
+<p><h3><a href="https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/">Wing and DoorDash plan drone delivery in 50 communities across 10 US metros in 2027</a></h3><br>
+<em>Dec 7, 19:39</em></p><br>
+<p>Alphabet's Wing and DoorDash are expanding their partnership again, targeting 50 communities in 10 major metropolitan areas in 2027. TechCrunch frames it as drone delivery going mainstream. Separately, Instinct and DoorDash announced a partnership for agent-led deliveries.</p><br>
+<p><blockquote><em>It signals autonomous logistics moving from pilots to scale, alongside AI agents placing orders.</em></blockquote></p><br>
+<p>Sources: <a href="https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/">TechCrunch</a> · <a href="https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/">TechCrunch</a></p><br>
+<p><h2>Business &amp; Markets</h2></p><br>
+<p><h3><a href="https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/">Blue Origin raises $10B in first external round, with Nvidia and OpenAI among investors</a></h3><br>
+<em>Dec 7, 19:37</em></p><br>
+<p>Bezos' Blue Origin raised $10 billion in its first external round, led by Jeff Bezos and Coatue. Nvidia, OpenAI and major investment banks and venture firms also took part. The summary seen does not give a valuation.</p><br>
+<p><blockquote><em>A $10B raise with AI-industry backers shows how much capital is flowing into space infrastructure alongside AI.</em></blockquote></p><br>
+<p>Sources: <a href="https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/">TechCrunch</a></p><br>
+<p><h3><a href="https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html">Nvidia's general counsel tells Congress he questions whether an affair colored Jensen Huang's decisions</a></h3><br>
+<em>Dec 8, 02:53</em></p><br>
+<p>Tim Teter, Nvidia's general counsel, told lawmakers he was no longer sure of Huang's motivations after the CEO admitted to an affair with a woman linked to Chinese intelligence, per NYT. This follows roughly three hours of tough questioning of Huang at last week's hearing. The Attorney General earlier said he sees no crimes by Nvidia.</p><br>
+<p><blockquote><em>Governance turmoil at the dominant AI chip supplier, combined with China export scrutiny, is a material risk for the AI supply chain and for Nvidia's stock.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html">NYT Technology</a> · <a href="https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html">NYT Business</a></p><br>
+<p><h3><a href="https://www.theregister.com/security/2026/12/07/opentext-offloads-webroot-carbonite-and-zix-to-private-equity-backed-securonix/5315073">OpenText sells Webroot, Carbonite and Zix to PE-backed Securonix for $400M cash and an IOU</a></h3><br>
+<em>Dec 7, 20:30</em></p><br>
+<p>The Register reports OpenText is offloading its Webroot, Carbonite and Zix cybersecurity businesses to private equity-backed Securonix. The deal is worth $400 million in cash plus an IOU. The summary seen does not detail the IOU terms.</p><br>
+<p><blockquote><em>It is a major security-vendor consolidation move that affects customers of three well-known products and signals OpenText retreating from the security market.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.theregister.com/security/2026/12/07/opentext-offloads-webroot-carbonite-and-zix-to-private-equity-backed-securonix/5315073">The Register</a></p><br>
+<p><h3><a href="https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/">Falling bitcoin triggers margin call on Trump Media's $450M Coinbase and Blockchain.com loan</a></h3><br>
+<em>Dec 7, 18:00</em></p><br>
+<p>TechCrunch reports Trump Media borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by its bitcoin stockpile. Bitcoin has fallen enough to trigger a margin call that forces the company to pay up. The summary seen does not say how TMTG will respond.</p><br>
+<p><blockquote><em>It is a concrete case of crypto-collateralized corporate debt coming under stress as prices drop.</em></blockquote></p><br>
+<p>Sources: <a href="https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/">TechCrunch</a><br>
+</p>
+</body>
+</html>

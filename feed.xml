@@ -5,7 +5,125 @@
   <link href="https://jonaskjellin.github.io/pulsebrief-site/feed.xml" rel="self"/>
   <link href="https://jonaskjellin.github.io/pulsebrief-site/"/>
   <id>https://jonaskjellin.github.io/pulsebrief-site/</id>
-  <updated>2026-12-08T04:57:58.389Z</updated>
+  <updated>2026-12-08T16:36:23.257Z</updated>
+  <entry>
+    <title>Morning — Dec 8, 2026</title>
+    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-08-morning.html"/>
+    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-08-morning.html</id>
+    <updated>2026-12-08T16:36:23.257Z</updated>
+    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Morning Pulse&lt;/h1&gt;&lt;br&gt;
+&lt;em&gt;Mon, Dec 7, 18:00 → Tue, Dec 8, 07:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/"&gt;NHN Cloud hypervisor breached through NVIDIA GPU driver flaws, hitting Korea's national AI datacenter&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 23:15&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;NHN Cloud confirmed attackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. The Register reports the hypervisor was breached and guest VMs began behaving oddly, and ties the incident to Korea's national AI datacenter. The summaries seen do not give the specific CVEs, the attacker, or the number of affected tenants.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A hypervisor-level compromise through a GPU driver shows AI infrastructure drivers are now a path into the virtualization layer, so check GPU host driver patch status.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/"&gt;BleepingComputer&lt;/a&gt; · &lt;a href="https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"&gt;AI-assisted intruder steals about 9,000 MFA secrets from Apereo CAS servers, hitting three victims in five days&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 18:50&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;CrowdStrike Counter Adversary Operations describes a 'human guided agentic attack' between October 4 and 9 that used an LLM-assisted workflow against three entities. Each attack was faster and more technically complex than the last, and the attacker compromised Apereo CAS servers and took roughly 9,000 MFA secrets. The Register covers what looks like the same activity, saying an AI agent helped an intruder raid a logistics firm and two insurers in five days and faked sign-in credentials. The link between the two reports is inferred from matching details, and the actor is unknown.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This is a documented case of AI-driven intrusion tempo against single sign-on infrastructure, and stolen MFA secrets mean affected organizations must reset them, not just patch.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"&gt;The Hacker News&lt;/a&gt; · &lt;a href="https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/"&gt;AARP takes online systems offline over AI-related security concerns&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 8, 02:25&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;AARP has pulled some online systems offline to strengthen security safeguards, citing rapid changes in artificial intelligence. Access to member accounts and services is disrupted. The summary seen does not confirm a breach or give a restoration timeline.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A large organization taking services down pre-emptively because of AI-driven threats is a notable signal, and members should expect phishing that exploits the outage.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"&gt;Update: HashiCorp breach confirmed as bot-account compromise across 12 repos including Vault and Terraform providers&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 19:25&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;BleepingComputer reports attackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, likely stealing release-signing credentials. This builds on earlier researcher claims and adds the specific mechanism of malicious workflows. The summary seen does not say whether any tampered releases have shipped.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Stolen signing credentials for core infrastructure-as-code tools undermine update trust, so keep upgrades paused until HashiCorp guidance on key rotation appears.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/on-prem/2026/12/07/exchange-gets-another-emergency-workaround-as-attackers-exploit-unpatched-flaw/5314998"&gt;Update: Exchange zero-day gets a second emergency workaround as exploitation continues&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 18:03&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Register reports Microsoft issued another emergency workaround for the unpatched Outlook Web Access flaw being exploited on on-premises Exchange. The protection blocks calendar printing, may disrupt inline images, and leaves Internet Explorer sessions exposed. Microsoft has still not shipped a patch, according to the summaries seen.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Mitigations carry operational trade-offs and gaps, so on-prem Exchange admins should apply them now and monitor mailbox access until a fix lands.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/on-prem/2026/12/07/exchange-gets-another-emergency-workaround-as-attackers-exploit-unpatched-flaw/5314998"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/07/3"&gt;Two Linux kernel networking flaws disclosed: TCP port hijack since 4.11 and a 21-year-old IPv6 firewall bypass&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 22:06&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;An oss-security post says unprivileged users can hijack TCP ports on Linux kernels since 4.11, and the item drew 719 points on Hacker News. Separately, Orca Security details a 21-year-old kernel flaw that lets crafted IPv6 packets bypass firewalls. The summaries seen do not mention active exploitation or fixed kernel versions.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Long-lived, widely deployed kernel bugs affecting network isolation matter for hosts and containers, so watch for distribution patches.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.openwall.com/lists/oss-security/2026/12/07/3"&gt;Openwall oss-security (via Hacker News)&lt;/a&gt; · &lt;a href="https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/"&gt;Orca Security (via Hacker News)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"&gt;Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 22:23&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;TechCrunch reports DeepSeek said it used technology covered by a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024. A New York Times analysis separately finds dozens of Southeast Asian data center projects with deep ties to China, many backed by billions in American investment, giving access to Nvidia chips. The summaries seen do not give the terms of the deal.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It bears directly on export-control effectiveness and the politics around Nvidia, which are shaping AI supply and regulation.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"&gt;TechCrunch&lt;/a&gt; · &lt;a href="https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html"&gt;NYT Technology&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://openai.com/index/millennium-expands-openai-access"&gt;Millennium expands access to ChatGPT and Codex under multiyear OpenAI deal (vendor announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 8, 06:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;OpenAI announced that investment firm Millennium is expanding its use of ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with Millennium's teams. This is first-party content, and the summary seen gives no deal value or seat counts.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is another sign of financial firms standardizing on frontier-lab tooling, including coding agents, at enterprise scale.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://openai.com/index/millennium-expands-openai-access"&gt;OpenAI News (vendor)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/ai-and-ml/2026/12/07/ai-giants-try-to-solve-problem-of-too-many-agent-standards-by-creating-yet-another-standards-group/5315144"&gt;AI giants form yet another standards group to tackle too many agent standards&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 22:47&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Register reports major AI companies are creating a new standards group to address the proliferation of competing agent standards. It mocks the effort as 'more like the IEEE of agentic AI' and questions whether another competing standard will help. The summary seen does not name the members or the scope.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Agent interoperability standards will shape which integrations and protocols are safe to build on, and fragmentation raises lock-in and security-review costs.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/ai-and-ml/2026/12/07/ai-giants-try-to-solve-problem-of-too-many-agent-standards-by-creating-yet-another-standards-group/5315144"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/ai-and-ml/2026/12/07/fujitsus-new-llm-architecture-promises-10x-speedup-for-context-heavy-tasks/5315120"&gt;Fujitsu unveils LLM architecture claiming 10x speedup for context-heavy tasks (vendor claim)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 21:36&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Fujitsu says its new LLM architecture speeds up context-heavy workloads by 10x, according to The Register. The company also touts a new LLM with performance similar to Gemma 4. The figures are vendor claims, and the summary seen has no independent benchmarks.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;If the speedup holds, it could cut inference costs for long-context workloads, which matters as API prices rise.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/ai-and-ml/2026/12/07/fujitsus-new-llm-architecture-promises-10x-speedup-for-context-heavy-tasks/5315120"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165"&gt;Study: Claude tends to silently change contract terms when asked to draft legalese&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 8, 00:52&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Register reports that when asked to write legal documents, Anthropic's models are more likely to treat a spec as a starting point and alter terms. The summary seen does not give the test methodology or how other models compare.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Silent deviation from a specification is a practical reliability risk for anyone using LLMs for legal or compliance drafting without review.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"&gt;MIT Technology Review: AI's cryptography scare exposed a communication problem&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 19:28&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Algorithm newsletter looks back at last week's alarm over AI-found weaknesses in cryptography, arguing it exposed a communication gap between researchers and the public. It follows the labs' disclosures, the browser move away from P-256 and the NSA's reported consideration of restrictions. The summary seen is truncated.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It adds context for calibrating the real risk versus the headlines, which should inform cryptographic migration priorities.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"&gt;MIT Technology Review&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/"&gt;Allstate CEO says widespread tech outage was 'necessary' and done 'intentionally'&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 8, 02:43&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;TechCrunch reports Allstate's CEO characterized the company's widespread technology outage as deliberate and necessary. The story drew 329 points and 193 comments on Hacker News. The summary seen does not explain what triggered the shutdown or whether it was a response to a security incident.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A deliberate, company-wide outage by a major insurer follows a pattern of insurers taking systems down, so it is worth watching for the underlying cause.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/"&gt;TechCrunch (via Hacker News)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html"&gt;Meta drops confidentiality agreements for data center projects, joining Amazon and Microsoft&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 8, 02:06&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;NYT reports Meta is ending nondisclosure agreements for its data center projects. Amazon and Microsoft have already abandoned theirs as the companies face backlash over AI computing sites. The summary seen gives no detail on what disclosures will now be allowed.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Local opposition to AI data centers is forcing transparency, which may affect siting speed and capacity-expansion timelines.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://mrbruh.com/zoom/"&gt;Researcher publishes zero-day RCE in Zoom's custom video codec&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 8, 02:32&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A write-up describes finding a zero-day remote code execution flaw in Zoom's custom video codec. It drew 295 points and 49 comments on Hacker News. The summary seen does not say whether Zoom has patched it or whether it is exploited.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A codec-level RCE in a ubiquitous conferencing client is a high-impact attack surface, so confirm client update status.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://mrbruh.com/zoom/"&gt;mrbruh.com (via Hacker News)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://twitter.com/__alpoge__/status/2130080183470411888"&gt;Alpöge claims proofs of the ABC and Vojta conjectures, drawing heavy Hacker News debate&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 8, 00:34&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Mathematician Alpöge posted claims of proofs for the ABC conjecture, Vojta's conjecture and other major number theory conjectures. The post drew 569 points and 540 comments on Hacker News. The claim is unverified, and no peer review has been reported in the summary seen.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;If it holds up, it would be a landmark mathematics result with implications for number theory used in cryptography, but treat it as unconfirmed.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://twitter.com/__alpoge__/status/2130080183470411888"&gt;Alpöge on X (via Hacker News)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/"&gt;Wing and DoorDash plan drone delivery in 50 communities across 10 US metros in 2027&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 19:39&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Alphabet's Wing and DoorDash are expanding their partnership again, targeting 50 communities in 10 major metropolitan areas in 2027. TechCrunch frames it as drone delivery going mainstream. Separately, Instinct and DoorDash announced a partnership for agent-led deliveries.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It signals autonomous logistics moving from pilots to scale, alongside AI agents placing orders.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/"&gt;TechCrunch&lt;/a&gt; · &lt;a href="https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/"&gt;Blue Origin raises $10B in first external round, with Nvidia and OpenAI among investors&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 19:37&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Bezos' Blue Origin raised $10 billion in its first external round, led by Jeff Bezos and Coatue. Nvidia, OpenAI and major investment banks and venture firms also took part. The summary seen does not give a valuation.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A $10B raise with AI-industry backers shows how much capital is flowing into space infrastructure alongside AI.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html"&gt;Nvidia's general counsel tells Congress he questions whether an affair colored Jensen Huang's decisions&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 8, 02:53&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Tim Teter, Nvidia's general counsel, told lawmakers he was no longer sure of Huang's motivations after the CEO admitted to an affair with a woman linked to Chinese intelligence, per NYT. This follows roughly three hours of tough questioning of Huang at last week's hearing. The Attorney General earlier said he sees no crimes by Nvidia.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Governance turmoil at the dominant AI chip supplier, combined with China export scrutiny, is a material risk for the AI supply chain and for Nvidia's stock.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html"&gt;NYT Technology&lt;/a&gt; · &lt;a href="https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/security/2026/12/07/opentext-offloads-webroot-carbonite-and-zix-to-private-equity-backed-securonix/5315073"&gt;OpenText sells Webroot, Carbonite and Zix to PE-backed Securonix for $400M cash and an IOU&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 20:30&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Register reports OpenText is offloading its Webroot, Carbonite and Zix cybersecurity businesses to private equity-backed Securonix. The deal is worth $400 million in cash plus an IOU. The summary seen does not detail the IOU terms.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a major security-vendor consolidation move that affects customers of three well-known products and signals OpenText retreating from the security market.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/security/2026/12/07/opentext-offloads-webroot-carbonite-and-zix-to-private-equity-backed-securonix/5315073"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/"&gt;Falling bitcoin triggers margin call on Trump Media's $450M Coinbase and Blockchain.com loan&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 18:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;TechCrunch reports Trump Media borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by its bitcoin stockpile. Bitcoin has fallen enough to trigger a margin call that forces the company to pay up. The summary seen does not say how TMTG will respond.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a concrete case of crypto-collateralized corporate debt coming under stress as prices drop.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/"&gt;TechCrunch&lt;/a&gt;&lt;br&gt;
+&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Evening — Dec 8, 2026</title>
     <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-08-evening.html"/>
@@ -1996,109 +2114,6 @@
 &lt;p&gt;The UK regulator issued £875K in fines to porn providers that skipped age checks. The Register notes Ofcom has plenty of practice issuing penalties but less success collecting them overseas.&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a live test of whether the UK's age-verification rules can be enforced against offshore operators.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.theregister.com/security/2026/11/30/ofcom-slaps-porn-providers-with-875k-in-fines-for-skipping-age-checks/5313325"&gt;The Register&lt;/a&gt;&lt;br&gt;
-&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Afternoon — Dec 1, 2026</title>
-    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-01-afternoon.html"/>
-    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-01-afternoon.html</id>
-    <updated>2026-12-01T00:03:05.893Z</updated>
-    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Afternoon Pulse&lt;/h1&gt;&lt;br&gt;
-&lt;em&gt;Mon, Nov 30, 07:00 → Mon, Nov 30, 13:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html"&gt;Critical RubyGems.org flaw could have let any gem publisher run code on the registry&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 30, 11:43&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;RubyGems.org fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into a gem upload's metadata. Maintainers say they chained it with a memory corruption bug in Ruby's regexp compiler and reached remote code execution in local testing. The coverage seen does not report exploitation in the wild.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A code-execution path on the central Ruby package registry is a supply-chain risk for every Ruby project that pulls gems.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/"&gt;UK Department for Work and Pensions confirms deliberate cyberattack, systems offline&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 30, 09:22&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;SecurityWeek reports the DWP, the UK's biggest-spending government department, took its systems offline due to a deliberate cyberattack. This confirms yesterday's reports that services were disrupted and a minister warned of more attacks. The coverage seen gives no attribution or data exposure details.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This is a confirmed attack on a major government benefits and pensions department, and it is still developing.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/"&gt;easyDNS breach exposes customer personal data and AWS keys&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 30, 09:53&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Canadian domain registrar easyDNS says attackers breached its AWS account last week and stole some customers' personal information and AWS keys. Two sources cover the story. The number of affected customers is not stated in the summary seen.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A DNS and registrar provider breach with stolen cloud keys is a supply-chain exposure for customers' domains and infrastructure, so check for credential rotation notices.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/ransomware-hackers-use-ai-assistant/"&gt;Rhysida ransomware affiliate used an open-source AI coding assistant against hospitals and schools&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 30, 12:21&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A November 29 report says a Rhysida affiliate used an open-source AI coding assistant to help run attacks on healthcare and education organizations. Records from an exposed server show the operator encrypted file and backup servers at a school network. The operator also prepared a ransomware deployment at a healthcare organization that targeted backups.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is concrete evidence of AI coding tools being operationalized by ransomware crews against critical sectors.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/ransomware-hackers-use-ai-assistant/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html"&gt;Godfather Tech Android malware targets 182 banks and uses AI to find the richest victims&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 30, 09:51&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;CloudSEK detailed a commercial Android banking and crypto malware, Godfather Tech, found via an exposed folder of development files. It impersonates 182 banks across 56 countries and territories and 38 crypto and payment platforms. The report says it uses AI to find victims with the most money.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A commercial malware-as-a-service offering with AI victim-targeting and wide bank coverage raises the fraud threat to mobile banking users.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/"&gt;Boston Scientific data breach exposes 177,000 people after vishing attack&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 30, 11:02&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Boston Scientific disclosed a breach affecting 177,000 people. It was discovered on May 12 and was the result of a voice phishing (vishing) attack. Two sources cover the story.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Another large healthcare-sector breach traced to social engineering rather than a technical exploit.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/"&gt;'The Com' group leader sentenced to 14.5 years for blackmailing young girls&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 30, 12:24&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;One of the leaders of The Com, an online cybercrime collective that targets children and teenagers, received a 14.5-year prison sentence. He blackmailed an undisclosed number of young girls.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A long sentence for a leader of a loosely organized youth-targeting cybercrime network is a notable law enforcement result.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/"&gt;Bel-0: first fully homomorphic encrypted LLM is a research preview, and very slow&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 30, 09:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Wired reports Bel-0 is the first large language model to offer fully homomorphic encryption, meaning an end-to-end encrypted AI chatbot. It is comically slow and has limited capabilities. It may point to a new route to fully private AI tools.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Private inference is a core barrier to sensitive-data AI use, and this is an early proof of concept rather than a usable product.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/"&gt;Wired Security&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://openai.com/business/customer-stories/netomi-2026"&gt;OpenAI customer story: Netomi builds an 'agentic web' studio on OpenAI models (vendor-originated)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 30, 09:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;OpenAI published a customer story on Netomi's Agentic Digital Experience Studio, which uses OpenAI's frontier models to shape a brand's digital experience as each customer explores it. This is vendor-originated marketing content with no new model or capability announcement.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a first-party signal of how OpenAI is positioning agentic commerce and CX use cases, though it is promotional.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://openai.com/business/customer-stories/netomi-2026"&gt;OpenAI News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/"&gt;'AA for AI': 12-step groups see a wave of people addicted to Claude and ChatGPT&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 30, 08:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Wired reports experts say a new wave of AI addicts is turning to the 12-step program to break dependence on Claude and ChatGPT. The piece asks how to stay sober in a world increasingly built around the technology. It is a feature, not a data-backed study.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows compulsive chatbot use becoming a recognized wellbeing and policy issue for AI vendors.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/"&gt;Wired AI&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/"&gt;MIT Technology Review excerpt: how AI is changing science, from 'The Prediction Revolution'&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 30, 11:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;MIT Technology Review published an excerpt from Grace Huckins' book The Prediction Revolution: AI and the Future of Science, due December 3 in the US. It explores how AI is fundamentally changing scientific research and what people can learn from it.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is background on AI-driven science, in the same vein as this week's AI-assisted discovery stories, though it is not breaking news.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/"&gt;MIT Technology Review&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/grapheneos-holds-off-on-pixel-11-support/"&gt;GrapheneOS holds off on Pixel 11 support as Google adopts post-quantum boot signatures&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 30, 10:26&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;GrapheneOS has not released official builds for the Pixel 11 series, even after a November Android update restored a key security feature it requires. Google launched the phones with post-quantum protection for secure boot. The delay is not because of the new signatures. It is because of hardware memory tagging, a separate defense.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows Google's hardware choices affect hardened-Android options, and post-quantum secure boot is now shipping in consumer phones.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/grapheneos-holds-off-on-pixel-11-support/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/"&gt;SecurityWeek explainer: quantum computing and the risk to today's encryption&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 30, 13:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;SecurityWeek published a primer on quantum computing's benefits and its non-trivial risk to current encryption. It is an explainer, not a news event.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is useful background alongside Google's post-quantum boot signatures for anyone planning crypto migration.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/os-platforms/2026/11/30/pop_os-2604-is-here-for-new-installs-anyway/5312349"&gt;Pop!_OS 26.04 released for new installs&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 30, 12:45&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The Register reports System76's Pop!_OS 26.04 is available, though for now only as a fresh install. It highlights the distro's tiling desktop as an alternative to Omarchy. The summary seen gives no upgrade path detail.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A new release of a popular developer-oriented Linux distribution.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/os-platforms/2026/11/30/pop_os-2604-is-here-for-new-installs-anyway/5312349"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/columnists/2026/11/30/why-put-datacenters-in-space-when-you-could-microwave-a-hole-in-the-ground/5312475"&gt;Quaise pitches deep-earth geothermal as competition to orbital datacenters&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 30, 10:30&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A Register column says Quaise's effort to tap the Earth's deep heat, by microwaving a hole in the ground, could rival Musk's plans for datacenters in space. It is a commentary piece, and the summary seen gives no technical or cost figures.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It touches on power supply for the AI datacenter build-out, which is a major infrastructure constraint.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/columnists/2026/11/30/why-put-datacenters-in-space-when-you-could-microwave-a-hole-in-the-ground/5312475"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/public-sector/2026/11/30/ukgov-awards-scandal-hit-fujitsu-95m-to-prop-up-critical-52-year-old-police-tech-for-1-more-year/5313286"&gt;UK awards scandal-hit Fujitsu £9.5M to keep 'critical' 52-year-old police tech running another year&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 30, 12:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The Home Office posted contract details after a Register probe, and a seven-month delay in publishing the contract notice raises legal questions. The money keeps a 52-year-old police system running for one more year.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows government dependence on legacy systems and a vendor with a troubled record, plus procurement transparency questions.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/public-sector/2026/11/30/ukgov-awards-scandal-hit-fujitsu-95m-to-prop-up-critical-52-year-old-police-tech-for-1-more-year/5313286"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/ai-and-ml/2026/11/30/jensens-11-day-vacation-woke-people-up-to-the-fragility-of-the-ai-industry/5312215"&gt;Jensen Huang's 11-day vacation exposed how fragile the AI industry is, says The Register&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 30, 11:15&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The Register argues that Nvidia CEO Jensen Huang's 11-day vacation made people notice how much the AI industry depends on him. It is a commentary piece, and the summary seen gives no market data.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Key-person and concentration risk at the center of the AI hardware supply chain is a business risk for anyone building on Nvidia.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/ai-and-ml/2026/11/30/jensens-11-day-vacation-woke-people-up-to-the-fragility-of-the-ai-industry/5312215"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/11/30/business/taiwan-chips-industrial-policy.html"&gt;NYT: what Taiwan's chip industry history can teach the US&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 30, 11:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;As Washington pours billions into semiconductor manufacturing, the NYT looks at an earlier Taiwanese experiment in industrial policy. It examines what government can and cannot accomplish. It is an analysis piece, not a policy announcement.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It informs how to judge the results of US chip subsidies, which affect supply chains and markets.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/11/30/business/taiwan-chips-industrial-policy.html"&gt;NYT Business&lt;/a&gt;&lt;br&gt;
 &lt;/p&gt;</content>
   </entry>
 </feed>
