@@ -5,7 +5,100 @@
   <link href="https://jonaskjellin.github.io/pulsebrief-site/feed.xml" rel="self"/>
   <link href="https://jonaskjellin.github.io/pulsebrief-site/"/>
   <id>https://jonaskjellin.github.io/pulsebrief-site/</id>
-  <updated>2026-12-07T16:54:32.427Z</updated>
+  <updated>2026-12-08T00:29:12.149Z</updated>
+  <entry>
+    <title>Afternoon — Dec 8, 2026</title>
+    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-08-afternoon.html"/>
+    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-08-afternoon.html</id>
+    <updated>2026-12-08T00:29:12.149Z</updated>
+    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Afternoon Pulse&lt;/h1&gt;&lt;br&gt;
+&lt;em&gt;Mon, Dec 7, 07:00 → Mon, Dec 7, 13:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"&gt;Microsoft warns of Exchange Server zero-day exploited via Outlook Web Access, no patch yet&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 07:16&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Microsoft said on Sunday that attackers are exploiting CVE-2026-145693 (CVSS 9.3), a flaw in Outlook Web Access on on-premises Exchange Server. A crafted email can run malicious JavaScript in the reader's webmail session once opened and certain interaction conditions are met. Per SecurityWeek, an unauthenticated attacker can read a recipient's mail or send mail as them. Microsoft has published mitigations but no patch is available.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Internet-facing on-prem Exchange is a perennial target and this is exploited with no fix, so apply the mitigations now and watch for mailbox access.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"&gt;The Hacker News&lt;/a&gt; · &lt;a href="https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"&gt;BleepingComputer&lt;/a&gt; · &lt;a href="https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"&gt;CISA adds exploited Azure API Management flaw to KEV and orders agencies to mitigate&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 10:34&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;CISA ordered federal agencies to mitigate CVE-2026-139934 in Microsoft Azure API Management. The flaw lets a remote, unauthorized attacker perform operations with admin privileges, and it has been exploited to steal API credentials. It is now in the Known Exploited Vulnerabilities catalog.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A cloud control-plane flaw that leaks API credentials means rotating secrets as well as patching, and the KEV listing sets a deadline for federal agencies.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"&gt;BleepingComputer&lt;/a&gt; · &lt;a href="https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/"&gt;Critical PingIDM vulnerabilities exploited in attacks&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 11:49&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;SecurityWeek reports that critical flaws in PingIDM are being exploited. They let attackers elevate privileges and execute arbitrary scripts on the identity management server. The summary seen does not give CVE numbers or the scale of exploitation.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Identity management servers sit at the center of access control, so a compromise can spread widely.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/"&gt;TeamViewer discloses critical vulnerability chain in its clients&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 12:35&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;TeamViewer published a security bulletin (TV-2026-1017) describing a critical vulnerability chain in its clients. The post drew 517 points and 140 comments on Hacker News. This is vendor-originated content, and the summary seen gives no exploitation status or fixed versions.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Remote-access tools are high-value targets and are widely installed, so check the bulletin and update clients.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/"&gt;TeamViewer security bulletin (vendor, via Hacker News)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/"&gt;NRG Energy discloses data breach exposing customer information&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 12:18&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Fortune 500 energy company NRG Energy disclosed that attackers stole personal information of an unknown number of customers. The summary seen does not say what data was taken, how the attackers got in, or who is responsible.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A breach at a large energy retailer raises phishing and fraud risk for customers and adds to the run of large breaches this week.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html"&gt;Poland's PM says NSO Group had full access to data the former government gathered with Pegasus&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 12:39&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Donald Tusk disclosed that NSO Group had complete access to private data the former Law and Justice government collected by spying on political opponents, including Tusk and his family. He wrote that Poland was ruled for years by an organized criminal group. The summary seen does not detail how NSO's access worked.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a government-level claim that a spyware vendor could see its customers' surveillance data, which bears on the trust and legal exposure around commercial spyware.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"&gt;OpenAI chief scientist: 'We must establish a stopping point'&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 12:21&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;In an interview with MIT Technology Review, OpenAI chief scientist Jakub Pachocki said he is more worried than before. His top concern is an arms race on AI in which unchecked development could lead to dangerous systems. This is a first-party statement from a lab leader, and the summary seen is truncated.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A senior OpenAI figure publicly calling for limits is a notable policy signal from inside a frontier lab.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"&gt;MIT Technology Review&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/"&gt;OpenAI and Anthropic confirm AI models found flaws in the math behind existing cryptography&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 10:35&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Update: SecurityWeek reports both labs say their models uncovered flaws in the mathematics behind existing cryptography, as browser makers prepare to drop P-256. The Register is pushing back, with one piece asking whether the week's alarm was overblown and a column arguing the work will change encryption, not kill it. This follows Reuters' report that the NSA is weighing restrictions on AI cryptography work.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The labs' disclosures are driving both a real migration away from P-256 and a policy fight, so the scale of the actual risk matters for planning.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/"&gt;SecurityWeek&lt;/a&gt; · &lt;a href="https://www.theregister.com/security/2026/12/07/remember-that-week-when-the-sky-was-falling-because-encryption-was-almost-broken-only-except-it-wasnt-at-all/5314769"&gt;The Register&lt;/a&gt; · &lt;a href="https://www.theregister.com/columnists/2026/12/07/claude-and-chums-math-mangling-antics-will-change-not-kill-encryption-and-mathematics-itself/5314563"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/ai-and-ml/2026/12/07/airbus-builds-a-plan-b-for-the-day-ai-stops-being-cheap/5314655"&gt;Airbus builds a 'Plan B' for the day AI stops being cheap&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 12:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Airbus told The Register it builds disaster recovery into every AI agent, with human staff as the fallback. The planning covers the possibility that AI pricing rises or service stops. The summary seen gives no cost figures or agent counts.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a concrete enterprise example of treating AI vendor pricing and availability as a continuity risk.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/ai-and-ml/2026/12/07/airbus-builds-a-plan-b-for-the-day-ai-stops-being-cheap/5314655"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/"&gt;Browsers prepare to drop P-256 as the cryptography migration accelerates&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 10:35&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;SecurityWeek reports browser makers are preparing to move away from the P-256 elliptic curve after AI-assisted findings on weaknesses in the underlying math. The Register argues the sky is not falling but says it is never too early to move to better encryption. The summary seen gives no dates for the browser changes.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;If browsers drop P-256, any system relying on it will need a cryptographic inventory and a migration plan.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/"&gt;SecurityWeek&lt;/a&gt; · &lt;a href="https://www.theregister.com/security/2026/12/07/remember-that-week-when-the-sky-was-falling-because-encryption-was-almost-broken-only-except-it-wasnt-at-all/5314769"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/patchwork-hackers-target-123.html"&gt;Patchwork espionage campaigns hit 123 organizations with BADNEWS backdoor&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 09:28&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Researchers disclosed multiple spear-phishing campaigns by India-nexus group Patchwork (aka Dropping Elephant, Operation Hangover). They target government entities and telecoms in Pakistan, China and Sri Lanka, using the BADNEWS backdoor. Patchwork hit 123 organizations in total.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows a long-running regional espionage actor still active at scale against telecom and government targets.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/patchwork-hackers-target-123.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/07/lufthansa-offers-2552bn-for-tap-as-portuguese-government-urges-full-immediate-privatisatio"&gt;Lufthansa offers €2.55 billion for TAP as Portugal pushes for full, immediate privatisation&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 09:19&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Lufthansa is ready to pay €2.55 billion for Portuguese airline TAP, and the government wants the deal resolved soon. Left-wing parties and worker associations are demanding explanations and safeguards about the process.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a major European airline consolidation move with political risk attached.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/07/lufthansa-offers-2552bn-for-tap-as-portuguese-government-urges-full-immediate-privatisatio"&gt;Euronews Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html"&gt;Fed prepares to raise rates again as debate over 2027 pace deepens&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 11:03&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;NYT reports Fed Chairman Kevin Warsh has been averse to sharing his policy preferences, stoking uncertainty about how the central bank plans to tame inflation. Officials are preparing another rate increase, with debate over the pace in 2027.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Rate direction and uncertainty about the Fed's path affect financing costs, valuations and tech spending plans.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/07/eu-loosens-merger-rules-to-help-companies-become-global-champions"&gt;EU loosens merger rules to help companies become 'global champions'&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 12:02&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Germany and France pushed for the changes, and the EU is relaxing its merger rules. Regulators insist consumers will still be protected from higher prices. The summary seen does not give the specific rule changes.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Looser merger review could open the door to larger European consolidation deals, including in tech and telecom.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/07/eu-loosens-merger-rules-to-help-companies-become-global-champions"&gt;Euronews Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/07/danfoss-bets-on-data-centre-cooling-as-it-completes-takeover-of-alfagomma"&gt;Danfoss completes Alfagomma takeover, betting on data centre cooling&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 12:13&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Danfoss's takeover of Italian hose maker Alfagomma creates a standalone hoses and fittings business with more than 10,000 employees. Its products serve data centre cooling, hydraulics, mining, oil and gas, and shipbuilding. The summary seen gives no deal value.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is another sign of industrial companies repositioning toward AI data centre infrastructure demand.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/07/danfoss-bets-on-data-centre-cooling-as-it-completes-takeover-of-alfagomma"&gt;Euronews Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/07/vincent-bollore-in-paris-court-over-african-ports-corruption-case-in-togo-and-guinea"&gt;French billionaire Vincent Bolloré on trial over alleged corruption in Togo and Guinea&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 08:22&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;French magistrates accuse Bolloré of providing underpriced communication services to Togolese leader Faure Gnassingbé in exchange for logistics contracts at the port of Lomé. The trial is under way in a Paris court.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A corruption trial of a major media and logistics tycoon carries governance and reputational risk for his group.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/07/vincent-bollore-in-paris-court-over-african-ports-corruption-case-in-togo-and-guinea"&gt;Euronews Business&lt;/a&gt;&lt;br&gt;
+&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Morning — Dec 7, 2026</title>
     <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-07-morning.html"/>
@@ -1971,69 +2064,6 @@
 &lt;p&gt;TechCrunch looks at platforms like Substack and Beehiiv, which are navigating crowded inboxes, a maturing business and AI. The piece is an analysis, and the summary seen gives no new subscriber or revenue figures.&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a read on whether the creator-subscription market has passed its growth phase.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/"&gt;TechCrunch&lt;/a&gt;&lt;br&gt;
-&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Evening — Nov 29, 2026</title>
-    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-11-29-evening.html"/>
-    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-11-29-evening.html</id>
-    <updated>2026-11-29T22:38:57.513Z</updated>
-    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Evening Pulse&lt;/h1&gt;&lt;br&gt;
-&lt;em&gt;Sun, Nov 29, 13:00 → Sun, Nov 29, 18:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.politico.eu/article/expect-more-frequent-cyberattacks-warns-minister-after-uk-government-hack/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;UK Department for Work and Pensions hit by cyberattack, services offline&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 29, 13:47&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Politico EU reports a cyberattack on the UK's Department for Work and Pensions has taken several services offline. A minister warned that more frequent cyberattacks should be expected. The coverage seen gives no attribution, cause or data exposure details.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A cyberattack on a major government department that handles benefits and pensions is a significant public-sector incident, and the minister is already signaling more to come.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.politico.eu/article/expect-more-frequent-cyberattacks-warns-minister-after-uk-government-hack/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Politico EU&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/"&gt;New Balance Japan breach exposes 3.74 million customer records via third party (company announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 29, 16:16&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;New Balance Japan announced a third-party data breach that exposed 3.74 million customer records from its online store. The coverage seen gives no data types, attribution or the name of the third party involved. The scale is as stated by the company.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A multi-million-record retail breach through a third party is a reminder of supply-chain exposure and creates a phishing risk for affected customers.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/"&gt;Authors allege Nvidia seeded pirated books and shared them with Adobe&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 29, 17:24&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;TorrentFreak reports that authors allege Nvidia seeded pirated books via torrents and shared them with Adobe. The story drew 257 points and 69 comments on Hacker News. These are allegations in litigation, not established findings, and the summary seen has no response from Nvidia or Adobe.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Training-data provenance is a growing legal and compliance risk for AI vendors and anyone building on their models.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/"&gt;TorrentFreak&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=50689389"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"&gt;Rocket, Indian rival to Lovable and Replit, shuts down after funding round collapses&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 29, 16:36&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;TechCrunch reports Rocket, an AI app-building startup backed by Accel and Salesforce Ventures, is shutting down. The company says it was left with only months of runway after investors canceled a planned funding round. The summary seen gives no figures on funds raised or customer impact.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows the AI coding-assistant space is crowded, and capital can vanish quickly even for backed startups.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.politico.eu/article/google-halts-belgian-data-center-construction-amid-permit-dispute/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Google halts Belgian data center construction amid permit dispute&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 29, 15:08&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Politico EU reports Google has halted construction on its Walloon data center in Belgium. Regional authorities accuse the company of illegal construction. The summary seen gives no detail on the specific permit issue or the expected delay.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Permitting fights in Europe can slow the cloud and AI infrastructure build-out and show the regulatory friction hyperscalers face.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.politico.eu/article/google-halts-belgian-data-center-construction-amid-permit-dispute/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Politico EU&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://github.com/abedegno/borland-reborn"&gt;Borland's DOS compilers rebuilt from their own binaries&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 29, 13:51&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A GitHub project called borland-reborn claims to rebuild Borland's DOS compilers from their own binaries. It drew 179 points and 75 comments on Hacker News. The summary seen gives no detail on method or licensing status.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a notable retro-computing and software-preservation effort drawing strong developer interest, but it is not a major industry event.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://github.com/abedegno/borland-reborn"&gt;GitHub&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=50687448"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/11/29/new-cars-to-comply-with-european-law-regulating-brakes-tyres-and-battery-wear"&gt;Euro 7 standard takes effect, regulating brakes, tyres and battery wear in new cars&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 29, 15:51&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Euronews reports the newly implemented Euro 7 standard requires new cars to comply with rules on brakes, tyres and battery wear. It does not tighten carbon emissions limits from the exhaust.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a regulatory shift for the auto industry that affects manufacturers, suppliers and EV battery requirements in Europe.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/11/29/new-cars-to-comply-with-european-law-regulating-brakes-tyres-and-battery-wear"&gt;Euronews Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/"&gt;Hacker News debate: families should share a two-factor authentication code&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 29, 14:02&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A blog post arguing that families should have a shared two-factor authentication code drew 305 points and 107 comments on Hacker News. This is an opinion and advice piece, and the summary seen gives no new incident behind it.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows practical account-recovery and social-engineering defenses are drawing wide interest, though it is not breaking news.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/"&gt;shkspr.mobi&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=50687538"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.politico.eu/article/spanish-election-2026-live-updates-spain-goes-to-polls/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Spain votes in pivotal election; Sánchez on track to lose, PP may need far-right support&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 29, 16:18&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Politico EU's live coverage says Socialist Prime Minister Pedro Sánchez is on track to lose, with the center-right People's Party possibly needing a coalition with the far right. Politico also reports record turnout, which Sánchez argued would benefit his party. These are projections, and the final result is not yet in.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A change of government in Spain would shift policy and EU dynamics, and a coalition including the far right could affect the business and regulatory outlook.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.politico.eu/article/spanish-election-2026-live-updates-spain-goes-to-polls/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Politico EU (live updates)&lt;/a&gt; · &lt;a href="https://www.politico.eu/article/record-turnout-marks-pivotal-spanish-election-2026/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Politico EU (turnout)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/"&gt;Webz.io launches self-service dark web APIs with free monthly credits (vendor announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 29, 15:20&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Webz.io launched five self-service dark web APIs for finding breached accounts, stolen session cookies, exposed API keys and underground discussions. Pricing is pay-as-you-go with $5 in free monthly credits. This is vendor-originated content reported by BleepingComputer.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It signals lower-cost threat-intelligence products moving to self-service pricing, but it is a product launch rather than a market-shifting event.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/"&gt;BleepingComputer&lt;/a&gt;&lt;br&gt;
 &lt;/p&gt;</content>
   </entry>
 </feed>
