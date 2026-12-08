@@ -5,7 +5,130 @@
   <link href="https://jonaskjellin.github.io/pulsebrief-site/feed.xml" rel="self"/>
   <link href="https://jonaskjellin.github.io/pulsebrief-site/"/>
   <id>https://jonaskjellin.github.io/pulsebrief-site/</id>
-  <updated>2026-12-08T00:29:12.149Z</updated>
+  <updated>2026-12-08T04:57:58.389Z</updated>
+  <entry>
+    <title>Evening — Dec 8, 2026</title>
+    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-08-evening.html"/>
+    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-08-evening.html</id>
+    <updated>2026-12-08T04:57:58.389Z</updated>
+    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Evening Pulse&lt;/h1&gt;&lt;br&gt;
+&lt;em&gt;Mon, Dec 7, 13:00 → Mon, Dec 7, 18:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://therecord.media/lg-energy-cyberattack-factories"&gt;LG Energy Solution restarts 7 of 15 factories after cyberattack halted global production&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 14:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;LG Energy Solution is gradually resuming production after a cyberattack forced it to halt manufacturing worldwide. TechCrunch reports seven of its 15 facilities are back online. The Register notes the company supplies Tesla and GM and that the wider LG Group is investigating a suspected intrusion. The attacker and the method have not been identified in the summaries seen.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A global production stoppage at a major battery supplier is a supply-chain event that can hit automakers downstream.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://therecord.media/lg-energy-cyberattack-factories"&gt;The Record&lt;/a&gt; · &lt;a href="https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932"&gt;The Register&lt;/a&gt; · &lt;a href="https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/steal-hashicorp-release-keys/"&gt;HashiCorp release keys allegedly stolen in GitHub raid, raising Terraform and Vault supply-chain fears&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 15:41&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Attackers reportedly used two HashiCorp automation accounts to push malicious branches to 12 GitHub repositories on December 5. The accounts appear to have exposed production and staging release keys. That could let attackers sign tampered Vault or Terraform provider updates that pass routine signature checks. Researchers are urging users to put upgrades on hold. The reporting is based on researcher claims, and the summary seen is truncated on whether any tampered releases have been seen.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Compromised signing keys for core infrastructure-as-code tooling threaten trust in every update pipeline that consumes them, so hold upgrades and watch for vendor guidance.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/steal-hashicorp-release-keys/"&gt;Cybersecurity News&lt;/a&gt; · &lt;a href="https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/"&gt;DoorDash hack allegedly exposed 274 million email addresses&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 15:33&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Have I Been Pwned received a copy of data allegedly stolen in the DoorDash breach disclosed last week. It covers roughly 273 to 274 million unique email addresses. TechCrunch says the data also contains names, home addresses and phone numbers.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A dataset this size and with this much detail fuels phishing and fraud at scale, and it is now searchable by the public.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/"&gt;BleepingComputer&lt;/a&gt; · &lt;a href="https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"&gt;Update: TeamViewer ships patch for CVSS 10.0 RCE chain (CVE-2026-125690)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 13:21&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;TeamViewer released updates for all supported platforms fixing a vulnerability chain that lets an attacker execute code over a network, without signing in. It affects clients used with TeamViewer Remote, Tensor and ONE. The company said it had no indication of exploitation. This follows this morning's bulletin, now with a CVE, a maximum severity score and a fix. The patch announcement is vendor-originated.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A fix is now available for a widely installed remote-access tool with a maximum-severity flaw, so patch before exploit code appears.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"&gt;BleepingComputer&lt;/a&gt; · &lt;a href="https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"&gt;The Hacker News&lt;/a&gt; · &lt;a href="https://cybersecuritynews.com/teamviewer-remote-code-execution/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/"&gt;Update: LockBit claimed the hack of NRG subsidiary Direct Energy before NRG disclosed customer data theft&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 13:49&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;SecurityWeek adds that the LockBit ransomware group claimed it breached NRG subsidiary Direct Energy just days before NRG disclosed that customer data was stolen. This builds on the earlier NRG disclosure. The summary seen still does not say what data was taken or how many customers are affected.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It attributes the NRG breach to a known ransomware crew, which raises the odds of data leaks and extortion.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees"&gt;UN refugee agency says 660,000 people affected by data breach&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 17:22&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A UNHCR spokesperson told Recorded Future News the exposed data includes names, email addresses, employment and other personal details. For some people it also includes health and care information. The summary seen does not say how the breach happened.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The data belongs to a vulnerable population, so exposure carries real safety risk beyond ordinary fraud.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees"&gt;The Record&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004"&gt;Google doubles API prices for Gemini coding models (vendor pricing change)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 16:31&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Register reports Google is doubling API prices for its Gemini coding models as the Carbon and Argon launch discounts expire. Flash users face the same jump in January. The summary seen gives no new per-token figures.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a direct cost hit for teams building on Gemini and echoes the AI-pricing continuity risk raised earlier today.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"&gt;OpenAI seeks dismissal of school shooting lawsuits after judge refuses to seal ChatGPT conversations&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 16:47&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;OpenAI moved to dismiss the Tumbler Ridge school shooting lawsuits and denies legal responsibility. This came days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The outcome could set precedent for chatbot-maker liability and for how user conversations are treated in court.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/"&gt;DOJ outlines how prosecutors will assess corporate AI safeguards&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 14:25&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when judging corporate compliance programs, according to SecurityWeek. The summary seen does not include the full guidance text.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It signals that AI governance is becoming a factor in enforcement decisions, so companies should expect to document it.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/interac-data-breach/"&gt;Interac says AI-assisted breach exposed customer contact details and partial card numbers&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 13:18&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Interac detected an AI-assisted breach of its back-office reporting tools on November 23 and contained it within 24 hours. Customer contact details and partial card numbers were exposed, for fewer than 3,600 customers according to its December 5 disclosure. Interac Debit, e-Transfer and Verified were not affected. The AI-assisted characterization comes from the disclosure as relayed by Cybersecurity News, a single source.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is an early concrete case of attackers using AI in a real intrusion, though the scale here was small.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/interac-data-breach/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"&gt;Cohere updates its open-source transcription model and launches a nano version (vendor announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 15:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Cohere released an updated open-source Transcription model and a smaller nano variant. The model includes a mode that cleans speech, aimed at dictation use. The summary seen gives no benchmarks.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a first-party release that adds to the open-weight model options for on-device and low-cost speech work.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/ai-and-ml/2026/12/07/tech-workers-say-ai-means-more-work-more-stress/5314817"&gt;Survey: tech workers say AI means more work and more stress&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 15:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A TechEquity survey finds productivity pressure is rising without the promised efficiency gains, The Register reports. The summary seen gives no sample size.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It cuts against the AI-productivity narrative and bears on workforce planning and burnout risk.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/ai-and-ml/2026/12/07/tech-workers-say-ai-means-more-work-more-stress/5314817"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/security/2026/12/07/ethereum-foundation-flags-bn254-as-insecure-and-urges-tornado-cash-withdrawals/5314941"&gt;Ethereum Foundation flags BN254 curve as insecure, urges Tornado Cash withdrawals&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 17:15&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Ethereum Foundation warned that the BN254 curve is insecure. The risk is forged proofs that could unlock fraudulent payments, while ordinary wallets remain unaffected. This follows the week's cryptography-weakness disclosures and the browser move away from P-256. The summary seen does not say whether an exploit exists.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows the cryptographic fallout spreading to blockchain systems that rely on specific curves, so cryptographic inventories matter.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/security/2026/12/07/ethereum-foundation-flags-bn254-as-insecure-and-urges-tornado-cash-withdrawals/5314941"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/"&gt;Reddit tightens teen access to chat and mature content, and drops appeal of ~$19M UK fine&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 15:30&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Reddit is disabling teens' access to public profiles and followers. Teens can now only initiate chat requests, not receive them. Separately, Reddit has agreed to drop its appeal against a fine of nearly $19 million from the UK data protection regulator over alleged failures to protect children.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Regulatory pressure on child safety is producing concrete product changes and penalties across platforms.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/"&gt;TechCrunch&lt;/a&gt; · &lt;a href="https://therecord.media/reddit-online-safety-uk-fine"&gt;The Record&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/panorays-research-94-of-enterprises-still-have-vendors-exposed-to-php2shell-one-month-after-disclosure/"&gt;Panorays research: 94% of enterprises still have vendors exposed to PHP2Shell a month after disclosure (vendor research)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 15:12&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Third-party risk vendor Panorays says 94% of enterprises still have vendors exposed to PHP2Shell, two critical remote code execution flaws in PHP, one month after disclosure. The figure comes from the vendor's own research and was distributed as a press release.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;If accurate, it shows how slowly third-party patching proceeds, but the statistic is vendor-sourced.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/panorays-research-94-of-enterprises-still-have-vendors-exposed-to-php2shell-one-month-after-disclosure/"&gt;Cybersecurity News (vendor press release)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives"&gt;GitHub needs collective moderation primitives, argues new post&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 17:54&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A blog post from William Woodruff argues GitHub lacks tools for collective moderation. It drew 194 points and 102 comments on Hacker News. This is an opinion piece, not a platform announcement.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It reflects open-source maintainers' concerns about abuse and spam on the main hosting platform.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives"&gt;yossarian.net (via Hacker News)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/networks/2026/12/07/most-brits-are-still-unaware-of-january-landline-switch-off/5314957"&gt;Most Brits unaware of January landline switch-off&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 13:32&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Uswitch says most UK consumers don't know the analog phone service retires at the end of January. It argues the industry needs to do more to warn users.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a near-term infrastructure cutover with risks for vulnerable users and for legacy devices such as alarms.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/networks/2026/12/07/most-brits-are-still-unaware-of-january-landline-switch-off/5314957"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/07/spacex-and-tesla-walk-away-from-34-trillion-merger"&gt;SpaceX and Tesla walk away from $3.4 trillion merger&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 13:14&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Talks to combine Elon Musk's aerospace and electric-vehicle companies collapsed over how to value the combined entity. Tesla is dissolving the special committee formed to handle the deal. NYT DealBook asks whether this is really the end for a merger.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A deal of this size ending reshapes expectations for both companies and for Musk's corporate structure.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/07/spacex-and-tesla-walk-away-from-34-trillion-merger"&gt;Euronews Business&lt;/a&gt; · &lt;a href="https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"&gt;TechCrunch&lt;/a&gt; · &lt;a href="https://www.nytimes.com/2026/12/07/business/dealbook/tesla-spacex-merger-end.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html"&gt;New York Times Co. to buy Letterboxd for $330 million&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 15:26&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Times is acquiring the film rating and discussion platform. Letterboxd will stay free to use, with paid subscription options as today.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a notable media-company bet on a community platform and a sign of continued consolidation of niche social products.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html"&gt;NYT Business&lt;/a&gt; · &lt;a href="https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/"&gt;Method Security hits $1.4 billion valuation with $140 million Series B&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 15:26&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Method Security raised $140 million in a Series B at a $1.4 billion valuation. It will expand its engineering and deployment teams to reach more finance and national security organizations in the US. The summary seen does not name the lead investors.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A large round at unicorn valuation shows investor appetite for security vendors focused on government and finance.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/07/business/dealbook/a24-400-million-fundraising.html"&gt;A24 raises $400 million at about a $5 billion valuation&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 17:12&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The studio behind 'Backrooms' and 'You Can See Everything' raised $400 million in a new round. The round values it at about $5 billion, according to NYT DealBook.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a large funding round for an independent studio, showing capital still flowing to differentiated entertainment brands.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/07/business/dealbook/a24-400-million-fundraising.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html"&gt;NYT: Jensen Huang shelters tens of billions in Nvidia shares from estate taxes&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 7, 16:18&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The New York Times reports Nvidia's chief executive holds shares worth tens of billions of dollars in vehicles designed to avoid estate taxes. This lands as Huang faces political scrutiny over China chip exports. The summary seen does not give any legal violation.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It adds a governance and political-scrutiny angle to the head of the AI chip leader.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html"&gt;NYT Business&lt;/a&gt;&lt;br&gt;
+&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Afternoon — Dec 8, 2026</title>
     <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-08-afternoon.html"/>
@@ -1976,94 +2099,6 @@
 &lt;p&gt;As Washington pours billions into semiconductor manufacturing, the NYT looks at an earlier Taiwanese experiment in industrial policy. It examines what government can and cannot accomplish. It is an analysis piece, not a policy announcement.&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It informs how to judge the results of US chip subsidies, which affect supply chains and markets.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/11/30/business/taiwan-chips-industrial-policy.html"&gt;NYT Business&lt;/a&gt;&lt;br&gt;
-&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Morning — Nov 30, 2026</title>
-    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-11-30-morning.html"/>
-    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-11-30-morning.html</id>
-    <updated>2026-11-30T16:50:36.561Z</updated>
-    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Morning Pulse&lt;/h1&gt;&lt;br&gt;
-&lt;em&gt;Sun, Nov 29, 18:00 → Mon, Nov 30, 07:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"&gt;Critical Erlang/OTP TLS client flaw (CVSS 9.1) allows server impersonation and traffic interception&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 30, 06:46&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A critical flaw, tracked as CVE-2026-124286, has been disclosed in the Erlang/OTP TLS client implementation. An attacker could impersonate a legitimate HTTPS/TLS server and intercept encrypted traffic, even when the client is configured with full server authentication. The coverage seen does not report active exploitation or list affected versions.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A certificate-validation bypass in a TLS client undermines the core guarantee of encrypted connections for any Erlang/Elixir service that makes outbound TLS calls, so check your patch status.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239"&gt;Japan's space agency reportedly backdoored&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 30, 01:09&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The Register's weekly roundup lists a backdoor at Japan's space agency among its items. The summary seen gives no detail on attribution, access method, timeline or what was exposed.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A reported compromise of a national space agency is a notable government-targeting signal, but the scope is unknown and this is a headline-level mention only.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239"&gt;Chinese giants release best open-weight model to date using only domestic tech&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 30, 01:09&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The Register reports that Chinese companies built what it calls the best open-weight model to date using only local technology. The summary seen does not name the model or give benchmarks or hardware details.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It points to China closing the gap on frontier open models without foreign chips or tooling, which bears on export-control strategy and open-model competition.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html"&gt;Man uses chatbots and AI agents to run his dating life, including secretly recorded dates&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 29, 22:29&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;NYT and TechCrunch both cover a Manhattan hedge fund manager who used chatbots and AI agents to improve his dating profile, plan dates and analyze conversations he secretly recorded. TechCrunch's take is a warning against covertly recording dates with AI. The recording raises consent and legal questions, and the coverage seen does not say how this was done.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Two outlets covering the same story shows covert AI recording of private conversations is becoming a mainstream privacy and consent issue.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html"&gt;NYT Technology&lt;/a&gt; · &lt;a href="https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"&gt;Amateur astronomer says Claude helped find a dwarf planet candidate&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 30, 00:39&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A write-up titled 'Claude and I found a dwarf planet candidate' drew 473 points and 173 comments on Hacker News. It references Scientific American coverage of the amateur astronomer. The find is a candidate, not a confirmed discovery, and the post is the author's own account.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a concrete example of an LLM contributing to real scientific discovery work, and it is drawing wide developer attention.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"&gt;Joshua Wolk (blog)&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=50693649"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://venturebeat.com/orchestration/ai-teams-need-to-prove-their-privacy-protections-still-work-as-models-and-permissions-change"&gt;VentureBeat survey: 42-52% of enterprises shipped AI features that passed tests but failed in production (VentureBeat's own survey)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 30, 02:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;VentureBeat's VB Pulse surveys repeatedly find that roughly 42% to 52% of enterprises running pre-deployment evaluations shipped an AI agent or LLM feature in the past 12 months that passed internal tests and later failed in production. The piece argues teams must prove privacy protections still hold as models and permissions change. The data is VentureBeat's own survey, not an independent study.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Pre-deployment evals are not catching real-world failures, and privacy controls can silently drift as models and permissions change.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://venturebeat.com/orchestration/ai-teams-need-to-prove-their-privacy-protections-still-work-as-models-and-permissions-change"&gt;VentureBeat&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://venturebeat.com/orchestration/how-to-cut-the-cost-of-running-ai-agents-by-reserving-frontier-models-for-tasks-that-require-judgment"&gt;Cutting AI agent costs: reserve frontier models for judgment, not for re-reading context&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 29, 23:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;VentureBeat argues that most of what a production agent pays for is reading. Each loop step re-sends the system prompt, tool definitions, conversation history and the last tool output, while the actual decision is a small part of the bill. It recommends reserving frontier models for tasks that require judgment. This is a how-to and opinion piece, not a news event.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Agent inference cost is a growing budget issue, and the routing approach is a practical lever.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://venturebeat.com/orchestration/how-to-cut-the-cost-of-running-ai-agents-by-reserving-frontier-models-for-tasks-that-require-judgment"&gt;VentureBeat&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/os-platforms/2026/11/30/microsoft-binning-telnet-client-in-future-windows-release/5313254"&gt;Microsoft to remove Telnet client from a future Windows release; Cisco also cooling on Telnet&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 30, 06:26&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The Register reports Microsoft is binning the Telnet client in a future Windows release. Cisco is also losing enthusiasm for the unencrypted remote-access protocol. The summary seen gives no release date.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It marks the continued retirement of a legacy cleartext protocol. Check for scripts, tooling or network gear workflows that still depend on Telnet.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/os-platforms/2026/11/30/microsoft-binning-telnet-client-in-future-windows-release/5313254"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/"&gt;SpaceX denies Starlink was used by Iranian military against the U.S.&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 29, 20:46&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;TechCrunch updates its earlier report that Iran used Starlink in military operations against the U.S. SpaceX now denies it. The earlier report said Elon Musk was unhappy when he found out. The coverage seen gives no detail on the evidence either way.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This is a development on a story from yesterday's briefs, and the claim is now contested.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/hpc/2026/11/30/2-petaflops-down-50-to-go-as-square-kilometre-array-preps-for-cycle-zero/5313246"&gt;Square Kilometre Array at 2 petaflops, needs 50 more as it prepares for 'Cycle Zero'&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 30, 03:53&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The Register reports that the SKA's head of computing outlined plans to turn on the project's data firehose in 2030. The telescope's computing has reached 2 petaflops, with about 50 more needed. The summary seen gives no cost or hardware vendor details.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a gauge of the scale of HPC and data infrastructure behind big science projects.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/hpc/2026/11/30/2-petaflops-down-50-to-go-as-square-kilometre-array-preps-for-cycle-zero/5313246"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://kudmitry.com/articles/self-hosted-software-development-factory/"&gt;Self-hosted 'software development factory' draws developer interest on Hacker News&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 30, 00:36&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A blog post describing a self-hosted software development factory drew 283 points and 133 comments on Hacker News. The summary seen gives no detail on the tooling involved.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It reflects strong developer interest in self-hosted, automated dev pipelines, though it is not breaking news.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://kudmitry.com/articles/self-hosted-software-development-factory/"&gt;kudmitry.com&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=50693617"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/"&gt;India's Astrobase raises $75M to build SpaceX-style reusable rockets&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 30, 01:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The Bengaluru-based startup is targeting its first orbital launch in 2029. Its rocket uses an engine with the same combustion cycle as SpaceX's Raptor. The funding figure is as reported by TechCrunch.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A $75M round for an Indian launch startup shows growing capital for reusable-rocket competitors outside the US.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239"&gt;Australia passes 'Digital duty of care' law; Malaysia bans Megaspeed&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 30, 01:09&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The Register's weekly roundup reports that Australia passed a 'Digital duty of care' law and Malaysia banned Megaspeed. The summary seen gives no detail on the law's obligations, penalties or the reason for the Megaspeed ban.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;New platform-liability rules in Australia and a government ban in Malaysia are regulatory moves that could affect tech companies operating in the region. Details are thin so far.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/"&gt;Trump-backed WLFI token falls more than 90% from its all-time high&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 29, 19:38&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;TechCrunch reports the WLFI token has taken another dive and is now down more than 90% from its peak. The summary seen gives no detail on the trigger for the latest drop.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The collapse of a politically linked crypto asset is a risk and regulatory signal for the crypto market.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/"&gt;Is the newsletter business slowing down?&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Nov 29, 21:20&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;TechCrunch looks at platforms like Substack and Beehiiv, which are navigating crowded inboxes, a maturing business and AI. The piece is an analysis, and the summary seen gives no new subscriber or revenue figures.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a read on whether the creator-subscription market has passed its growth phase.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/"&gt;TechCrunch&lt;/a&gt;&lt;br&gt;
 &lt;/p&gt;</content>
   </entry>
 </feed>
