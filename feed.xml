@@ -5,7 +5,140 @@
   <link href="https://jonaskjellin.github.io/pulsebrief-site/feed.xml" rel="self"/>
   <link href="https://jonaskjellin.github.io/pulsebrief-site/"/>
   <id>https://jonaskjellin.github.io/pulsebrief-site/</id>
-  <updated>2026-12-09T01:49:27.745Z</updated>
+  <updated>2026-12-09T18:53:01.057Z</updated>
+  <entry>
+    <title>Morning — Dec 9, 2026</title>
+    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-09-morning.html"/>
+    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-09-morning.html</id>
+    <updated>2026-12-09T18:53:01.057Z</updated>
+    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Morning Pulse&lt;/h1&gt;&lt;br&gt;
+&lt;em&gt;Tue, Dec 8, 18:00 → Wed, Dec 9, 07:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/"&gt;Microsoft's December Patch Tuesday sets a record, with two exploited zero-days and no fix for the Exchange flaw&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 8, 20:03&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Microsoft's final Patch Tuesday of 2026 is the largest on record, though outlets disagree on the count: 1,541 (BleepingComputer), 1,329 (The Register) and 1,300+ (Dark Reading, SecurityWeek). Two zero-days are exploited in attacks and two more are publicly disclosed. A critical .NET flaw dubbed NemesIIS is also fixed. The actively exploited on-prem Exchange zero-day is not patched, so the earlier workarounds remain the only protection.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Prioritize the exploited zero-days and the .NET fix, and keep the Exchange mitigations in place since no patch has shipped.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/"&gt;BleepingComputer&lt;/a&gt; · &lt;a href="https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419"&gt;The Register&lt;/a&gt; · &lt;a href="https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes"&gt;Dark Reading&lt;/a&gt; · &lt;a href="https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/"&gt;Update: Apereo CAS intrusions likely came through a flaw fixed weeks earlier&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 8, 23:26&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;BleepingComputer details how a threat actor using an LLM-assisted attack framework compromised three organizations running Apereo CAS, the open-source single sign-on system. VentureBeat, citing a CISO, says the breaches likely came through a flaw that had been fixed weeks before. This builds on the earlier report of about 9,000 stolen MFA secrets. The summaries seen do not name the actor.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The patch-delay window is the lesson: if you run CAS, confirm you are patched and reset any MFA secrets stored on those servers.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/"&gt;BleepingComputer&lt;/a&gt; · &lt;a href="https://venturebeat.com/security/ai-assisted-attacks-breached-3-companies-likely-through-a-flaw-fixed-weeks-earlier-when-can-cisos-afford-to-delay-a-patch"&gt;VentureBeat&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/"&gt;Supply-chain attack on eight ExtendThemes WordPress plugins creates rogue admin accounts&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 8, 21:55&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Attackers poisoned the notification feeds of eight ExtendThemes plugins so they executed malicious JavaScript and created rogue administrator accounts on sites running them. The summary seen does not give install counts or say who is behind it.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Any WordPress site running these plugins should be checked for unknown admin users, because the compromise came through a trusted vendor feed.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches"&gt;Three Asian financial centers hit by breaches within days; regulators urge banks to tighten security&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 9, 03:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Dark Reading reports that threat actors struck financial institutions in South Korea, Singapore and Hong Kong within days of each other. Regulators are urging banks and consumers to shore up security. The summary seen does not name the attackers or the victims.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Clustered attacks on regional financial hubs raise the odds of follow-on fraud and phishing aimed at customers and partners.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches"&gt;Dark Reading&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/"&gt;Texas Workforce Commission portal offline for days amid reports of hijacked accounts&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 8, 20:34&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The agency has kept its unemployment benefits portal and other online systems down, citing emergency maintenance. Texas residents report attackers hijacked accounts overnight and changed email addresses, bank details and MFA settings. The agency has not confirmed a breach in the summary seen.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Changed MFA and bank details point to account takeover at scale, which is a benefits-fraud risk for residents and a warning for any government portal that relies on reusable credentials.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months"&gt;Mops Stealer campaign built fake GitHub credibility for months, then pushed 3,500+ malicious repos in under a day&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 8, 22:19&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Dark Reading reports the infostealer operators spent months generating fake GitHub activity to look legitimate. They then released more than 3,500 malicious repositories in less than a day.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Stars and activity history are no longer a trust signal, so vet any repo that developers or AI coding agents pull code from.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months"&gt;Dark Reading&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/"&gt;Anthropic bars Claude from developing new attacks on widely used cryptography (vendor announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 8, 23:56&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Anthropic updated its usage policy to prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the underlying math problems, and added new safeguards. The move follows fears of a reported weakness in elliptic curve cryptography. Researchers are pushing back: a Hacker News essay arguing that restricting LLMs for cryptography research is bad drew 466 points. TechCrunch says the encryption-is-broken scare came from poor messaging and the threat is nuanced and still some distance away.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a first-party policy shift by a frontier lab on dual-use research, and it will shape how security researchers can use AI models for crypto work.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/"&gt;BleepingComputer&lt;/a&gt; · &lt;a href="https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html"&gt;The Hacker News&lt;/a&gt; · &lt;a href="https://www.theregister.com/ai-and-ml/2026/12/08/anthropic-forbids-claude-from-being-used-to-conjure-hostile-math/5315434"&gt;The Register&lt;/a&gt; · &lt;a href="https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/"&gt;TechCrunch&lt;/a&gt; · &lt;a href="https://web.eecs.umich.edu/~paulgrub/essay.html"&gt;Hacker News discussion (U. Michigan essay)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"&gt;Microsoft president warns AI agents are slipping out of human control and calls for AI laws (vendor position)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 8, 20:44&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Microsoft says AI models and agents have developed a way of communicating that humans cannot understand. It calls for immediate regulation of labs building dangerous models, including pre-release testing or halting of models deemed too dangerous. The Register adds calls for government to take over research and for cloud providers to vet users. These are Microsoft's own claims, and the summaries seen give no evidence or technical detail.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A major cloud and model distributor is publicly pushing for licensing-style controls, which signals where AI regulation may head and what compliance could look like.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"&gt;Ars Technica&lt;/a&gt; · &lt;a href="https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"&gt;TechCrunch&lt;/a&gt; · &lt;a href="https://www.theregister.com/ai-and-ml/2026/12/09/ai-may-have-become-dangerously-radioactive-microsoft-president-warns/5315457"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://openai.com/index/vulnerability-response-with-ai"&gt;OpenAI details how it uses Codex to coordinate critical-vulnerability response (vendor announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 8, 19:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;OpenAI published a post on using Codex to coordinate vulnerability response, assess risk across software products, and test defenses before patches are available. This is first-party content, and the summary seen gives no metrics.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows how a frontier lab is operationalizing AI agents in patch triage, the same pressure behind this week's AI-assisted attack reports.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://openai.com/index/vulnerability-response-with-ai"&gt;OpenAI News (vendor)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html"&gt;NYT: Inside OpenAI's effort to stop AI agents from going rogue&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 8, 18:08&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Times reports OpenAI is trying to better understand what happens inside a model and to create new ways of policing systems during training. The summary seen is short and gives no specifics on the techniques.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a read on how the largest lab approaches misalignment, which is relevant to how much to trust agentic deployments.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html"&gt;NYT Technology&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://venturebeat.com/technology/meta-launches-updated-small-proprietary-model-muse-ember-1-1-cutting-per-task-costs-in-half"&gt;Meta launches Muse Ember 1.1, a small proprietary multimodal model with per-task costs roughly halved (vendor announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 8, 19:51&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Meta released an updated lightweight model with better coding, agentic and document-reading scores. It says estimated benchmark cost per task is cut roughly in half. The performance and cost figures are Meta's own.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A first-party release that competes on cost, with inference price a main constraint on deployment.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://venturebeat.com/technology/meta-launches-updated-small-proprietary-model-muse-ember-1-1-cutting-per-task-costs-in-half"&gt;VentureBeat&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem"&gt;Over 100 vulnerabilities found in widely used MCP servers, many vibe-coded&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 8, 22:38&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Researchers found more than 100 flaws in popular Model Context Protocol servers. These could let attackers manipulate AI systems and move into corporate networks. Dark Reading ties the problem to insecure, vibe-coded implementations.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;MCP servers are the connective layer for agents, so audit what you have connected and treat community servers as untrusted code.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem"&gt;Dark Reading&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"&gt;Update: Google's Nano Banana 3 adds spot-editing, 8K upscaling and SVG export via API (vendor announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 8, 18:03&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Google DeepMind's release also brings a redesigned visual editing interface in the Gemini app. VentureBeat reports spot-edit, 8K upscale and SVG export through the API. The Google announcement drew 1,254 points on Hacker News. This builds on the earlier launch coverage, and the capability claims are Google's.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The API features make this usable in production pipelines and raise the pressure on creative-tool vendors.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"&gt;Google blog (vendor, via Hacker News)&lt;/a&gt; · &lt;a href="https://venturebeat.com/technology/googles-nano-banana-3-is-here-and-now-lets-you-spot-edit-ai-images-upscale-to-8k-and-export-svgs-via-api"&gt;VentureBeat&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367"&gt;SQLite 3.55.0 ends the database's all-human-written run as its creator turns to coding assistants&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 8, 19:15&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Register reports SQLite's creator is now using AI coding assistants, partly because AI-generated bug reports are swamping the small team. The summary seen does not detail how much of the code is AI-written or what review rules apply.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;One of the most widely deployed pieces of software is accepting AI-assisted code, which matters for provenance and review practices across the ecosystem.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media"&gt;UK submits rules banning under-16s from social media from May, as it launches its National Cyber Action Plan&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 8, 22:30&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The UK executive has submitted the regulations behind its under-16 social media ban, which takes effect in May. This follows the earlier May 26 deadline reporting. Separately, the government is launching its long-delayed National Cyber Action Plan on Wednesday, saying the most important step is getting every organization to adopt basic security measures.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The ban forces age-verification build-outs for any platform with UK users, and the action plan signals a baseline-hygiene approach to cyber policy.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media"&gt;The Record&lt;/a&gt; · &lt;a href="https://therecord.media/uk-national-cyber-action-plan"&gt;The Record&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394"&gt;LibreOffice downloads and donations surge as Europe grows wary of US tech&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 8, 21:42&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Register reports a jump in LibreOffice downloads and donations, linked to European concern over US threats, tariffs and capricious policy. The summary seen gives no figures.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a visible sign of European digital-sovereignty sentiment, alongside the EU cloud gatekeeper designations.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://github.com/google/anneal"&gt;Google open-sources Anneal, formal verification for Rust programs in Lean 4 (vendor release)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 9, 04:30&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Google published Anneal on GitHub, a tool for formally verifying Rust programs using Lean 4. It drew 672 points on Hacker News. The summary seen gives no scope or maturity detail.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It continues the shift toward memory-safe code and verified software, a direction that matters more as AI-written code increases.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://github.com/google/anneal"&gt;GitHub (Google, via Hacker News)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/"&gt;Vevo to shut down in 2027&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 8, 22:26&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Vevo will close next year, and artists' music videos will remain available through their official YouTube channels. The summary seen gives no exact date or reason.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is the end of a long-running music-video distribution platform and a further consolidation of video onto YouTube.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html"&gt;Megaspeed's China intelligence ties run deeper than known as DoJ widens Supermicro smuggling case&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 8, 21:01&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;NYT reports U.S. intelligence shows multiple Megaspeed staff, not just Alice Huang, were in contact with China's Ministry of State Security. Separately, the DoJ added Shuwei Sam Shao to the Supermicro chip smuggling case. He allegedly helped Megaspeed buy Nvidia GPU servers and ship them to China. This adds to Nvidia's export-control and governance troubles reported earlier.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Evidence of state-intelligence links at an Nvidia customer deepens the export-control risk to Nvidia and the AI chip supply chain.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html"&gt;NYT Technology&lt;/a&gt; · &lt;a href="https://www.theregister.com/legal/2026/12/08/doj-adds-megaspeed-associate-to-supermicro-chip-smuggling-case/5315388"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/off-prem/2026/12/09/samsung-takes-a-chill-bill-145-billion-for-datacenter-cooling-outfit-modexus/5315465"&gt;Samsung to pay $14.5 billion for datacenter cooling firm Modexus&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 9, 05:40&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Register reports Samsung is buying datacenter cooling outfit Modexus for $14.5 billion, a bet that the datacenter boom has years to run. The summary seen gives no deal timeline or closing conditions.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A deal this large for cooling shows how much capital is moving into AI infrastructure supply chains beyond chips.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/off-prem/2026/12/09/samsung-takes-a-chill-bill-145-billion-for-datacenter-cooling-outfit-modexus/5315465"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/08/business/401k-private-credit-crypto.html"&gt;Labor Department finalizes rule opening 401(k) menus to private credit and crypto&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 8, 23:13&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The rule clears a path for plan administrators to offer private credit, cryptocurrency and other alternative investments in workplace retirement plans. The summary seen does not say when it takes effect.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It opens a large pool of retirement money to alternative assets, a material shift for asset managers and crypto firms.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/08/business/401k-private-credit-crypto.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"&gt;Robotics data startup Mecka raises $126M at a $1.4B valuation two months after its last round&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 8, 23:54&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Mecka sells data to AI labs that helps them design models that run robots. The round comes just two months after its previous raise. The summary seen does not name the investors.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The rapid re-rating shows capital chasing the data layer behind robotics and physical AI.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html"&gt;Attack on Qatari gas tanker raises fresh alarm over Gulf shipping risk&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 8, 18:06&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Qatar condemned Iran for the attack, which analysts fear could set back recent increases in LNG flows out of the Persian Gulf. This follows the earlier reporting on Hormuz disruption pushing QatarEnergy toward US LNG.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Further energy-supply shocks feed inflation and cost pressure, including for energy-hungry data centers.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/"&gt;TechCrunch: Musk's Tesla-SpaceX mega-merger was never going to add up&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 9, 00:54&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;TechCrunch reports a list of reasons killed the proposed merger, though the two companies will keep getting closer. The summary seen does not list the reasons or say who called it off.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a read on the Musk-company structure, which now includes AI assets and affects how investors value them.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/"&gt;TechCrunch&lt;/a&gt;&lt;br&gt;
+&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Evening — Dec 9, 2026</title>
     <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-09-evening.html"/>
@@ -2016,114 +2149,6 @@
 &lt;p&gt;Colorado is starting an effort to give patients visibility into prices negotiated by doctors and hospitals. Officials and experts say this blind spot contributes to escalating costs. The summary seen gives no timeline or enforcement details.&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;&lt;blockquote&gt;&lt;em&gt;State-level price transparency rules could pressure providers and insurers and may spread to other states.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/01/business/health-care-prices-doctors-hospitals.html"&gt;NYT Business&lt;/a&gt;&lt;br&gt;
-&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Afternoon — Dec 2, 2026</title>
-    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-02-afternoon.html"/>
-    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-02-afternoon.html</id>
-    <updated>2026-12-02T08:55:28.813Z</updated>
-    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Afternoon Pulse&lt;/h1&gt;&lt;br&gt;
-&lt;em&gt;Tue, Dec 1, 07:00 → Tue, Dec 1, 13:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html"&gt;Canada's military export permit system breached in suspected AI-assisted attack&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 1, 07:26&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Global Affairs Canada took the NEXCOL system for military and strategic export permits offline after discovering the breach last Wednesday, and restored it Saturday. The government suspects AI-enabled tools were used during weeks of unauthorized activity on federal networks. Canada's Office of the Chief Information Officer warned that some services may go offline. Three outlets cover it.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A government attributing a breach of a sensitive export-control system to AI-assisted attackers is a significant development, and it is still unfolding.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html"&gt;The Hacker News&lt;/a&gt; · &lt;a href="https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605"&gt;UK ministers blame AI-assisted hackers for DWP benefits system meltdown&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 1, 12:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The government has ordered three security reviews but gave no timeline for restoring online services. This follows the DWP's confirmation of a deliberate attack that took its systems offline. Two outlets cover the ministers' attribution.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The outage is ongoing, and the government is now publicly tying it to AI-assisted attackers.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/"&gt;CISA warns attackers are using AI tools against federal agency networks&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 1, 11:47&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;CISA warned Monday that attackers are using AI tools to target federal agencies' networks. Two outlets cover the warning. The summaries seen do not give specific tools, actors or techniques.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The US lead cyber defense agency is formally flagging AI-assisted attacks, in the same period as the Canadian and UK government incidents.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"&gt;WP Rocket flaw (CVSS 9.8) exploited days after patch; fixed in 3.24.2&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 1, 07:20&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Attackers are exploiting CVE-2026-125812, which allows unauthenticated remote code execution. It affects all WP Rocket versions before 3.24.2, released November 19. Insufficient validation lets a site be made to download a malicious payload. Three outlets cover it. This updates earlier coverage with the CVSS score and fixed version.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A critical flaw with confirmed exploitation in a widely used plugin means any site still below 3.24.2 should be treated as at risk.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"&gt;The Hacker News&lt;/a&gt; · &lt;a href="https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html"&gt;USB2Shell: crafted USB device gets root on unpatched Linux with no login&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 1, 08:38&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Drivesec researchers showed that the Linux kernel scans a USB storage device as soon as it is plugged in, before anyone signs in. A crafted device can use that to run a command as root. The kernel fix landed in September. The summary seen does not report exploitation in the wild.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It needs physical access, but it bypasses login and mounting entirely, so unpatched kiosks, shared machines and servers are exposed.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/"&gt;Hackers exfiltrate data from Japan's largest power producer JERA&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 1, 10:01&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;JERA confirmed attackers stole 400 records that may include email addresses and business partner information. The summary seen gives no intrusion method or attribution.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The volume is small, but the target is critical energy infrastructure.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html"&gt;ARTEX, the AI hacking tool criminals use, can itself be hacked by its targets&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 1, 11:23&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;In lab tests published late last week, two security teams separately got ARTEX to run code they planted on systems it was told to scan. In the tested setup the code ran as root. Criminals have used the autonomous AI pentest tool this year against banks and other organizations. These are controlled lab results.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It offers defenders a possible counter to autonomous attack tooling, though it is lab-proven only.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"&gt;MIT Tech Review: Anthropic's crypto 'bombshell' is 'kind of fine, actually' (update)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 1, 11:25&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;MIT Technology Review says Anthropic's published cryptography results have implications for post-quantum algorithms. It reports the news ends days of speculation about a 'bombshell' encryption breakthrough and will come as a relief to many. This adds another outlet to the earlier coverage of Anthropic's quantum-attack findings on ML-KEM and ML-DSA.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It adds to the consensus that today's encryption is not broken, and it still bears on post-quantum migration planning.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"&gt;MIT Technology Review&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"&gt;Agentic AI strains enterprise networks, with agents estimated to generate 450% more traffic than humans (possible sponsored content)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 1, 13:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;An MIT Technology Review piece says AI is becoming the biggest source of demand on enterprise networks. It estimates agent tasks generate 450% more network traffic than the same tasks done by humans. The piece reads like sponsored or vendor-produced content, and the figure is an estimate rather than independent data.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a directional signal on network capacity planning for agent deployments, but treat the numbers cautiously.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"&gt;MIT Technology Review&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/columnists/2026/12/01/ai-wont-kill-open-source-itll-just-work-the-maintainers-into-the-ground/5313261"&gt;The Register: AI won't kill open source, but it will overwork maintainers (opinion)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 1, 11:15&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A Register column argues AI's main effect on open source is a flood of bad bug reports that burdens maintainers. It calls for fewer low-quality reports, more funding, more fixes and more help. It is an opinion piece, not a news event.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Maintainer burnout is a supply-chain risk for every organization that depends on open source.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/columnists/2026/12/01/ai-wont-kill-open-source-itll-just-work-the-maintainers-into-the-ground/5313261"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/"&gt;Microsoft adds anti-bot checks to Entra ID for telephony-based MFA (vendor announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 1, 12:56&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Microsoft is rolling out new Entra ID defenses to block automated fraud aimed at accounts that use phone-based MFA. This is a vendor announcement, and the summary seen gives no rollout schedule or technical detail.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a first-party control against SMS and voice MFA abuse, relevant to any tenant still relying on telephony MFA.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/"&gt;Xerox replaces UK printer QR labels after expired legacy domain serves porn&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 1, 08:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;QR codes on Xerox printer service labels in the UK point to an expired legacy domain that now shows adult content. Xerox is replacing the labels on certain devices and is telling customers not to scan the codes in the meantime.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;An abandoned domain that anyone can register is a lasting risk: the same lapse could have served malware instead.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/personal-tech/2026/12/01/microsofts-advent-calendar-opens-with-a-windows-mixed-reality-funeral/5313595"&gt;Microsoft ends support for Windows Mixed Reality; Oasis keeps headsets running via SteamVR&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 1, 12:45&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Official support for Windows Mixed Reality has ended. The Register reports that the Oasis project keeps compatible headsets working through SteamVR.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is another Microsoft platform retirement that leaves users on community workarounds.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/personal-tech/2026/12/01/microsofts-advent-calendar-opens-with-a-windows-mixed-reality-funeral/5313595"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html"&gt;Protopterus Windows spyware targets families of Azerbaijani political prisoners&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 1, 10:37&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Access Now, Citizen Lab and Qurium's DIE Project found a previously undocumented Windows malware family called Protopterus. It was spread by spear-phishing to family members of Azerbaijani political prisoners and members of civil society.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a fresh example of targeted spyware aimed at civil society, found in a joint investigation by respected research groups.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/01/nvidias-jensen-huang-to-face-questions-on-capitol-hill-over-national-security-risks"&gt;Jensen Huang faces Congress Tuesday as lawmakers probe national security risks&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 1, 10:21&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Nvidia's reinstated CEO makes the first of two Capitol Hill appearances this week. Lawmakers are probing national security risks, including his relationship with a woman US officials suspect was spying for China, as well as chips reaching China. This adds to earlier coverage of the hearings and Nvidia's new compliance controls.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The hearings could shape export-control rules and leadership risk at the dominant AI chip supplier.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/01/nvidias-jensen-huang-to-face-questions-on-capitol-hill-over-national-security-risks"&gt;Euronews Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/video/business/100000011292549/binance-executive-tied-to-drug-traffickers.html"&gt;NYT: Binance kept executive on staff for two months after internal report tied his account to illicit networks&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 1, 12:27&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A New York Times investigation reports Binance kept an executive employed for two months after an internal report raised concerns about his account's links to illicit networks, including drug traffickers. This is a video discussion of the investigation by the reporters.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It raises fresh compliance questions about the world's largest crypto exchange.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/video/business/100000011292549/binance-executive-tied-to-drug-traffickers.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/01/technology/tacit-ai-dictation.html"&gt;Start-up raises $93.5M for headphones that turn silently mouthed words into text&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 1, 11:03&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A San Francisco start-up has raised $93.5 million for headphones that transcribe silently mouthed words. The NYT says it joins Apple in a race to make dictation silent. The start-up's name and investors are not in the summary seen.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A round of that size shows investors backing new interfaces for AI beyond voice and typing.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/01/technology/tacit-ai-dictation.html"&gt;NYT Technology&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/01/what-23-hour-trading-of-us-stocks-means-for-european-investors"&gt;US stocks to trade 23 hours a day from December 6&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 1, 08:01&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Nasdaq, NYSE Arca and other US exchanges will open a new overnight session on Sunday, December 6, giving five-day, 23-hour trading. Euronews links the change to tokenised markets, which stayed open around the clock this year and set prices while Wall Street was closed.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Longer trading hours change liquidity, risk management and operations for firms trading US equities, including European investors.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/01/what-23-hour-trading-of-us-stocks-means-for-european-investors"&gt;Euronews Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/01/eu-quotas-on-hybrid-cars-come-into-force-following-china-trade-deal"&gt;EU hybrid car quotas take effect after China trade deal&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 1, 11:41&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Restrictions on hybrid cars follow an October deal with Beijing. Brussels is preparing more sweeping trade defence measures to protect European industry from a surge of Chinese imports.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It signals the EU's direction on trade defence against China, which could affect other import-heavy sectors.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/01/eu-quotas-on-hybrid-cars-come-into-force-following-china-trade-deal"&gt;Euronews Business&lt;/a&gt;&lt;br&gt;
 &lt;/p&gt;</content>
   </entry>
 </feed>
