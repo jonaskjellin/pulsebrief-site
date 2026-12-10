@@ -5,7 +5,140 @@
   <link href="https://jonaskjellin.github.io/pulsebrief-site/feed.xml" rel="self"/>
   <link href="https://jonaskjellin.github.io/pulsebrief-site/"/>
   <id>https://jonaskjellin.github.io/pulsebrief-site/</id>
-  <updated>2026-12-10T06:14:19.305Z</updated>
+  <updated>2026-12-10T20:48:17.365Z</updated>
+  <entry>
+    <title>Morning — Dec 10, 2026</title>
+    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-10-morning.html"/>
+    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-10-morning.html</id>
+    <updated>2026-12-10T20:48:17.365Z</updated>
+    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Morning Pulse&lt;/h1&gt;&lt;br&gt;
+&lt;em&gt;Wed, Dec 9, 18:00 → Thu, Dec 10, 07:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"&gt;HashiCorp confirms Terraform cloud breach, suspends HCP Terraform services&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 10, 00:05&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;IBM subsidiary HashiCorp suspended its HCP Terraform cloud services after finding that attackers gained unauthorized access to the environment. The company is still investigating a breach it disclosed earlier this week. The summary gives no detail on what was accessed or who is behind it.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Terraform sits at the center of infrastructure-as-code pipelines, so a breach of the hosted service could expose state files, credentials and cloud access. Check for exposure and rotate secrets.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704"&gt;Update: NemesIIS IIS flaw (CVE-2026-142748) is now under widespread attack&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 9, 21:52&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Dark Reading and The Register report the critical Microsoft IIS remote code execution flaw is being exploited widely, hours after disclosure. Dark Reading says it could have broad reach across the tech ecosystem. The Register's subhead blames AI, implying attackers are using it to speed up exploitation. This builds on earlier coverage of the first exploitation attempts.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Exploitation has gone from attempts to widespread attacks, so any internet-facing IIS server with classic ASP.NET should be patched now and checked for compromise.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704"&gt;The Register&lt;/a&gt; · &lt;a href="https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation"&gt;Dark Reading&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/"&gt;Bare metal host Latitude.sh breach led to customer server hacks&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 9, 21:57&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Cloud infrastructure provider Latitude.sh was hit by a cyberattack that disrupted its management platform and virtual machines. BleepingComputer reports the breach led to hacks of customer servers. The summary gives no detail on the attackers or how many customers were affected.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This is a second infrastructure-provider compromise in one day alongside HashiCorp, and it shows how a hosting provider's breach flows straight through to customers' servers. Audit anything you run there.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack"&gt;Update: Fortra confirms Cobalt Strike disruption was a cyberattack with an AI-assisted component&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 9, 22:14&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Fortra has now said the incident that led it to revoke all Cobalt Strike licenses and take its download server offline was a cyberattack. The company says the attack had an AI-assisted component. The summary does not say what was accessed or who is responsible. This builds on earlier reports of the revoked licenses.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A security vendor's confirmed breach affects the tools defenders and red teams rely on, so check any Fortra services and Cobalt Strike deployments you use.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack"&gt;Dark Reading&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739"&gt;Nvidia blames ransomware gang leak on a third-party supplier&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 10, 01:08&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Gentlemen ransomware group leaked Nvidia data, and Nvidia says the exposure came through a third-party supplier. The Register reports the gang contacted Nvidia before the leak and the company did not answer. The summary does not say what data was leaked.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is another case of a supplier compromise exposing a major company's data, and it lands as Nvidia faces other scrutiny.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html"&gt;Russia-linked 'Caspian Raven' targets 36 entities in energy, defense and government espionage&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 9, 18:28&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Check Point Research disclosed a Russian state-aligned espionage campaign against energy, defense, government and aviation organizations. Targets are in Kazakhstan, Uzbekistan, Armenia, Azerbaijan, Georgia and Türkiye. The campaign is tracked as Caspian Raven and hit 36 entities.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a nation-state campaign against critical-sector targets, and a useful indicator of Russian-aligned intelligence priorities in Central Asia and the Caucasus.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/security/2026/12/10/australian-minister-likens-cyberattacks-to-wildfires-manageable-but-inevitable/5315760"&gt;Australia's breach wave continues: Woolworths shut web stores, DoorDash then hit; Hargreaves Lansdown also breached&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 9, 18:59&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Register says more hacks are roiling Australia after Woolworths closed its web stores and told shoppers to use DoorDash, which was then attacked. Australia's minister likened cyberattacks to wildfires, manageable but inevitable. Separately, UK investment platform Hargreaves Lansdown confirmed a breach exposing investor details and holdings balances. It says funds are safe but will not say how many clients were affected. This builds on the earlier Australia Post breach.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Retail and financial platforms are being hit in clusters, which raises the risk of follow-on fraud and phishing against customers.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/security/2026/12/10/australian-minister-likens-cyberattacks-to-wildfires-manageable-but-inevitable/5315760"&gt;The Register (Australia)&lt;/a&gt; · &lt;a href="https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649"&gt;The Register (Hargreaves Lansdown)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html"&gt;How Anthropic's AI discovery ignited a race to protect the internet&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 9, 21:08&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The NYT reports Anthropic hosted a small group of technologists at its headquarters last week to share an alarming discovery that has upended digital security. Two sources cover it. This follows Anthropic's policy change barring Claude from developing new attacks on widely used cryptography. The summary gives no technical detail on the finding.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is the clearest sign that frontier-lab security findings are now driving an industry-wide scramble to protect core internet cryptography.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html"&gt;NYT Technology&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://openai.com/index/violence-interventions-in-chatgpt"&gt;OpenAI and Moonshot add in-chat warnings and temporary account pauses to prevent violence-related harm (vendor announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 9, 19:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;OpenAI says it is working with Moonshot to strengthen ChatGPT safeguards. The measures include in-chat warnings and temporary account pauses aimed at earlier intervention on violence-related harm. This is a first-party announcement, and the summary gives no effectiveness data.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a first-party signal of how a frontier lab plans to police harmful use, and it will shape expectations for other AI vendors.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://openai.com/index/violence-interventions-in-chatgpt"&gt;OpenAI News (vendor)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/ai-and-ml/2026/12/09/open-weight-models-are-now-dominating-openrouter/5315656"&gt;Open-weight models now carry 78% of OpenRouter token traffic, up from 31%&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 9, 19:23&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Register reports open-weight models' share of OpenRouter token traffic jumped from 31% to 78%. Closed-weight models still dominate spending. This comes the same week the UK AI Security Institute found a Chinese open-weight model matching a top US model on offensive-security tests.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Developers are moving volume to open models, which erodes the pricing power of closed vendors and widens access to capable systems.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/ai-and-ml/2026/12/09/open-weight-models-are-now-dominating-openrouter/5315656"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://venturebeat.com/orchestration/gemini-4-neon-is-gaining-ground-with-developers-but-claude-led-gemini-58-to-5-for-coding-in-vbs-november-surveys"&gt;Gemini 4 Neon gains ground with developers, but Claude led Gemini 58% to 5% for coding in VentureBeat's November surveys&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 9, 23:30&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;VentureBeat says Google's release of Gemini 4 Neon is putting new competitive pressure on Anthropic. Its own survey data shows Claude models held a commanding lead in enterprise coding in November. This is VentureBeat Intelligence research, and the survey was run before the Gemini 4 Neon effect shows up.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows where enterprise coding share sits right now and how quickly it could shift after a major Google release.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://venturebeat.com/orchestration/gemini-4-neon-is-gaining-ground-with-developers-but-claude-led-gemini-58-to-5-for-coding-in-vbs-november-surveys"&gt;VentureBeat&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/"&gt;ClickFix campaign abuses OpenCode AI agent to steal crypto users' data&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 9, 21:11&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A ClickFix campaign targeting cryptocurrency users installs the legitimate OpenCode app on compromised Windows systems. Scripts then feed malicious instructions to the AI agent. BleepingComputer reports the aim is stealing victims' data.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Attackers are now turning legitimate AI agents on the victim's own machine, so allow-listing and monitoring agent tools on endpoints matters.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.wired.com/story/openai-power-users-water-and-energy-use/"&gt;Update: OpenAI 'power users' drive up water and energy use, Wired reports; total footprint still undisclosed&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 9, 22:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Wired's analysis of OpenAI's new per-query resource report says heavy individual users drive much of the water and electricity use. Wired notes the company still has not disclosed its overall water or energy use. The figures are OpenAI's own estimates. This follows the earlier vendor research release.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It highlights the gap between per-query vendor estimates and the total footprint that data-center regulators and communities care about.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.wired.com/story/openai-power-users-water-and-energy-use/"&gt;Wired AI&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621"&gt;EY poll: most workers say babysitting AI agents is more hassle than doing the job&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 9, 18:18&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;An EY poll of 21,500 staff finds near-universal AI adoption but little redesign of workflows. Many respondents say supervising agents costs more effort than doing the work themselves. The Register notes EY is also a consultancy that sells the fix.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a reality check on agent ROI, with a vendor-interest caveat, that bears on how much to expect from agent deployments.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"&gt;Senator Hawley introduces a data center moratorium bill, the first from a Republican&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 9, 21:53&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sen. Josh Hawley introduced legislation for a moratorium on data centers. TechCrunch says Republican lawmakers may face more constituent pressure after the midterm elections showed how unpopular data centers are with voters.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Bipartisan opposition to data center buildout threatens the AI infrastructure boom that the largest cloud and AI spending plans depend on.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/09/us/politics/supreme-court-privacy-video-streaming.html"&gt;Supreme Court rules VHS-era privacy law may protect internet users&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 9, 21:10&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;In a unanimous decision, the justices cleared the way for a newsletter subscriber's suit against a website covering college sports. The ruling suggests the law written for video rentals can cover online privacy. Two sources cover it.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It could widen liability for sites that share user viewing or subscription data with third parties, including through tracking pixels.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/09/us/politics/supreme-court-privacy-video-streaming.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/"&gt;Backblaze customer finds tracking pixel that sent user file names to LinkedIn&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 9, 20:24&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A Backblaze customer discovered a tracking pixel on the site that sent users' file names to LinkedIn. Ars Technica notes Backblaze also accidentally added a Facebook pixel to some pages in 2021.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;File names from a backup service can be sensitive, and the case lands alongside the Supreme Court privacy ruling on third-party tracking.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/"&gt;Ars Technica&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/ai-and-ml/2026/12/09/from-space-cloud-computing-looks-like-cloud-polluting/5315712"&gt;MIT researchers use NASA instruments to spot emissions from SpaceX's datacenter power plant&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 9, 23:45&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;MIT researchers used NASA kit to detect emissions from the power plant serving SpaceX's datacenter. The Register says the picture is ugly. The summary gives no figures.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Independent satellite monitoring of AI datacenter pollution adds evidence to the regulatory and political fight over datacenters.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/ai-and-ml/2026/12/09/from-space-cloud-computing-looks-like-cloud-polluting/5315712"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/09/us/waymo-cars-miami-invasion.html"&gt;Waymos clog a Miami street, block driveways and annoy neighbors&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 10, 00:12&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;About two dozen driverless taxis lined up in front of homes early Monday while confused riders milled about. Waymo apologized for the late-night disruption. The NYT reports residents were woken early.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a visible operational failure for robotaxis at scale and a likely trigger for local pushback.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/09/us/waymo-cars-miami-invasion.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"&gt;Nvidia's delayed filings reveal investigation risks and new warnings; Jensen Huang takes $1 salary&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 9, 22:48&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Nvidia's delayed 10-Q and 8-K disclose new details on government investigations, including a probe into Taiwan sales, and the White House's role in reinstating Huang as CEO. TechCrunch says the filing is full of warnings on export compliance, China sales and neocloud troubles. Huang gave up $189 million when he quit as CEO and now draws a $1 salary through the end of the fiscal year. Wired, The Register and TechCrunch each cover it, three sources in all.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The world's most important AI chip supplier is flagging legal, export-control and customer-credit risks, which can move markets and the AI supply chain.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"&gt;TechCrunch (10-Q warnings)&lt;/a&gt; · &lt;a href="https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"&gt;TechCrunch (salary)&lt;/a&gt; · &lt;a href="https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/"&gt;Wired&lt;/a&gt; · &lt;a href="https://www.theregister.com/legal/2026/12/10/jensen-huang-kissed-189-million-goodbye-when-he-quit-as-ceo-embraced-1-salary-to-return/5315772"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/09/business/economy/fed-meeting-interest-rate-increase.html"&gt;Fed raises rates and signals more increases despite Trump's calls for cuts&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 10, 01:44&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Federal Reserve raised interest rates on Wednesday and made clear it has more work to do on elevated inflation. The NYT also reports Trump wrote to Fed governors over the weekend pushing for lower rates. November home sales fell to their lowest point since 2010 amid inflation and high mortgage rates.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Higher-for-longer rates affect tech valuations, startup funding and borrowing costs for AI infrastructure.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/09/business/economy/fed-meeting-interest-rate-increase.html"&gt;NYT Business (Fed)&lt;/a&gt; · &lt;a href="https://www.nytimes.com/2026/12/08/business/trump-federal-reserve-interest-rates.html"&gt;NYT Business (Trump letters)&lt;/a&gt; · &lt;a href="https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html"&gt;NYT Business (home sales)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://news.crunchbase.com/quantum/quantum-computing-startups-vc-funding-quobly-atom-chart/"&gt;Quantum startup funding hits an all-time high of $6.5B this year&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 9, 20:33&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Crunchbase data shows investors poured just over $6.5 billion into seed- through growth-stage quantum startups this year. That is up more than 60% from the previous record, set in 2025.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows capital flowing to quantum while labs warn about cryptography, which is relevant to post-quantum planning.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://news.crunchbase.com/quantum/quantum-computing-startups-vc-funding-quobly-atom-chart/"&gt;Crunchbase News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"&gt;AI drug discovery startup Valkai hits $1.5B valuation in Series B&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 9, 23:19&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Valkai, run by 29-year-old Vignesh Rajendran, announced a Series B with checks from Sequoia, Index and a16z. The round values the nearly two-year-old company at $1.5 billion.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is another sign of how quickly top-tier investors are re-rating young AI companies.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/"&gt;Ex-X product chief launches Foil, a trust infrastructure startup to separate good bots from bad; World Mechanics raises $30M&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 9, 23:26&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Foil aims to help companies tell good bots from bad as agents become part of digital life. Separately, World Mechanics launched with $30 million to study how generative AI models understand the physical world inside robots.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Both bets target agent trust and interpretability, areas where security teams will need tooling.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/"&gt;TechCrunch (Foil)&lt;/a&gt; · &lt;a href="https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"&gt;TechCrunch (World Mechanics)&lt;/a&gt;&lt;br&gt;
+&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Evening — Dec 10, 2026</title>
     <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-10-evening.html"/>
@@ -1981,129 +2114,6 @@
 &lt;p&gt;TechCrunch adds growth figures to the earlier funding report. Aikido's revenue grew 400% in 10 months to about $100 million, and the round makes it Europe's most valuable cybersecurity startup. The growth numbers are as reported by TechCrunch and appear to come from the company.&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The revenue data helps explain why investors paid a 4x valuation jump for an application-security vendor.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"&gt;TechCrunch&lt;/a&gt;&lt;br&gt;
-&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Afternoon — Dec 3, 2026</title>
-    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-03-afternoon.html"/>
-    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-03-afternoon.html</id>
-    <updated>2026-12-03T13:19:14.838Z</updated>
-    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Afternoon Pulse&lt;/h1&gt;&lt;br&gt;
-&lt;em&gt;Thu, Dec 3, 07:00 → Thu, Dec 3, 13:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"&gt;UK to ban public sector and critical infrastructure from paying ransomware gangs&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 11:46&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The UK government announced that public sector bodies and critical national infrastructure providers will be barred from paying ransoms after ransomware attacks. The aim is to deter criminals from targeting public services for cash. BleepingComputer and Politico EU both cover it; the summaries give no start date or penalties.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A national payment ban is a major regulatory shift that could set a template for other governments and change incident-response planning for UK public bodies and their suppliers.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"&gt;BleepingComputer&lt;/a&gt; · &lt;a href="https://www.politico.eu/article/uk-bans-public-sector-from-paying-off-hackers/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Politico EU&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/european-commission-it-outage/"&gt;European Commission core IT systems down, thousands of staff unable to work (developing)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 11:42&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The Commission's internal systems, including its corporate VPN and email, went down Thursday morning. Four officials told Euronews key services were unavailable, and one said 'it's not slowness, it doesn't work.' The cause is unclear: it could be an internal fault, maintenance or an attack.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A prolonged, unexplained outage at a core EU institution is a story to watch for a security cause, especially amid a run of government IT disruptions.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/european-commission-it-outage/"&gt;Cybersecurity News&lt;/a&gt; · &lt;a href="https://www.politico.eu/article/eu-commission-networks-down-leaving-officials-without-emails/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Politico EU&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"&gt;Perplexity details the autonomous AI attack on its systems; two other companies reportedly breached (update)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 09:56&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Perplexity says an autonomous LLM-driven agent rotated through disposable accounts and proxies in late October and early November to harvest cloud and AI-service credentials. Cybersecurity News reports about 48,000 requests in 13 minutes on November 2, including some 28,000 guessed API routes, peaking above 200 requests per second. Perplexity found no evidence the attacker got in, but The Hacker News reports two other companies were reportedly breached. This adds detail to earlier coverage.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is the clearest public account yet of autonomous attack-agent behavior, including the speed and volume defenders should expect to see in their logs.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"&gt;The Hacker News&lt;/a&gt; · &lt;a href="https://cybersecuritynews.com/perplexity-reveals-ai-hacker/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/public-sector/2026/12/03/uk-social-security-system-restores-universal-credit-but-cyberattack-recovery-drags-on/5314203"&gt;UK Universal Credit restored, but DWP cyberattack recovery drags on (update)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 12:46&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Claimants have regained access to online accounts, while Whitehall continues to investigate a suspected AI-assisted attack. The Register says recovery is still not complete. Earlier coverage reported ministers blaming AI-assisted hackers and ordering three security reviews.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a live test of how long a government can take to recover from an attack officials attribute to AI-assisted attackers.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/public-sector/2026/12/03/uk-social-security-system-restores-universal-credit-but-cyberattack-recovery-drags-on/5314203"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/microsoft-warns-softwareok-malware/"&gt;Microsoft: trojanized Q-Dir and DesktopOK installers from SoftwareOK gave attackers persistent PC control&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 07:48&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Microsoft warned that tampered installers and updates for two SoftwareOK Windows utilities came through the vendor's official download and update channels. They launched the genuine utility while quietly installing a backdoor called DeviceSync that survived sign-out and restart. The summary seen does not give the number of victims or the time window.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This is a supply-chain compromise through a legitimate update channel, so check endpoints for either utility.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/microsoft-warns-softwareok-malware/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/"&gt;Port of Rotterdam Authority confirms employee data accessed in cyberattack&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 10:08&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The authority says threat actors gained access to employees' personal information in a recent cyberattack. The summary seen gives no details on the number of people affected, the intrusion method or attribution.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Europe's largest port is critical logistics infrastructure, so any intrusion there draws attention even if only employee data is confirmed so far.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"&gt;Public exploit out for critical vBulletin RCE; critical TeamCity auth bypass disclosed&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 07:44&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A proof-of-concept is public for vBulletin2Shell (CVE-2026-137330), an unauthenticated OS-command flaw fixed on November 19. No confirmed attacks have been reported yet. Separately, JetBrains disclosed CVE-2026-136858 (CVSS 9.1) in on-prem TeamCity, which lets an unauthenticated attacker who can reach the server hijack build agents.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A public exploit usually brings scanning within days, and compromised CI/CD servers are a supply-chain risk, so patch both quickly.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"&gt;The Hacker News (vBulletin)&lt;/a&gt; · &lt;a href="https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"&gt;The Hacker News (TeamCity)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"&gt;Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle back CISA/NSA call for immediate post-quantum migration (update, vendor statement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 08:03&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The eight companies issued a joint statement urging organizations to adopt NIST post-quantum standards, backing the December 2 CISA/ONCD guidance. The NSA had said frontier AI companies privately disclosed discoveries that threaten some cryptography in use today, calling it a significant threat. Politico EU notes the EU wants to adopt post-quantum encryption by 2030. Five outlets cover it, and Wired calls it a 'do not ignore this' warning, even though a cryptographic apocalypse is not here yet.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Governments and the biggest tech vendors are now aligned on accelerating post-quantum migration, and AI-driven cryptanalysis is part of the stated reason.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"&gt;The Verge&lt;/a&gt; · &lt;a href="https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/"&gt;Wired Security&lt;/a&gt; · &lt;a href="https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"&gt;The Hacker News&lt;/a&gt; · &lt;a href="https://cybersecuritynews.com/cisa-call-for-post-quantum-encryption/"&gt;Cybersecurity News&lt;/a&gt; · &lt;a href="https://www.politico.eu/article/us-big-tech-urges-encryption-overhaul-over-ai-advances/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Politico EU&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms"&gt;Ghana bank cyberattacks spark fears of 'AI swarms' amid confusion and vague official statements&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 10:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Dark Reading reports widespread attacks on Ghanaian financial services firms. Vague official statements and unconfirmed reports have left the country uncertain about what happened. The AI-swarm angle is unconfirmed.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is another case where AI-driven attack claims are shaping the response, but treat the attribution as unverified.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms"&gt;Dark Reading&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/ai-powered-malware-attack/"&gt;'Neural Override' RAT lets an AI model pick its own actions on infected Windows PCs&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 10:43&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The Python-based Windows remote access Trojan uses Telegram for control and an AI model to choose actions such as encrypting files or setting up persistence after restart, without waiting for operator commands. This is a researcher report, and the summary seen gives no in-the-wild victim data.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Malware that makes its own decisions would make fixed-signature and playbook-based detection harder to rely on.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/ai-powered-malware-attack/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://ai-killchain.airwars.org"&gt;Airwars publishes 'Anatomy of an AI Kill Chain'&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 09:18&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The Airwars investigation drew 294 points and 207 comments on Hacker News. The summary seen does not describe its findings.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is drawing heavy developer attention on military use of AI, a policy and ethics topic gaining political weight.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://ai-killchain.airwars.org"&gt;Airwars&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html"&gt;Unusual mass used-book orders raise questions about AI training data&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 11:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The NYT reports that unusual bulk orders are a windfall for used booksellers, but some suspect the books are being bought to train AI models they see as a threat to their livelihoods. The summary seen does not name any buyer, though the article's URL references Amazon and Anthropic, and the suspicion is unconfirmed.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It points to how AI labs may be sourcing training data, a recurring legal and copyright flashpoint.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/ai-and-ml/2026/12/03/partner-content-hpes-x10000-context-graph-gives-ai-agents-a-place-to-look/5312621"&gt;HPE says its X10000 context graph cut agent token use by up to 88% (partner content, vendor claim)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 10:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;HPE says its storage-based index helped AI agents answer more questions on financial filings while using up to 88 per cent fewer tokens than vector search alone. The Register labels this partner content, so the figures are HPE's own claims.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows storage vendors pitching agent infrastructure, but the benchmark is unverified and vendor-supplied.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/ai-and-ml/2026/12/03/partner-content-hpes-x10000-context-graph-gives-ai-agents-a-place-to-look/5312621"&gt;The Register (partner content)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/"&gt;Microsoft confirms Windows 11 updates since October cause boot loops and Autodesk sync errors&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 08:25&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Microsoft says updates released on or after October 28 can leave PCs rebooting repeatedly or failing to start on systems with the outdated PxHlpa64.sys driver, installed by Photoshop Elements 9 and some Roxio, Corel and Sonic disc-burning software. Separately, the November update (KB5132061) and hotpatch (KB5132043) cause cloud sync errors for Autodesk users. Three outlets cover the boot issue and two the Autodesk one.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Check for the legacy driver before rolling out updates to fleets, particularly any machines running older creative or disc-burning software.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/"&gt;BleepingComputer (boot issues)&lt;/a&gt; · &lt;a href="https://cybersecuritynews.com/windows-11-pcs-keep-restarting/"&gt;Cybersecurity News&lt;/a&gt; · &lt;a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/"&gt;BleepingComputer (Autodesk)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/"&gt;HPE patches critical hardcoded-credential flaws in its central on-premises management platform&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 11:54&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;SecurityWeek reports the hardcoded credentials could let unauthenticated attackers log in over SSH or obtain and modify sensitive information. The summary seen does not name the product or say whether the flaws are exploited.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Management-plane platforms are high-value targets, so confirm patch status on any HPE on-prem deployment.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/wireshark-5-0-released/"&gt;Wireshark 5.0 shows which local app sent or received each packet&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 10:42&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The first stable 5.0 release adds process tracking on Windows, Linux and macOS, as long as the information was recorded during capture. It lets analysts tie an unexpected connection directly to an application or service.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It speeds up network triage by cutting out guesswork about which process generated suspicious traffic.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/wireshark-5-0-released/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://github.com/welcome-to-the-sunny-side/misa77/tree/main"&gt;misa77 decompressor claims up to 3x faster than zstd with better ratios&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 09:07&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A Show HN project claims up to three times faster decompression than zstd with better compression ratios. It drew 106 points on Hacker News. The performance claims are the author's own and not independently verified.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Compression speed matters for data pipelines and package distribution, so it is worth watching if the numbers hold up.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://github.com/welcome-to-the-sunny-side/misa77/tree/main"&gt;GitHub (misa77)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/"&gt;TerraWave claims lasers could cut superhot-rock geothermal drilling costs 95%&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 12:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;TechCrunch reports the startup says its laser drilling could cut costs by 20x. Superhot rock geothermal could ease the data-center power debate. The cost figures are the company's claims.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Power supply is a main constraint on AI data-center growth, so cheaper firm power would matter.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/03/nvidia-ceo-jensen-huang-to-testify-publicly-as-us-chip-inquiry-widens"&gt;Jensen Huang faces Senate Banking Committee in first public testimony as Nvidia scandal widens&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 08:45&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Two dozen senators plan to question Huang Thursday over allegations that his affair with a Chinese executive created national security risks. Lawmakers say Huang and general counsel Tim Teter gave contradicting information in House interviews this week. Nvidia shares fell 3% Wednesday on concerns the hearing could build support for tighter chip export controls. Five outlets cover the story, and Politico says the fallout is putting the whole chip industry in a political bind.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The outcome could shape export-control enforcement and leadership risk at the dominant AI chip supplier.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/03/nvidia-ceo-jensen-huang-to-testify-publicly-as-us-chip-inquiry-widens"&gt;Euronews Business&lt;/a&gt; · &lt;a href="https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-testimony.html"&gt;NYT Technology&lt;/a&gt; · &lt;a href="https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html"&gt;NYT Business&lt;/a&gt; · &lt;a href="https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/"&gt;Wired AI&lt;/a&gt; · &lt;a href="https://www.politico.com/news/2026/12/02/jerked-around-chip-industry-frozen-out-of-capitol-hill-debate-01190846?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Politico&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/"&gt;Aikido Security raises $370M at a $4B valuation&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 10:29&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The Belgian security company's new round comes less than a year after it became a unicorn with a $60 million Series B.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A valuation jump of this size shows continued investor appetite for application-security vendors.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/public-sector/2026/12/03/uk-government-promises-british-suppliers-a-bigger-slice-of-cloud-spending/5314016"&gt;UK government promises British suppliers a bigger slice of cloud spending&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 11:15&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The Register reports centralized purchasing returns for another outing, but US giants still dominate public sector cloud spending. The summary seen gives no figures or targets.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It signals a push for UK-based suppliers in public procurement, though past efforts have not displaced the US hyperscalers.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/public-sector/2026/12/03/uk-government-promises-british-suppliers-a-bigger-slice-of-cloud-spending/5314016"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/security/2026/12/03/it-guy-emailed-passwords-to-his-wife-who-promptly-lost-them-in-a-phishing-attack/5314101"&gt;IT worker emailed passwords to his wife, who lost them in a phishing attack; company lost millions&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 11:30&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The Register reports the company lost millions of dollars after the credentials were phished. The summary seen does not name the company or give the exact loss.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a costly reminder that insider credential-handling lapses can result in direct financial losses.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/security/2026/12/03/it-guy-emailed-passwords-to-his-wife-who-promptly-lost-them-in-a-phishing-attack/5314101"&gt;The Register&lt;/a&gt;&lt;br&gt;
 &lt;/p&gt;</content>
   </entry>
 </feed>
