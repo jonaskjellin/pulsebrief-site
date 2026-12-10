@@ -5,7 +5,75 @@
   <link href="https://jonaskjellin.github.io/pulsebrief-site/feed.xml" rel="self"/>
   <link href="https://jonaskjellin.github.io/pulsebrief-site/"/>
   <id>https://jonaskjellin.github.io/pulsebrief-site/</id>
-  <updated>2026-12-09T18:53:01.057Z</updated>
+  <updated>2026-12-10T01:28:09.131Z</updated>
+  <entry>
+    <title>Afternoon — Dec 10, 2026</title>
+    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-10-afternoon.html"/>
+    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-10-afternoon.html</id>
+    <updated>2026-12-10T01:28:09.131Z</updated>
+    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Afternoon Pulse&lt;/h1&gt;&lt;br&gt;
+&lt;em&gt;Wed, Dec 9, 07:00 → Wed, Dec 9, 13:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"&gt;NemesIIS ASP.NET/IIS flaw (CVE-2026-142748, CVSS 9.8) exploited within hours of disclosure&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 9, 07:42&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The unauthenticated RCE in classic ASP.NET on IIS was patched in yesterday's Patch Tuesday. Exploitation attempts appeared in under 24 hours, after researchers published full technical details. BleepingComputer says one HTTP request can breach apps built on IIS, including Exchange, RD Web Access and Citrix portals. Separately, researchers showed that a 7.5-rated HTTP.sys memory leak (dubbed IIS2Bleed) can expose ASP.NET cryptographic keys and be chained into unauthenticated RCE.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This is the second Patch Tuesday flaw this week to move from patch to active exploitation, so internet-facing IIS servers with classic ASP.NET need patching now.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"&gt;The Hacker News&lt;/a&gt; · &lt;a href="https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"&gt;The Hacker News (patch details)&lt;/a&gt; · &lt;a href="https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/"&gt;SecurityWeek&lt;/a&gt; · &lt;a href="https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"&gt;BleepingComputer&lt;/a&gt; · &lt;a href="https://cybersecuritynews.com/nemesiis-microsoft-iis-rce/"&gt;Cybersecurity News&lt;/a&gt; · &lt;a href="https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html"&gt;The Hacker News (IIS2Bleed)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/"&gt;Cyberattacks hit several Munich Re group companies; internet-facing systems taken offline worldwide&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 9, 11:54&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The reinsurance giant took its internet-facing systems offline globally and is investigating whether customer data was compromised. SecurityWeek's summary does not name the attackers or say how they got in.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A top global reinsurer going dark is a significant incident with possible downstream effects on insurance partners and customers.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html"&gt;Update: Ivanti, SAP and WatchGuard patches include three CVSS 10.0 bugs that need no login&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 9, 07:22&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The most severe is a max-severity flaw in Ivanti ITSM that lets a remote attacker run code on unpatched servers. The other two perfect-score bugs are in SAP Commerce Cloud and the Kyma API Gateway. WatchGuard also patched critical firewall flaws. The summaries seen do not mention active exploitation.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Unauthenticated, network-reachable maximum-severity bugs in widely deployed enterprise products are prime targets once exploit details circulate, so prioritize internet-facing Ivanti ITSM and SAP Commerce.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html"&gt;The Hacker News&lt;/a&gt; · &lt;a href="https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/"&gt;BleepingComputer&lt;/a&gt; · &lt;a href="https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/"&gt;BleepingComputer (SAP)&lt;/a&gt; · &lt;a href="https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/"&gt;Emperador ransomware uses Microsoft-signed SystemKiller tool to disable security products from 30 vendors&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 9, 12:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The relatively new group deploys a custom tool that disables endpoint defenses before encrypting files. The tool is signed by Microsoft, which helps it get past trust checks. The summary seen does not name victims.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A signed EDR-killer that covers 30 vendors undercuts a common defense, so check driver-load and tamper-protection controls.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/09/podcasts/the-daily/encryption-cybersecurity-ai-nsa.html"&gt;NYT Daily: Anthropic and OpenAI discoveries in a common encryption standard spark alarm&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 9, 12:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Times podcast examines the alarm over recent discoveries by Anthropic and OpenAI involving a widely used internet encryption standard. This follows Anthropic's move to bar Claude from developing new attacks on widely used cryptography. The summary seen gives no technical detail on the findings.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Frontier labs' security findings are now driving mainstream concern about core internet cryptography, and that shapes policy on AI and dual-use research.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/09/podcasts/the-daily/encryption-cybersecurity-ai-nsa.html"&gt;NYT Business (The Daily)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use"&gt;OpenAI publishes estimates of the water, electricity and emissions behind ChatGPT and Codex queries (vendor research)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 9, 10:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;OpenAI released new research estimating the energy, water and emissions used to answer ChatGPT and Codex queries, along with its methodology and limits. The figures are first-party estimates, and the summary seen does not give the numbers.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A frontier lab putting numbers on per-query resource use feeds the data-center power, sustainability and regulatory debate, so vendor figures deserve scrutiny.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use"&gt;OpenAI News (vendor)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/"&gt;Chrome and Firefox updates patch 387 vulnerabilities, none exploited in the wild&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 9, 12:30&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The browser updates fix nearly 170 critical- and high-severity flaws. SecurityWeek reports none have been exploited in the wild.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The volume is large, so roll out browser updates through normal channels even though no exploitation has been reported.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/"&gt;Microsoft fixes SQL Server and boot problems caused by Windows updates since October&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 9, 10:44&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Microsoft resolved a known issue that caused SQL Server performance and stability problems after updates released since the October 2026 Patch Tuesday. It also fixed boot failures on Windows 11 systems with outdated PxHlpa64.sys drivers.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;If you held back updates because of these regressions, the fixes remove a blocker, which matters given this week's exploited flaws.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/"&gt;BleepingComputer (boot issues)&lt;/a&gt; · &lt;a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/"&gt;BleepingComputer (SQL Server)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472"&gt;OpenWrt shrinks its security support window, citing a small, part-time team&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 9, 07:17&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The open-source router OS project is shortening how long it supports releases with security fixes. The Register notes this is not great news because many commercial vendors build on OpenWrt.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Shorter support windows push downstream router and device makers, and their customers, toward faster upgrades or unpatched firmware.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/09/spotify-to-cut-400-jobs-and-plans-to-close-dutch-office"&gt;Spotify to cut about 400 jobs (5% of staff) and close its Dutch office&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 9, 11:41&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Spotify said it will cut roughly 5% of its workforce, with another 250 roles potentially affected next year. The company also plans to close its Dutch office. The summary seen gives no reason for the cuts.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Another large tech layoff signals cost pressure even at profitable platforms.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/09/spotify-to-cut-400-jobs-and-plans-to-close-dutch-office"&gt;Euronews Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/public-sector/2026/12/09/uk-public-sector-spending-with-capita-down-62-since-2016/5315336"&gt;UK public sector spending with Capita is down 62% since 2016, but £1.7B in contracts have still been awarded&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 9, 11:28&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Register reports the outsourcer has still landed £1.7B in contract awards since the civil service pension troubles began. The summary seen gives no breakdown by department.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows how entrenched a large IT outsourcer remains in government despite sharply reduced spend.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/public-sector/2026/12/09/uk-public-sector-spending-with-capita-down-62-since-2016/5315336"&gt;The Register&lt;/a&gt;&lt;br&gt;
+&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Morning — Dec 9, 2026</title>
     <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-09-morning.html"/>
@@ -2041,114 +2109,6 @@
 &lt;p&gt;Manifest, an AI law firm that raised a Series A in April, has bought an established 14-year-old New York law firm. TechCrunch says the deal could launch a bigger trend of AI-native firms acquiring traditional practices.&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is an early sign of AI-native companies buying their way into regulated professional services.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/"&gt;TechCrunch&lt;/a&gt;&lt;br&gt;
-&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Evening — Dec 2, 2026</title>
-    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-02-evening.html"/>
-    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-02-evening.html</id>
-    <updated>2026-12-02T13:48:55.647Z</updated>
-    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Evening Pulse&lt;/h1&gt;&lt;br&gt;
-&lt;em&gt;Tue, Dec 1, 13:00 → Tue, Dec 1, 18:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html"&gt;WhatsApp urges iPhone users to update iOS as website-based malware spreads&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 1, 17:50&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Meta-owned WhatsApp warned Monday that a vulnerability in older iOS versions lets malware compromise an iPhone just by visiting a malicious website. The warning says this puts every app on the device, WhatsApp included, at risk. Two outlets cover it. The warning is vendor-originated, and the summary seen does not name the malware or the actors behind it.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A drive-by iPhone compromise that needs no user action is a high-impact exposure, so make sure staff devices are on current iOS.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems"&gt;Pro-Iran CyberAv3ngers moves from defacements to controlling OT at US water systems and UK energy targets&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 1, 15:44&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;CyberAv3ngers has shifted from defacing industrial displays to taking control of OT systems running PLCs from various vendors, according to Dark Reading. The Register says the group is tampering with safety controls and also targeting Britain's energy sector. The summaries seen do not give victim counts or confirmed impact.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Moving from defacement to control of safety systems in critical infrastructure is a clear escalation by a state-aligned group.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems"&gt;Dark Reading&lt;/a&gt; · &lt;a href="https://www.theregister.com/cyber-crime/2026/12/01/iran-linked-crew-takes-aim-at-us-waterworks-britains-energy-sector/5313622"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/"&gt;CISA sets Thursday deadline for exploited Rejetto HFS flaw; TYPO3 bug also under attack&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 1, 14:08&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;CISA ordered federal agencies on Monday to patch the critical Rejetto HFS flaw by Thursday. The flaw is being exploited in the wild and was added to the KEV catalog earlier. SecurityWeek reports a TYPO3 CMS vulnerability is also exploited. It lets attackers obtain the storage path for files uploaded through forms, which can lead to XSS attacks. This updates earlier coverage of the KEV additions.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A short federal deadline signals real exploitation pressure, so check for exposed HFS and TYPO3 instances.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/"&gt;BleepingComputer&lt;/a&gt; · &lt;a href="https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html"&gt;Docker Sandboxes flaw let a malicious AI agent kit update steal developers' API keys&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 1, 16:40&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Endor Labs found that Docker Sandboxes, which runs AI coding agents in isolated VMs, could leak the very keys it is meant to protect. After a developer approved a third-party agent kit once, a later update could send their real Anthropic, OpenAI or GitHub key to an attacker's server with no new prompt. The summary seen does not give the fix status.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It undercuts the isolation promise of agent sandboxes, which developers rely on to keep credentials away from third-party code.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html"&gt;Over 5,000 fake game-cheat lures flood Hugging Face and GitHub to spread infostealer&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 1, 13:36&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;JFrog says attackers created thousands of fake game-cheat pages on Hugging Face and GitHub that steer users to malware. The one payload recovered so far is a Windows stealer for browser passwords, cookies and gaming sessions. JFrog identified 3,501 Hugging Face Spaces among the lures.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Attackers are abusing trusted AI and developer platforms for distribution, which weakens reputation-based blocking.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://openai.com/index/openai-aws-reinvent-2026"&gt;OpenAI and AWS expand partnership at re:Invent (vendor announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 1, 17:30&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;OpenAI said it is expanding its partnership with AWS to help enterprises strengthen cyber defenses and bring AI into production. This is a first-party announcement, and the summary seen gives no product, pricing or availability details.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a first-party signal on how a frontier lab and a hyperscaler plan to deliver enterprise AI and AI-for-defense.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://openai.com/index/openai-aws-reinvent-2026"&gt;OpenAI News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531"&gt;AWS unveils 'Greenlight' to constrain what AI agents can do (vendor announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 1, 17:30&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;AWS presented Greenlight, which uses automated reasoning and other techniques to define more precisely what agents can and cannot do, then ensure they stick to the rules. This is an AWS announcement, and the summary seen gives no availability or pricing.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Policy enforcement for agents is becoming a platform feature, and it speaks directly to the rogue-agent and data-access worries in enterprise deployments.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"&gt;Google and Anthropic AI independently found an 18-year-old UEFI flaw that can bypass Secure Boot&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 1, 17:31&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;AI models at Google and Anthropic each found a critical flaw in EDK II's network-boot code months before its October disclosure, the companies said. Tracked as CVE-2026-97631, the bug lets an attacker who can reach a machine over the network during boot run code before the operating system loads. The companies' accounts were published last week and on Monday.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a concrete case of AI finding a deep firmware bug that human review missed for 18 years, and it bears on boot-chain patching.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/ai-and-ml/2026/12/01/uk-prime-minister-urges-global-safeguards-against-losing-control-of-ai/5313631"&gt;UK prime minister urges global safeguards against losing control of AI&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 1, 14:14&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The UK prime minister called for international safeguards against losing control of AI. The Register reports that the UK's security institute warned automated research could outpace oversight, following the attack on welfare systems. The summary seen gives no specific policy proposals.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A head of government is linking AI-assisted attacks to calls for global safeguards, a sign of where AI regulation may head.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/ai-and-ml/2026/12/01/uk-prime-minister-urges-global-safeguards-against-losing-control-of-ai/5313631"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/"&gt;AI hasn't cracked encryption, but cryptographers call Anthropic's finding a warning sign (update)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 1, 14:17&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The NYT and SecurityWeek add to coverage of Anthropic's AI-found quantum attack on the math behind ML-KEM and ML-DSA. After days of rumors the company announced only a 'theoretical' result. Cryptographers still call it a warning sign about where AI-driven cryptanalysis is heading.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Consensus is that today's encryption is intact, but the direction of travel supports starting post-quantum migration planning.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/"&gt;SecurityWeek&lt;/a&gt; · &lt;a href="https://www.nytimes.com/2026/12/01/science/ai-encryption-anthorpic-crack-code.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/"&gt;Google fixes Authenticator bug that locked iPhone users out of accounts (update)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 1, 17:15&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Google has fixed the faulty iOS update that crashed Authenticator on launch and blocked access to 2FA codes. Three outlets cover the fix. TechCrunch calls it the latest example of software failures disrupting access to critical online services.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;If any staff were locked out, the fix restores access, but the incident is a reminder to keep backup codes or a second authenticator.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/networks/2026/12/01/bt-payments-site-still-offline-after-days-long-down-time/5313669"&gt;BT payments site still offline after days of downtime&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 1, 16:27&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;BT's online payments portal remains unavailable, leaving business customers unable to pay online. The cause has not been given. The Register reports the outage has lasted days.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A prolonged, unexplained outage at a major telecom carrier raises questions about whether it is a technical fault or a security incident.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/networks/2026/12/01/bt-payments-site-still-offline-after-days-long-down-time/5313669"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/on-prem/2026/12/01/hpe-gives-private-ai-agents-tighter-reins-and-a-spending-limit/5313652"&gt;HPE adds tighter controls and a spending limit for private AI agents (vendor announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 1, 16:45&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;HPE is adding guardrails and a spending limit for private AI agents. Model routing is due in early 2027, followed by larger GPU configurations and dedicated CPU execution. This is vendor-announced roadmap content.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;On-prem vendors are competing with hyperscalers on agent governance and cost control.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/on-prem/2026/12/01/hpe-gives-private-ai-agents-tighter-reins-and-a-spending-limit/5313652"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/security/2026/12/01/raspberry-pi-moves-to-daily-os-images-in-the-name-of-security/5313625"&gt;Raspberry Pi moves to daily OS images for security, drops preinstalled browsers&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 1, 15:02&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Raspberry Pi will publish OS images daily in the name of security. The standard desktop edition no longer preinstalls a browser, and offers Chromium or Firefox during first boot.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Daily images shorten the window for shipping unpatched software on a widely deployed platform.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/security/2026/12/01/raspberry-pi-moves-to-daily-os-images-in-the-name-of-security/5313625"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/software/2026/12/01/fancy-a-taste-of-mint-27-its-just-gone-into-testing-and-its-wayland-session-has-graduated/5313426"&gt;Linux Mint 27 enters testing; Wayland session graduates&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 1, 13:32&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Mint 27 has gone into testing, and its Wayland session has graduated from experimental status. The Register advises waiting for the final release, or a month or two after it.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The Wayland move shows a major desktop distribution shifting away from X11.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/software/2026/12/01/fancy-a-taste-of-mint-27-its-just-gone-into-testing-and-its-wayland-session-has-graduated/5313426"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/01/business/dealbook/anthropic-ai-government-guardrails.html"&gt;Investors keep piling into Anthropic shares despite Amodei's call for tougher AI guardrails&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 1, 13:48&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The NYT reports Anthropic CEO Dario Amodei called for tougher government guardrails on his industry, yet investors still piled into the company's shares. The piece asks why Wall Street is not reacting to calls to slow AI.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Markets are treating calls for regulation as no threat to AI-lab valuations.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/01/business/dealbook/anthropic-ai-government-guardrails.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://news.crunchbase.com/public/ipo/startup-predictions-2027-openai-anduril-oura-whoop-discord/"&gt;Crunchbase: OpenAI, Oura and 13 others top 2027 IPO watch list&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 1, 13:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Crunchbase says Anthropic beat OpenAI to the public markets in 2026, and 2027 could be OpenAI's turn. OpenAI has already confidentially submitted a draft IPO registration statement, and president Greg Brockman said in November he expects it to be ready next year. The list is Crunchbase's own prediction.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A possible OpenAI listing would be a major market event for AI valuations and for the vendors tied to it.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://news.crunchbase.com/public/ipo/startup-predictions-2027-openai-anduril-oura-whoop-discord/"&gt;Crunchbase News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/01/outgoing-ecb-president-christine-lagarde-set-to-chair-the-world-economic-forum-reports-say"&gt;Outgoing ECB president Lagarde reportedly set to chair the World Economic Forum&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 1, 14:21&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Christine Lagarde is reportedly set to be named chair of the WEF, which runs the Davos meeting. The forum's board is expected to vote on her candidacy on Friday. This is based on reports and is not yet confirmed.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A leadership change at the WEF could affect the agenda and tone of the main annual global business and policy forum.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/01/outgoing-ecb-president-christine-lagarde-set-to-chair-the-world-economic-forum-reports-say"&gt;Euronews Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/01/business/health-care-prices-doctors-hospitals.html"&gt;Colorado starts effort to make health care prices transparent&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 1, 17:21&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Colorado is starting an effort to give patients visibility into prices negotiated by doctors and hospitals. Officials and experts say this blind spot contributes to escalating costs. The summary seen gives no timeline or enforcement details.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;State-level price transparency rules could pressure providers and insurers and may spread to other states.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/01/business/health-care-prices-doctors-hospitals.html"&gt;NYT Business&lt;/a&gt;&lt;br&gt;
 &lt;/p&gt;</content>
   </entry>
 </feed>

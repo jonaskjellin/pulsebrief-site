@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Afternoon — Dec 10, 2026 — PulseBrief</title>
+  <link rel="alternate" type="application/atom+xml" title="PulseBrief Feed" href="feed.xml">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, system-ui, sans-serif; max-width: 720px; margin: 0 auto; padding: 24px 16px; color: #1a1a1a; line-height: 1.6; }
+    h1 { font-size: 1.6em; margin-bottom: 4px; }
+    h2 { font-size: 1.2em; margin-top: 32px; margin-bottom: 16px; color: #444; border-bottom: 1px solid #eee; padding-bottom: 8px; }
+    h3 { font-size: 1em; margin-top: 20px; margin-bottom: 4px; }
+    h3 a { color: #1a1a1a; text-decoration: none; border-bottom: 1px solid #ccc; }
+    h3 a:hover { border-color: #333; }
+    p { margin-bottom: 12px; }
+    blockquote { border-left: 3px solid #ddd; padding-left: 12px; color: #555; margin: 8px 0 12px; }
+    em { font-style: italic; }
+    a { color: #0066cc; }
+    hr { border: none; border-top: 1px solid #eee; margin: 32px 0; }
+    .meta { color: #888; font-size: 0.9em; }
+    .sources { font-size: 0.85em; color: #666; }
+    .nav { margin-bottom: 24px; font-size: 0.9em; }
+    .nav a { color: #0066cc; text-decoration: none; }
+    .brief-list { list-style: none; }
+    .brief-list li { padding: 8px 0; border-bottom: 1px solid #f0f0f0; }
+    .brief-list a { text-decoration: none; color: #1a1a1a; }
+    .brief-list .date { color: #888; font-size: 0.85em; }
+  </style>
+</head>
+<body>
+  <div class="nav"><a href="./">← All Briefs</a> · <a href="feed.xml">RSS</a></div>
+  <p><h1>PulseBrief's Afternoon Pulse</h1><br>
+<em>Wed, Dec 9, 07:00 → Wed, Dec 9, 13:00</em></p><br>
+<p><h2>Cyber Security</h2></p><br>
+<p><h3><a href="https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html">NemesIIS ASP.NET/IIS flaw (CVE-2026-142748, CVSS 9.8) exploited within hours of disclosure</a></h3><br>
+<em>Dec 9, 07:42</em></p><br>
+<p>The unauthenticated RCE in classic ASP.NET on IIS was patched in yesterday's Patch Tuesday. Exploitation attempts appeared in under 24 hours, after researchers published full technical details. BleepingComputer says one HTTP request can breach apps built on IIS, including Exchange, RD Web Access and Citrix portals. Separately, researchers showed that a 7.5-rated HTTP.sys memory leak (dubbed IIS2Bleed) can expose ASP.NET cryptographic keys and be chained into unauthenticated RCE.</p><br>
+<p><blockquote><em>This is the second Patch Tuesday flaw this week to move from patch to active exploitation, so internet-facing IIS servers with classic ASP.NET need patching now.</em></blockquote></p><br>
+<p>Sources: <a href="https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html">The Hacker News</a> · <a href="https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html">The Hacker News (patch details)</a> · <a href="https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/">SecurityWeek</a> · <a href="https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/">BleepingComputer</a> · <a href="https://cybersecuritynews.com/nemesiis-microsoft-iis-rce/">Cybersecurity News</a> · <a href="https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html">The Hacker News (IIS2Bleed)</a></p><br>
+<p><h3><a href="https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/">Cyberattacks hit several Munich Re group companies; internet-facing systems taken offline worldwide</a></h3><br>
+<em>Dec 9, 11:54</em></p><br>
+<p>The reinsurance giant took its internet-facing systems offline globally and is investigating whether customer data was compromised. SecurityWeek's summary does not name the attackers or say how they got in.</p><br>
+<p><blockquote><em>A top global reinsurer going dark is a significant incident with possible downstream effects on insurance partners and customers.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/">SecurityWeek</a></p><br>
+<p><h3><a href="https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html">Update: Ivanti, SAP and WatchGuard patches include three CVSS 10.0 bugs that need no login</a></h3><br>
+<em>Dec 9, 07:22</em></p><br>
+<p>The most severe is a max-severity flaw in Ivanti ITSM that lets a remote attacker run code on unpatched servers. The other two perfect-score bugs are in SAP Commerce Cloud and the Kyma API Gateway. WatchGuard also patched critical firewall flaws. The summaries seen do not mention active exploitation.</p><br>
+<p><blockquote><em>Unauthenticated, network-reachable maximum-severity bugs in widely deployed enterprise products are prime targets once exploit details circulate, so prioritize internet-facing Ivanti ITSM and SAP Commerce.</em></blockquote></p><br>
+<p>Sources: <a href="https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html">The Hacker News</a> · <a href="https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/">BleepingComputer</a> · <a href="https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/">BleepingComputer (SAP)</a> · <a href="https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/">SecurityWeek</a></p><br>
+<p><h3><a href="https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/">Emperador ransomware uses Microsoft-signed SystemKiller tool to disable security products from 30 vendors</a></h3><br>
+<em>Dec 9, 12:00</em></p><br>
+<p>The relatively new group deploys a custom tool that disables endpoint defenses before encrypting files. The tool is signed by Microsoft, which helps it get past trust checks. The summary seen does not name victims.</p><br>
+<p><blockquote><em>A signed EDR-killer that covers 30 vendors undercuts a common defense, so check driver-load and tamper-protection controls.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/">BleepingComputer</a></p><br>
+<p><h2>AI &amp; Machine Learning</h2></p><br>
+<p><h3><a href="https://www.nytimes.com/2026/12/09/podcasts/the-daily/encryption-cybersecurity-ai-nsa.html">NYT Daily: Anthropic and OpenAI discoveries in a common encryption standard spark alarm</a></h3><br>
+<em>Dec 9, 12:00</em></p><br>
+<p>The Times podcast examines the alarm over recent discoveries by Anthropic and OpenAI involving a widely used internet encryption standard. This follows Anthropic's move to bar Claude from developing new attacks on widely used cryptography. The summary seen gives no technical detail on the findings.</p><br>
+<p><blockquote><em>Frontier labs' security findings are now driving mainstream concern about core internet cryptography, and that shapes policy on AI and dual-use research.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.nytimes.com/2026/12/09/podcasts/the-daily/encryption-cybersecurity-ai-nsa.html">NYT Business (The Daily)</a></p><br>
+<p><h3><a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use">OpenAI publishes estimates of the water, electricity and emissions behind ChatGPT and Codex queries (vendor research)</a></h3><br>
+<em>Dec 9, 10:00</em></p><br>
+<p>OpenAI released new research estimating the energy, water and emissions used to answer ChatGPT and Codex queries, along with its methodology and limits. The figures are first-party estimates, and the summary seen does not give the numbers.</p><br>
+<p><blockquote><em>A frontier lab putting numbers on per-query resource use feeds the data-center power, sustainability and regulatory debate, so vendor figures deserve scrutiny.</em></blockquote></p><br>
+<p>Sources: <a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use">OpenAI News (vendor)</a></p><br>
+<p><h2>Technology</h2></p><br>
+<p><h3><a href="https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/">Chrome and Firefox updates patch 387 vulnerabilities, none exploited in the wild</a></h3><br>
+<em>Dec 9, 12:30</em></p><br>
+<p>The browser updates fix nearly 170 critical- and high-severity flaws. SecurityWeek reports none have been exploited in the wild.</p><br>
+<p><blockquote><em>The volume is large, so roll out browser updates through normal channels even though no exploitation has been reported.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/">SecurityWeek</a></p><br>
+<p><h3><a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/">Microsoft fixes SQL Server and boot problems caused by Windows updates since October</a></h3><br>
+<em>Dec 9, 10:44</em></p><br>
+<p>Microsoft resolved a known issue that caused SQL Server performance and stability problems after updates released since the October 2026 Patch Tuesday. It also fixed boot failures on Windows 11 systems with outdated PxHlpa64.sys drivers.</p><br>
+<p><blockquote><em>If you held back updates because of these regressions, the fixes remove a blocker, which matters given this week's exploited flaws.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/">BleepingComputer (boot issues)</a> · <a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/">BleepingComputer (SQL Server)</a></p><br>
+<p><h3><a href="https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472">OpenWrt shrinks its security support window, citing a small, part-time team</a></h3><br>
+<em>Dec 9, 07:17</em></p><br>
+<p>The open-source router OS project is shortening how long it supports releases with security fixes. The Register notes this is not great news because many commercial vendors build on OpenWrt.</p><br>
+<p><blockquote><em>Shorter support windows push downstream router and device makers, and their customers, toward faster upgrades or unpatched firmware.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472">The Register</a></p><br>
+<p><h2>Business &amp; Markets</h2></p><br>
+<p><h3><a href="https://www.euronews.com/2026/12/09/spotify-to-cut-400-jobs-and-plans-to-close-dutch-office">Spotify to cut about 400 jobs (5% of staff) and close its Dutch office</a></h3><br>
+<em>Dec 9, 11:41</em></p><br>
+<p>Spotify said it will cut roughly 5% of its workforce, with another 250 roles potentially affected next year. The company also plans to close its Dutch office. The summary seen gives no reason for the cuts.</p><br>
+<p><blockquote><em>Another large tech layoff signals cost pressure even at profitable platforms.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.euronews.com/2026/12/09/spotify-to-cut-400-jobs-and-plans-to-close-dutch-office">Euronews Business</a></p><br>
+<p><h3><a href="https://www.theregister.com/public-sector/2026/12/09/uk-public-sector-spending-with-capita-down-62-since-2016/5315336">UK public sector spending with Capita is down 62% since 2016, but £1.7B in contracts have still been awarded</a></h3><br>
+<em>Dec 9, 11:28</em></p><br>
+<p>The Register reports the outsourcer has still landed £1.7B in contract awards since the civil service pension troubles began. The summary seen gives no breakdown by department.</p><br>
+<p><blockquote><em>It shows how entrenched a large IT outsourcer remains in government despite sharply reduced spend.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.theregister.com/public-sector/2026/12/09/uk-public-sector-spending-with-capita-down-62-since-2016/5315336">The Register</a><br>
+</p>
+</body>
+</html>
