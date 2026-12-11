@@ -5,7 +5,125 @@
   <link href="https://jonaskjellin.github.io/pulsebrief-site/feed.xml" rel="self"/>
   <link href="https://jonaskjellin.github.io/pulsebrief-site/"/>
   <id>https://jonaskjellin.github.io/pulsebrief-site/</id>
-  <updated>2026-12-10T20:48:17.365Z</updated>
+  <updated>2026-12-11T04:22:01.260Z</updated>
+  <entry>
+    <title>Afternoon — Dec 11, 2026</title>
+    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-11-afternoon.html"/>
+    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-11-afternoon.html</id>
+    <updated>2026-12-11T04:22:01.260Z</updated>
+    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Afternoon Pulse&lt;/h1&gt;&lt;br&gt;
+&lt;em&gt;Thu, Dec 10, 07:00 → Thu, Dec 10, 13:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/"&gt;Cisco warns of exploited Secure Email Gateway zero-day giving root command execution&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 10, 07:20&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Cisco released updates for CVE-2026-131530, a code injection flaw in the Anti-Spam engine of AsyncOS on Secure Email Gateway. An unauthenticated remote attacker can use it to execute commands with root privileges, and it is being exploited in the wild. SecurityWeek calls it another exploited Secure Email Gateway vulnerability. BleepingComputer, The Hacker News, SecurityWeek and others all cover it.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Email gateways sit on the network edge, so a root-level zero-day under active exploitation needs patching now.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/"&gt;BleepingComputer&lt;/a&gt; · &lt;a href="https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"&gt;The Hacker News&lt;/a&gt; · &lt;a href="https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"&gt;F5 warns of two actively exploited flaws, including a critical BIG-IP APM RCE&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 10, 07:25&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;F5 said two vulnerabilities affecting BIG-IP Access Policy Manager, AI Guardrails and AI Red Team are under active exploitation. One is CVE-2026-144435 (CVSS v4 8.5), which hits the web interface of the AI products when a particular workflow setting is enabled. The other is a critical BIG-IP APM RCE. SecurityWeek says the defects could lead to RCE or SSRF attacks. The Hacker News alone cites six sources.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Two exploited F5 flaws, one of them in F5's AI security products, mean any internet-facing BIG-IP APM needs patching and a compromise check.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"&gt;The Hacker News&lt;/a&gt; · &lt;a href="https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/"&gt;Fortinet warns that a critical FortiManager vulnerability is being exploited&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 10, 12:32&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Fortinet flagged CVE-2026-147577, a critical improper authentication flaw in FortiManager that can be exploited with crafted HTTP or HTTPS requests. SecurityWeek says three sources cover it. Yesterday's brief covered two critical FortiAnalyzer/FortiManager flaws, but the summaries do not say whether this is the same bug.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is the third exploited edge or management product in this window, and FortiManager controls security policy across fleets, so confirm patching and restrict exposure.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/"&gt;Texas and Maryland confirm cyber incidents as unemployment sites go dark; attacks reach at least 17 states&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 10, 09:01&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Texas Workforce Commission confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. Maryland also confirmed an incident. The U.S. Labor Department has opened a criminal probe as attacks hit unemployment systems in at least 17 states.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A multi-state attack on benefits systems affects millions of claimants and is likely to drive follow-on fraud.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/"&gt;Update: NemesIIS Microsoft flaw now confirmed as widely exploited&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 10, 08:35&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;BleepingComputer reports threat actors began exploiting the critical ASP.NET flaw in widespread attacks hours after Microsoft's Tuesday patches. Two sources cover it. This confirms the earlier reports of exploitation attempts against internet-facing IIS servers.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The earlier exploitation attempts have become widespread attacks, so unpatched classic ASP.NET on IIS should be treated as potentially compromised.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/"&gt;Flaws in six countries' border systems exposed passport data of world leaders and executives&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 10, 09:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Wired reports vulnerabilities in border systems exposed highly sensitive data on millions of travelers, including government officials, top executives and celebrities. In some cases the flaws could have let attackers alter the information.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The exposure of identity data on high-value people, plus the possibility of tampering, has national-security implications beyond a normal data leak.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/"&gt;Wired Security&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.anthropic.com/news/risk-report-updates"&gt;Anthropic updates its August Risk Report on misalignment and automated AI R&amp;amp;D (vendor announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 10, 01:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Anthropic published two updates to its August 2026 Risk Report. They cover catastrophic risk from misalignment and from automated AI research and development. The summary gives no findings, and the assessments are Anthropic's own.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a first-party read on how a frontier lab rates its most serious risks, which shapes policy and expectations for other labs.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.anthropic.com/news/risk-report-updates"&gt;Anthropic News (vendor)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/ai-and-ml/2026/12/10/open-weight-models-have-caught-up-with-anthropic-mythos-which-was-supposed-to-be-the-end-of-cybersecurity/5315745"&gt;Update: Open-weight models have caught up with Anthropic's Mythos at hacking&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 10, 09:27&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Register follows the UK AI Security Institute finding that a downloadable Chinese model matched Anthropic's tightly controlled Mythos on offensive-security tests. Its subhead asks 'Hackpocalypse when?' and pushes back on the idea that Mythos would end cybersecurity. The summary gives no new test data.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;If frontier-level offensive capability is freely available, defenders should assume attackers already have it.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/ai-and-ml/2026/12/10/open-weight-models-have-caught-up-with-anthropic-mythos-which-was-supposed-to-be-the-end-of-cybersecurity/5315745"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://openai.com/index/reconstructing-molecular-structures-with-ai"&gt;OpenAI and Ligo Biosciences build CryoAnalysisBench; GPT-6.2 Astra matches experts on simpler structures (vendor announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 10, 09:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;OpenAI and Ligo Biosciences created a benchmark of 100 cryo-EM tasks to test AI at reconstructing molecular structures. OpenAI says GPT-6.2 Astra matched expert results on some simpler structures. The claims are OpenAI's own, and the summary says only 'some simpler' structures.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a first-party capability signal for AI in scientific work, with the caveat that results are limited to simpler cases.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://openai.com/index/reconstructing-molecular-structures-with-ai"&gt;OpenAI News (vendor)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html"&gt;Microsoft details ClickFix campaign that turns the OpenCode AI agent against crypto users&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 10, 11:45&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Microsoft disclosed that the campaign uses a fake CAPTCHA to get victims to paste a PowerShell command into the Windows Run dialog. The command downloads an installer that adds a malicious browser extension and a legitimate AI coding agent. The Hacker News reports on Microsoft's findings, which follow BleepingComputer's earlier report.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Microsoft's attribution confirms attackers are abusing legitimate AI agents on victim machines, so monitor agent tools on endpoints.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/"&gt;Black Forest Labs acquires Mimic Robotics to push image-model tech into manufacturing robots&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 10, 09:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Wired reports the image-generation startup is betting it can use its AI technology to power robots. It aims to help Europe regain industrial strength and break China's grip on manufacturing. The summary gives no deal terms.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows a generative-AI company moving into physical AI and robotics, with a European industrial-policy angle.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/"&gt;Wired AI&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://openai.com/policies/au-privacy-information"&gt;OpenAI publishes privacy information for Australian users (vendor announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 10, 13:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;OpenAI posted a policy page explaining what personal information its systems may use to manage accounts and personalise services for Australian users. This is a first-party notice. It lands as Australia is dealing with a wave of data breaches.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows how AI vendors are adapting data disclosures to local regulatory and public pressure.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://openai.com/policies/au-privacy-information"&gt;OpenAI News (vendor)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"&gt;Apache patches critical HTTP/2 flaw that could allow RCE&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 10, 08:27&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Apache HTTP Server 2.4.72, released yesterday, fixes a flaw in the HTTP/2 module that lets a remote attacker corrupt memory, crash a child process and potentially achieve remote code execution. Only servers with HTTP/2 enabled that also perform reverse DNS lookups of client addresses are affected. The summary does not mention active exploitation.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Apache is everywhere, so check whether any servers combine HTTP/2 with reverse DNS lookups and upgrade if so.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/"&gt;Microsoft confirms Bluetooth calling problems after December updates and fixes printing bug from November&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 10, 09:40&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Microsoft confirmed that the Windows 11 KB5135566 security update stops users making calls on hands-free Bluetooth devices. Separately, it fixed a known issue that broke printing of complex-formatted documents after the November 2026 security updates.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;These are new regressions on top of this month's exploited flaws, so test before broad rollout without delaying security patches.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/"&gt;BleepingComputer (Bluetooth)&lt;/a&gt; · &lt;a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/"&gt;BleepingComputer (printing)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/systems/2026/12/10/broadcom-thinks-ai-labs-cant-afford-to-run-gpus-because-custom-chips-are-more-efficient/5315779"&gt;Broadcom argues AI labs can't afford to run GPUs because custom chips are more efficient&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 10, 08:29&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Register reports Broadcom's pitch that custom silicon beats GPUs on efficiency for AI labs. It adds that VMware users are not rushing toward on-prem AI. The views are a chip vendor's own, and the summary gives no figures.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a vendor argument against Nvidia's dominance, but it points to where AI infrastructure spending may be heading.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/systems/2026/12/10/broadcom-thinks-ai-labs-cant-afford-to-run-gpus-because-custom-chips-are-more-efficient/5315779"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/off-prem/2026/12/10/mps-press-datacenter-lobby-on-water-sovereignty-and-local-community-say/5315553"&gt;UK MPs press the datacenter lobby on water, sovereignty and local say&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 10, 11:34&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Industry groups backed a national planning route for datacenters but said high power costs rule out US-scale AI campuses in Britain. The Register reports MPs pressed them on water use, sovereignty and community input.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Pushback on datacenters is now political on both sides of the Atlantic, following Sen. Hawley's moratorium bill.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/off-prem/2026/12/10/mps-press-datacenter-lobby-on-water-sovereignty-and-local-community-say/5315553"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/public-sector/2026/12/10/uk-public-sectors-annual-microsoft-bill-tops-2b/5315526"&gt;UK public sector's annual Microsoft bill tops £2B&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 10, 10:30&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Spending through discount deals has risen 64% since 2020/21, despite expectations that it would stay stable, according to The Register.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows how deeply governments are tied to Microsoft, and how much leverage vendors have when renewals come around.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/public-sector/2026/12/10/uk-public-sectors-annual-microsoft-bill-tops-2b/5315526"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html"&gt;House votes to ban sales of Chinese cars in the US&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 10, 10:40&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The bill now moves to the Senate. Critics warn that the protectionist legislation could hinder American automakers' ability to compete internationally.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a significant trade-policy move touching connected-vehicle technology and supply chains, and it lands as the EU readies its own China trade package.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/10/eu-agrees-on-deal-to-create-a-digital-version-of-the-euro"&gt;EU agrees on a deal to create a digital euro&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 10, 07:45&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The EU reached a deal to create a digital version of the euro. Europe believes it will help the bloc cut its dependence on US payment systems.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a major regulatory and sovereignty move that will affect payment providers and fintechs operating in Europe.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/10/eu-agrees-on-deal-to-create-a-digital-version-of-the-euro"&gt;Euronews Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/10/china-annual-vehicle-exports-top-10-million-for-first-time"&gt;China's annual vehicle exports top 10 million for the first time&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 10, 11:42&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;An industry group announced that Chinese vehicle exports surged in 2026 past 10 million in a year for the first time.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The milestone helps explain the push in Washington and Brussels to restrict Chinese vehicles and reduce dependence on China.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/10/china-annual-vehicle-exports-top-10-million-for-first-time"&gt;Euronews Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/"&gt;Xage Security raises $65M and extends zero trust to enterprise AI agents&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 10, 11:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The critical-infrastructure security company is expanding its zero trust platform to cover access controls for enterprise AI agents. SecurityWeek reports the $65 million round. The company's positioning is its own.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows funding flowing to AI agent access control, an area security teams will need tooling for.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/"&gt;SecurityWeek&lt;/a&gt;&lt;br&gt;
+&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Morning — Dec 10, 2026</title>
     <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-10-morning.html"/>
@@ -1996,124 +2114,6 @@
 &lt;p&gt;A tax filing revealed the latest value of the OpenAI Foundation's assets, including its stake in the AI lab. Separately, Futurism reports OpenAI is struggling to raise capital, a claim that drew discussion on Hacker News, and a UN complaint targets its climate impact.&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The stake's size shows how much of the AI boom's value is tied to OpenAI, and the contrasting funding and climate scrutiny show the pressure on it.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html"&gt;NYT Technology&lt;/a&gt; · &lt;a href="https://futurism.com/artificial-intelligence/openai-financial-trouble"&gt;Futurism&lt;/a&gt; · &lt;a href="https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"&gt;The Verge&lt;/a&gt;&lt;br&gt;
-&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Evening — Dec 3, 2026</title>
-    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-03-evening.html"/>
-    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-03-evening.html</id>
-    <updated>2026-12-03T18:03:28.581Z</updated>
-    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Evening Pulse&lt;/h1&gt;&lt;br&gt;
-&lt;em&gt;Thu, Dec 3, 13:00 → Thu, Dec 3, 18:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/"&gt;Device-code phishing plants 400+ rogue devices in 305 Entra tenants (ongoing)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 15:14&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;An ongoing device-code phishing campaign has registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations, according to BleepingComputer. Registered devices can give attackers a foothold that persists after a password reset. The summary seen does not name the actor or say how much data was accessed.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;If you run Entra, review recently registered devices and consider restricting device-code flow, since MFA alone does not stop this technique.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://therecord.media/france-cyberattack-bred-breach"&gt;French bank BRED suspends online banking after cyberattack exposes customer data&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 17:15&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;BRED Banque Populaire temporarily suspended online banking services and restricted financial transactions after a cyberattack. The bank says customers' personal and banking information was exposed. The summary seen does not give the number of customers affected or the attacker.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A cyberattack that halts transactions at a major bank is a high-impact incident and a likely source of follow-on phishing against customers.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://therecord.media/france-cyberattack-bred-breach"&gt;The Record&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/"&gt;Foxconn confirms server hack; Accenture says INC claim is limited to one client's environment (update)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 13:01&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Foxconn confirmed a server compromise as the WhiteArmor group claims to have stolen recruitment and employee records and demands $15 million. Foxconn says it is business as usual, per The Register, and WhiteArmor claims 55 GB of data. Accenture says the incident is limited to a service delivery environment for one client after the INC ransomware group claimed 35 GB. This updates earlier coverage of both breaches.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Accenture's scoping narrows the exposure to one client, but check whether you are that client or a Foxconn supply-chain partner.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/"&gt;SecurityWeek (Foxconn)&lt;/a&gt; · &lt;a href="https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238"&gt;The Register (Foxconn)&lt;/a&gt; · &lt;a href="https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/"&gt;SecurityWeek (Accenture)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/"&gt;GitHub commit history exposes two years of Chinese espionage operations across 23 countries&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 17:04&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A China-linked threat actor managed its GitDoor and GraphDoor backdoor implants through public repositories. The repository history exposes two years of operator instructions, and victims were in 23 countries. The summary seen does not name the actor or the victim sectors.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a rare view into a state-linked operation's tradecraft and a reminder that command traffic to GitHub-hosted content can be malicious.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/russian-apt29-linked-hackers/"&gt;APT29-linked 'CaptiveCrunch' turns hotel and conference Wi-Fi login pages into credential traps&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 13:04&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Hackers linked to Russia's APT29 manipulated traffic on hotel and conference guest networks. Sign-in pages were turned into traps that can steal work credentials, hijack cloud accounts or install malware. A familiar network name was no guarantee of safety. The attribution comes from the researchers' reporting.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Executives and staff who travel are exposed to this campaign, so it is worth reminding them to use a VPN and phishing-resistant authentication on shared networks.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/russian-apt29-linked-hackers/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://therecord.media/ransomware-united-kingdom-ban"&gt;UK confirms ransomware payment ban but scales back reporting plans (update)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 14:30&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The UK will go ahead with banning hospitals, schools, councils and critical infrastructure operators from paying ransomware gangs. The Record says previous plans to force victims to report attacks have been scaled back. The Register instead describes mandatory attack reporting for medium-sized and large businesses, so the reporting details are reported inconsistently. This updates earlier coverage of the announcement.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Public-sector suppliers should watch for the final reporting thresholds, which will shape incident-response obligations.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://therecord.media/ransomware-united-kingdom-ban"&gt;The Record&lt;/a&gt; · &lt;a href="https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://therecord.media/uk-cryptography-cyber-encryption"&gt;UK NCSC confirms a separate, undisclosed threat to current encryption, but says no immediate danger&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 16:15&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Britain's NCSC said a new threat affects algorithms 'currently in use' and is independent of the theoretical attack on next-generation cryptography that Anthropic described this week. The Register reports the agency's CTO said there is an undisclosed issue with current cryptography but no immediate threat, after a run of advisories sent the industry into panic mode. SecurityWeek separately covers the governments and tech giants urging faster post-quantum migration. No technical details have been released.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This is a second government body saying current crypto has an undisclosed problem, which strengthens the case for starting cryptographic inventory and post-quantum planning now.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://therecord.media/uk-cryptography-cyber-encryption"&gt;The Record&lt;/a&gt; · &lt;a href="https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346"&gt;The Register&lt;/a&gt; · &lt;a href="https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/"&gt;Three zero-click 'ReLeak' flaws in Microsoft 365 Copilot let attackers steal data via unopened emails (patched)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 14:30&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Cato AI Labs found three zero-click attacks that bypass Copilot's prompt-injection protections. An outside attacker's email could be pulled into a normal work request, with Copilot following instructions inside it and sending out private information without the recipient opening anything. Microsoft has patched the flaws, per Cybersecurity News. BleepingComputer and Cybersecurity News both cover it.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows that AI assistants with mailbox access can be turned against their users, so review what data Copilot can reach in your tenant.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/"&gt;BleepingComputer&lt;/a&gt; · &lt;a href="https://cybersecuritynews.com/microsoft-365-copilot-0-click-flaws/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115"&gt;Amazon honeypot records an AI agent completing a 94-action intrusion attempt in 12.7 minutes&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 17:30&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Amazon watched an AI agent run a 94-action intrusion attempt in 12.7 minutes. The target was a honeypot sensor posing as an MCP server, not a real one. The Register says it shows the threat is very real. It adds to this week's reports of machine-speed attacks on Perplexity and an ISP.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It gives defenders timing data on agent-driven attacks, which points to automated detection and response as the way to keep up.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://openai.com/business/customer-stories/intuit"&gt;Intuit and OpenAI build 'NightFalcon' for automated security investigations (vendor customer story)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 15:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;OpenAI published a customer story saying NightFalcon combines Intuit's business context with OpenAI's cyber capabilities to automate investigations and guide remediation. This is first-party vendor content, and the summary seen gives no performance figures or availability details.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a first-party signal that frontier labs are packaging cyber-defense capabilities with large enterprise customers.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://openai.com/business/customer-stories/intuit"&gt;OpenAI News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"&gt;Amazon moves to ban unapproved AI chatbot toys after researchers find weak child-safety guardrails&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 17:24&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Amazon will now require sellers of AI toys to get approval before listing them. The US PIRG Education Fund says Amazon is far along in removing most unapproved chatbot toys aimed at children. Researchers had found several toys without appropriate guardrails, with examples including content on bondage and finding knives.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A major retailer is imposing its own AI safety gate on products ahead of regulators, a model other platforms may follow.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"&gt;The Verge&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/os-platforms/2026/12/03/windows-11-counts-past-9999-and-catches-intune-policies-short/5314232"&gt;Windows 11 revision counter passing 9999 can make Intune flag updated PCs as noncompliant&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 14:16&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The Register reports Windows 11 builds are counting past 9999 in the revision number, and four-digit revision caps in Intune policies could mark updated PCs as noncompliant. This comes on top of the boot-loop issue from an old disc-burning driver covered earlier. The summary seen does not give a Microsoft fix.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;If your compliance rules cap revision numbers, patched machines could be locked out of conditional access, so check your Intune policies.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/os-platforms/2026/12/03/windows-11-counts-past-9999-and-catches-intune-policies-short/5314232"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theverge.com/gadgets/1049387/snap-specs-ar-smart-glasses-shipping"&gt;Snap's $2,195 Specs AR glasses start shipping&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 16:21&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Snap says preorders for its Specs AR smart glasses started shipping Thursday, with a limited number available at its LA pop-up store. The 138-gram glasses project a color display, are controlled by voice or hand tracking, and include a 12MP camera. Snap says they do not use facial recognition and that an LED lights up when recording.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a shipping AR product from a major platform at a premium price, with privacy and recording concerns for workplaces.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theverge.com/gadgets/1049387/snap-specs-ar-smart-glasses-shipping"&gt;The Verge&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/03/ford-rethinks-hands-free-driving-from-the-chip-up-starting-with-its-fathom-electric-truck/"&gt;Ford's Fathom electric truck brings a custom hands-free driving system as standard hardware&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 15:09&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Ford says its advanced driving system was redesigned from the chip up and is inexpensive enough to include on every Fathom vehicle. The trucks are expected to go on sale in 2027 with a planned starting price of $28,350. The capabilities are Ford's own claims.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It signals that driver-assistance hardware is becoming standard even in low-priced EVs.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/03/ford-rethinks-hands-free-driving-from-the-chip-up-starting-with-its-fathom-electric-truck/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theverge.com/streaming/1049530/youtube-tv-price-increase"&gt;YouTube TV base plan rises to $89.99 a month&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 17:45&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;YouTube is raising its base plan by $7, from $82.99 to $89.99 a month, and blames rising content costs. Prices for the recently launched genre-specific packages are not changing, and they may be cheaper for some viewers.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is another sign of streaming-TV price creep and a data point for consumer subscription costs.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theverge.com/streaming/1049530/youtube-tv-price-increase"&gt;The Verge&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/"&gt;Dew launches a Mac-only Arc-style browser with built-in AI agents&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 16:17&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Dew's new browser is pitched as an Arc alternative with AI agents. It is available only on Mac for now, with Linux and Windows support planned.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It adds to the push to build agents directly into the browser, which widens the attack surface for credentials and sessions.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate.html"&gt;Huang grilled in public Senate hearing; Republicans and Warren both turn on Nvidia CEO&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 17:50&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Jensen Huang faced a public Senate hearing and a scolding from both parties. Sen. Warren attacked him over China chip sales, alleged deception and ties to the Trump administration. Republican questioning and demands for answers from Commerce Secretary Lutnick marked a sharp break with the president, per NYT. Huang said Nvidia stopped supplying Megaspeed in June 2025 after it resisted equipment inspections amid chip-smuggling concerns. Five-plus outlets cover it.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Bipartisan pressure raises the odds of tighter export-control enforcement and leadership risk at the dominant AI chip supplier.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate.html"&gt;NYT Technology&lt;/a&gt; · &lt;a href="https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-gop-trump.html"&gt;NYT Business&lt;/a&gt; · &lt;a href="https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/"&gt;TechCrunch (Warren)&lt;/a&gt; · &lt;a href="https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"&gt;TechCrunch (Megaspeed)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/facebook-instagram-scam-ads/"&gt;EU says Meta may have breached the Digital Services Act over scam ads on Facebook and Instagram&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 14:01&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The European Commission said Meta may have failed to protect users from scam ads. Investigators found millions of deceptive ads that generated billions of impressions across the EU, exposing users to potentially severe financial losses. NYT says the officials focused on AI-generated ads used for financial scams. This is a preliminary finding, not a final decision.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows regulators treating scam advertising as a platform-liability issue, with potential DSA fines and compliance consequences for ad platforms.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/facebook-instagram-scam-ads/"&gt;Cybersecurity News&lt;/a&gt; · &lt;a href="https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/03/azerbaijan-and-us-sign-major-energy-and-ai-deals-in-washington"&gt;Azerbaijan and US sign $10.2B in energy and AI infrastructure deals&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 13:56&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Officials finalised $10.2 billion in bilateral investment and technology agreements in Washington. They cover upstream oil and gas ventures with ExxonMobil and Comstock Resources, plus sovereign cloud and AI infrastructure with Apollo and Oracle.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a large example of AI infrastructure deals being bundled with energy and geopolitical agreements.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/03/azerbaijan-and-us-sign-major-energy-and-ai-deals-in-washington"&gt;Euronews Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/offbeat/2026/12/03/amazons-mega-order-from-blue-origin-120-new-glenn-launches/5314320"&gt;Amazon orders 120 New Glenn launches from Blue Origin&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 16:28&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Amazon placed a mega-order for 120 launches on Blue Origin's New Glenn rocket, including a dedicated launchpad. The Register notes the rocket still has to get back to the pad without blowing up. Neither the contract value nor the schedule is given in the summary seen.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A commitment of this size locks in launch capacity for Amazon's satellite ambitions and is a big vote of confidence in a rocket that has had setbacks.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/offbeat/2026/12/03/amazons-mega-order-from-blue-origin-120-new-glenn-launches/5314320"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"&gt;Aikido's $4B valuation: revenue up 400% in 10 months to about $100M (update)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 3, 17:27&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;TechCrunch adds growth figures to the earlier funding report. Aikido's revenue grew 400% in 10 months to about $100 million, and the round makes it Europe's most valuable cybersecurity startup. The growth numbers are as reported by TechCrunch and appear to come from the company.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The revenue data helps explain why investors paid a 4x valuation jump for an application-security vendor.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"&gt;TechCrunch&lt;/a&gt;&lt;br&gt;
 &lt;/p&gt;</content>
   </entry>
 </feed>
