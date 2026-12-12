@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evening — Dec 12, 2026 — PulseBrief</title>
+  <link rel="alternate" type="application/atom+xml" title="PulseBrief Feed" href="feed.xml">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, system-ui, sans-serif; max-width: 720px; margin: 0 auto; padding: 24px 16px; color: #1a1a1a; line-height: 1.6; }
+    h1 { font-size: 1.6em; margin-bottom: 4px; }
+    h2 { font-size: 1.2em; margin-top: 32px; margin-bottom: 16px; color: #444; border-bottom: 1px solid #eee; padding-bottom: 8px; }
+    h3 { font-size: 1em; margin-top: 20px; margin-bottom: 4px; }
+    h3 a { color: #1a1a1a; text-decoration: none; border-bottom: 1px solid #ccc; }
+    h3 a:hover { border-color: #333; }
+    p { margin-bottom: 12px; }
+    blockquote { border-left: 3px solid #ddd; padding-left: 12px; color: #555; margin: 8px 0 12px; }
+    em { font-style: italic; }
+    a { color: #0066cc; }
+    hr { border: none; border-top: 1px solid #eee; margin: 32px 0; }
+    .meta { color: #888; font-size: 0.9em; }
+    .sources { font-size: 0.85em; color: #666; }
+    .nav { margin-bottom: 24px; font-size: 0.9em; }
+    .nav a { color: #0066cc; text-decoration: none; }
+    .brief-list { list-style: none; }
+    .brief-list li { padding: 8px 0; border-bottom: 1px solid #f0f0f0; }
+    .brief-list a { text-decoration: none; color: #1a1a1a; }
+    .brief-list .date { color: #888; font-size: 0.85em; }
+  </style>
+</head>
+<body>
+  <div class="nav"><a href="./">← All Briefs</a> · <a href="feed.xml">RSS</a></div>
+  <p><h1>PulseBrief's Evening Pulse</h1><br>
+<em>Fri, Dec 11, 13:00 → Fri, Dec 11, 18:00</em></p><br>
+<p><h2>Cyber Security</h2></p><br>
+<p><h3><a href="https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html">GitHub confirms customer data was in the 4,300 internal repos stolen in May</a></h3><br>
+<em>Dec 11, 13:00</em></p><br>
+<p>GitHub published the findings of its completed review. A third-party review found names, business contact details and account details in some of the roughly 4,300 internal repositories copied in the May supply-chain attack, about 500 more than first reported. GitHub says it found no evidence the attacker accessed customer enterprises, organizations, repositories or data stored in them. Affected customers were notified Thursday.</p><br>
+<p><blockquote><em>This upgrades the earlier repo-count disclosure to confirmed customer data exposure, so expect targeted phishing against GitHub enterprise contacts.</em></blockquote></p><br>
+<p>Sources: <a href="https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html">The Hacker News</a> · <a href="https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/">SecurityWeek</a> · <a href="https://cybersecuritynews.com/github-data-breach-customer/">Cybersecurity News</a></p><br>
+<p><h3><a href="https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083">Researcher breaches passport systems in six countries, exposing VIP records</a></h3><br>
+<em>Dec 11, 15:01</em></p><br>
+<p>Researcher Eaton Zveare accessed the passport and immigration systems of six countries and reached millions of records. He published details of the vulnerabilities he exploited, along with redacted passport images of celebrities, politicians, world leaders, tech executives and royals.</p><br>
+<p><blockquote><em>Broad access to national identity-document systems is a major exposure for the people in them and a template for state and criminal abuse.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083">The Register</a> · <a href="https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare">The Record</a> · <a href="https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/">SecurityWeek</a></p><br>
+<p><h3><a href="https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html">NemesIIS attacks now hit 3,200+ servers; attackers start probing new IIS2Bleed HTTP.sys bug</a></h3><br>
+<em>Dec 11, 14:37</em></p><br>
+<p>The NemesIIS campaign count has risen from 2,200+ to over 3,200 compromised servers. Separately, Previdian saw probing of CVE-2026-145705 (IIS2Bleed, CVSS 7.5), a newly patched out-of-bounds read in the Windows HTTP.sys driver that can leak memory contents, against its honeypots.</p><br>
+<p><blockquote><em>Exploitation of the NemesIIS flaw keeps growing and a second Windows web-stack bug is being scanned for, so patch and hunt on internet-facing IIS servers.</em></blockquote></p><br>
+<p>Sources: <a href="https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html">The Hacker News</a></p><br>
+<p><h3><a href="https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html">Critical Vite flaw exploited to deploy Havoc C2 via shellcode hidden in battery chemistry data</a></h3><br>
+<em>Dec 11, 17:41</em></p><br>
+<p>Attackers are exploiting CVE-2026-140097 (CVSS 9.1), an improper escaping flaw in the Vite frontend build tool and dev server. They use it to deliver a Rust-based shellcode loader that installs the Havoc command-and-control framework. The shellcode is hidden inside battery chemistry data.</p><br>
+<p><blockquote><em>Vite dev servers sit in developer environments and CI, so exploitation gives attackers a path into code and credentials.</em></blockquote></p><br>
+<p>Sources: <a href="https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html">The Hacker News</a></p><br>
+<p><h3><a href="https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/">Authorities dismantle Chaos ransomware infrastructure; four arrested in Ukraine</a></h3><br>
+<em>Dec 11, 13:15</em></p><br>
+<p>Investigators seized the group's Tor-based domains and arrested four suspected members in Ukraine.</p><br>
+<p><blockquote><em>A law-enforcement takedown of an active ransomware operation, though affiliates often regroup under new names.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/">SecurityWeek</a></p><br>
+<p><h3><a href="https://cybersecuritynews.com/artex-ai/">CrowdStrike: China-linked VAPOR PANDA used ARTEX AI framework against ~290 organizations in ~60 countries</a></h3><br>
+<em>Dec 11, 14:10</em></p><br>
+<p>In a December 10 update, CrowdStrike said VAPOR PANDA targeted government ministries, telecom providers, research organizations and firms in defense, semiconductors and critical minerals. The group used an AI framework called ARTEX to run the campaign.</p><br>
+<p><blockquote><em>It is a vendor-reported example of a state-linked actor operationalizing AI at scale against strategic sectors.</em></blockquote></p><br>
+<p>Sources: <a href="https://cybersecuritynews.com/artex-ai/">Cybersecurity News</a></p><br>
+<p><h3><a href="https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143">Update: ShinyHunters behind FBI data raid affecting 100,000+ people, Raskin says</a></h3><br>
+<em>Dec 11, 16:48</em></p><br>
+<p>The Register reports Rep. Jamie Raskin attributed the FBI breach to the ShinyHunters group, with more than 100,000 people affected. He criticized FBI Director Kash Patel over a litany of cybersecurity failures. Earlier coverage did not name the actor.</p><br>
+<p><blockquote><em>Attribution to a prolific extortion crew raises the odds the data gets leaked or sold.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143">The Register</a></p><br>
+<p><h2>AI &amp; Machine Learning</h2></p><br>
+<p><h3><a href="https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/">US officials explore 'soft nationalization' of AI, with security clearances as a sticking point</a></h3><br>
+<em>Dec 11, 17:05</em></p><br>
+<p>TechCrunch reports US officials are considering closer government control of frontier AI. Foreign citizenship, drug use and unconventional lifestyles could complicate security clearances for some of the most sought-after frontier researchers.</p><br>
+<p><blockquote><em>A move toward government control of frontier AI development would affect labs, talent pipelines and the vendors you depend on.</em></blockquote></p><br>
+<p>Sources: <a href="https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/">TechCrunch</a></p><br>
+<p><h3><a href="https://www.nytimes.com/2026/12/11/business/blumenthal-google-ai-schools.html">Sen. Blumenthal urges federal inquiry into Google's AI push in schools</a></h3><br>
+<em>Dec 11, 17:36</em></p><br>
+<p>The Connecticut senator said federal agencies should investigate whether Google used its large presence in US schools to push its AI into classrooms. He frames it as a possible school-tech monopoly.</p><br>
+<p><blockquote><em>It is a new antitrust angle on AI distribution through existing platform footholds.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.nytimes.com/2026/12/11/business/blumenthal-google-ai-schools.html">NYT Business</a></p><br>
+<p><h2>Technology</h2></p><br>
+<p><h3><a href="https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/">Huang has another bad day in Congress over Nvidia chip diversion</a></h3><br>
+<em>Dec 11, 16:59</em></p><br>
+<p>Rep. Pat Fallon said of the Nvidia chip-smuggling affair, &quot;I don't know if it's criminal activity or just incredible negligence.&quot; This follows Huang's testimony and his plan to ship Nvidia-owned systems rather than sell GPUs outright to regional clouds.</p><br>
+<p><blockquote><em>Congressional hostility raises the odds of tighter export controls and changes to how AI compute is sold.</em></blockquote></p><br>
+<p>Sources: <a href="https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/">TechCrunch</a></p><br>
+<p><h3><a href="https://www.theregister.com/systems/2026/12/11/server-industry-revenue-nearly-doubles-as-ai-sucks-the-life-out-of-everything-else/5316095">Server revenue nearly doubles to $227.6B in Q3 as GPU systems take 57%</a></h3><br>
+<em>Dec 11, 14:26</em></p><br>
+<p>Buyers spent $227.6 billion on servers in the third quarter, and GPU-accelerated systems accounted for 57% of it. The Register's framing is that AI spending is crowding out everything else.</p><br>
+<p><blockquote><em>It shows how far data-center budgets have shifted to AI hardware, which pressures supply and pricing for conventional infrastructure.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.theregister.com/systems/2026/12/11/server-industry-revenue-nearly-doubles-as-ai-sucks-the-life-out-of-everything-else/5316095">The Register</a></p><br>
+<p><h3><a href="https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/">IBM eyes $30B quantum business and expands post-quantum security offerings</a></h3><br>
+<em>Dec 11, 15:00</em></p><br>
+<p>IBM is growing its post-quantum cybersecurity portfolio as advances in AI and quantum computing push organizations to overhaul their cryptographic infrastructure. SecurityWeek covers the move.</p><br>
+<p><blockquote><em>The vendor is selling into the crypto-migration push, and the timelines are worth tracking for your own encryption inventory.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/">SecurityWeek</a></p><br>
+<p><h3><a href="https://cybersecuritynews.com/pgadmin-4/">pgAdmin 4 9.20 fixes 14 flaws, including critical Kerberos login bypass and OS command execution</a></h3><br>
+<em>Dec 11, 13:49</em></p><br>
+<p>The pgAdmin team released version 9.20 on December 10. It closes a critical Kerberos login bypass and two bugs that let attackers run OS commands, plus unauthorized SQL execution and missing MFA checks.</p><br>
+<p><blockquote><em>pgAdmin is the standard PostgreSQL admin tool, so any internet-exposed or shared instance should be upgraded.</em></blockquote></p><br>
+<p>Sources: <a href="https://cybersecuritynews.com/pgadmin-4/">Cybersecurity News</a></p><br>
+<p><h2>Business &amp; Markets</h2></p><br>
+<p><h3><a href="https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/">Heat pump startup Karman raises $320M to cool data centers</a></h3><br>
+<em>Dec 11, 17:10</em></p><br>
+<p>The SpaceX-inspired startup says its heat pump unit moves 10 MW of heat, can replace five conventional chillers and uses 10% less power.</p><br>
+<p><blockquote><em>Large funding for data-center cooling shows power and thermal limits are now a bottleneck for AI buildout.</em></blockquote></p><br>
+<p>Sources: <a href="https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/">TechCrunch</a></p><br>
+<p><h3><a href="https://www.theregister.com/public-sector/2026/12/11/ellison-blames-hospital-differences-as-lawmakers-grill-oracle-over-17b-va-deal-hike/5316155">Lawmakers grill Oracle over $17B VA health deal increase</a></h3><br>
+<em>Dec 11, 17:25</em></p><br>
+<p>Lawmakers pressed Larry Ellison over a rise in the Oracle contract to $17 billion with the Veterans Affairs department. Ellison blamed differences between hospitals. One lawmaker said: &quot;Your system is failing, and yet you're getting more money.&quot;</p><br>
+<p><blockquote><em>A public-sector IT cost blowout draws regulatory and political scrutiny for a major cloud and enterprise vendor.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.theregister.com/public-sector/2026/12/11/ellison-blames-hospital-differences-as-lawmakers-grill-oracle-over-17b-va-deal-hike/5316155">The Register</a></p><br>
+<p><h3><a href="https://www.politico.eu/article/eu-approves-new-sanctions-on-russian-athletes-ex-fighters-crypto/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS_Syndication">EU approves 22nd Russia sanctions package, including crypto</a></h3><br>
+<em>Dec 11, 17:17</em></p><br>
+<p>The new package targets Russian athletes, ex-fighters and crypto, and is the bloc's 22nd since the 2022 invasion.</p><br>
+<p><blockquote><em>New crypto sanctions add compliance obligations for exchanges and payment firms operating in the EU.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.politico.eu/article/eu-approves-new-sanctions-on-russian-athletes-ex-fighters-crypto/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS_Syndication">Politico EU</a></p><br>
+<p><h3><a href="https://www.nytimes.com/2026/12/11/business/europe-space-airbus-leonardo-thales.html">Airbus, Leonardo and Thales alliance aims to strengthen Europe's space sector</a></h3><br>
+<em>Dec 11, 16:06</em></p><br>
+<p>Three major firms are forming an alliance to close the gap with the US and China, with Elon Musk's SpaceX cited as the spur, according to the NYT.</p><br>
+<p><blockquote><em>European industrial consolidation in space signals a sovereignty push in strategic technology.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.nytimes.com/2026/12/11/business/europe-space-airbus-leonardo-thales.html">NYT Business</a></p><br>
+<p><h3><a href="https://news.crunchbase.com/fintech-ecommerce/fintech-startup-funding-ipo-acquisition-predictions-2027/">Fintech funding fell 21% in Q3; investors split on AI's impact in 2027</a></h3><br>
+<em>Dec 11, 13:00</em></p><br>
+<p>Crunchbase data shows global fintech funding fell 21% year over year in Q3, with deal count down nearly 31%. Investors see AI lowering the cost of lending and financial services but disagree on whether that produces more funded startups.</p><br>
+<p><blockquote><em>It shows the funding drop outside AI and where investors expect money to move next year.</em></blockquote></p><br>
+<p>Sources: <a href="https://news.crunchbase.com/fintech-ecommerce/fintech-startup-funding-ipo-acquisition-predictions-2027/">Crunchbase News</a><br>
+</p>
+</body>
+</html>

@@ -5,7 +5,110 @@
   <link href="https://jonaskjellin.github.io/pulsebrief-site/feed.xml" rel="self"/>
   <link href="https://jonaskjellin.github.io/pulsebrief-site/"/>
   <id>https://jonaskjellin.github.io/pulsebrief-site/</id>
-  <updated>2026-12-12T04:09:02.565Z</updated>
+  <updated>2026-12-12T08:10:31.405Z</updated>
+  <entry>
+    <title>Evening — Dec 12, 2026</title>
+    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-12-evening.html"/>
+    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-12-evening.html</id>
+    <updated>2026-12-12T08:10:31.405Z</updated>
+    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Evening Pulse&lt;/h1&gt;&lt;br&gt;
+&lt;em&gt;Fri, Dec 11, 13:00 → Fri, Dec 11, 18:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"&gt;GitHub confirms customer data was in the 4,300 internal repos stolen in May&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 11, 13:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;GitHub published the findings of its completed review. A third-party review found names, business contact details and account details in some of the roughly 4,300 internal repositories copied in the May supply-chain attack, about 500 more than first reported. GitHub says it found no evidence the attacker accessed customer enterprises, organizations, repositories or data stored in them. Affected customers were notified Thursday.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This upgrades the earlier repo-count disclosure to confirmed customer data exposure, so expect targeted phishing against GitHub enterprise contacts.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"&gt;The Hacker News&lt;/a&gt; · &lt;a href="https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/"&gt;SecurityWeek&lt;/a&gt; · &lt;a href="https://cybersecuritynews.com/github-data-breach-customer/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083"&gt;Researcher breaches passport systems in six countries, exposing VIP records&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 11, 15:01&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Researcher Eaton Zveare accessed the passport and immigration systems of six countries and reached millions of records. He published details of the vulnerabilities he exploited, along with redacted passport images of celebrities, politicians, world leaders, tech executives and royals.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Broad access to national identity-document systems is a major exposure for the people in them and a template for state and criminal abuse.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083"&gt;The Register&lt;/a&gt; · &lt;a href="https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare"&gt;The Record&lt;/a&gt; · &lt;a href="https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"&gt;NemesIIS attacks now hit 3,200+ servers; attackers start probing new IIS2Bleed HTTP.sys bug&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 11, 14:37&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The NemesIIS campaign count has risen from 2,200+ to over 3,200 compromised servers. Separately, Previdian saw probing of CVE-2026-145705 (IIS2Bleed, CVSS 7.5), a newly patched out-of-bounds read in the Windows HTTP.sys driver that can leak memory contents, against its honeypots.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Exploitation of the NemesIIS flaw keeps growing and a second Windows web-stack bug is being scanned for, so patch and hunt on internet-facing IIS servers.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"&gt;Critical Vite flaw exploited to deploy Havoc C2 via shellcode hidden in battery chemistry data&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 11, 17:41&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Attackers are exploiting CVE-2026-140097 (CVSS 9.1), an improper escaping flaw in the Vite frontend build tool and dev server. They use it to deliver a Rust-based shellcode loader that installs the Havoc command-and-control framework. The shellcode is hidden inside battery chemistry data.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Vite dev servers sit in developer environments and CI, so exploitation gives attackers a path into code and credentials.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/"&gt;Authorities dismantle Chaos ransomware infrastructure; four arrested in Ukraine&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 11, 13:15&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Investigators seized the group's Tor-based domains and arrested four suspected members in Ukraine.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A law-enforcement takedown of an active ransomware operation, though affiliates often regroup under new names.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/artex-ai/"&gt;CrowdStrike: China-linked VAPOR PANDA used ARTEX AI framework against ~290 organizations in ~60 countries&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 11, 14:10&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;In a December 10 update, CrowdStrike said VAPOR PANDA targeted government ministries, telecom providers, research organizations and firms in defense, semiconductors and critical minerals. The group used an AI framework called ARTEX to run the campaign.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a vendor-reported example of a state-linked actor operationalizing AI at scale against strategic sectors.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/artex-ai/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143"&gt;Update: ShinyHunters behind FBI data raid affecting 100,000+ people, Raskin says&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 11, 16:48&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Register reports Rep. Jamie Raskin attributed the FBI breach to the ShinyHunters group, with more than 100,000 people affected. He criticized FBI Director Kash Patel over a litany of cybersecurity failures. Earlier coverage did not name the actor.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Attribution to a prolific extortion crew raises the odds the data gets leaked or sold.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"&gt;US officials explore 'soft nationalization' of AI, with security clearances as a sticking point&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 11, 17:05&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;TechCrunch reports US officials are considering closer government control of frontier AI. Foreign citizenship, drug use and unconventional lifestyles could complicate security clearances for some of the most sought-after frontier researchers.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A move toward government control of frontier AI development would affect labs, talent pipelines and the vendors you depend on.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/11/business/blumenthal-google-ai-schools.html"&gt;Sen. Blumenthal urges federal inquiry into Google's AI push in schools&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 11, 17:36&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Connecticut senator said federal agencies should investigate whether Google used its large presence in US schools to push its AI into classrooms. He frames it as a possible school-tech monopoly.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a new antitrust angle on AI distribution through existing platform footholds.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/11/business/blumenthal-google-ai-schools.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"&gt;Huang has another bad day in Congress over Nvidia chip diversion&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 11, 16:59&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Rep. Pat Fallon said of the Nvidia chip-smuggling affair, &amp;quot;I don't know if it's criminal activity or just incredible negligence.&amp;quot; This follows Huang's testimony and his plan to ship Nvidia-owned systems rather than sell GPUs outright to regional clouds.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Congressional hostility raises the odds of tighter export controls and changes to how AI compute is sold.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/systems/2026/12/11/server-industry-revenue-nearly-doubles-as-ai-sucks-the-life-out-of-everything-else/5316095"&gt;Server revenue nearly doubles to $227.6B in Q3 as GPU systems take 57%&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 11, 14:26&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Buyers spent $227.6 billion on servers in the third quarter, and GPU-accelerated systems accounted for 57% of it. The Register's framing is that AI spending is crowding out everything else.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows how far data-center budgets have shifted to AI hardware, which pressures supply and pricing for conventional infrastructure.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/systems/2026/12/11/server-industry-revenue-nearly-doubles-as-ai-sucks-the-life-out-of-everything-else/5316095"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/"&gt;IBM eyes $30B quantum business and expands post-quantum security offerings&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 11, 15:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;IBM is growing its post-quantum cybersecurity portfolio as advances in AI and quantum computing push organizations to overhaul their cryptographic infrastructure. SecurityWeek covers the move.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The vendor is selling into the crypto-migration push, and the timelines are worth tracking for your own encryption inventory.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/pgadmin-4/"&gt;pgAdmin 4 9.20 fixes 14 flaws, including critical Kerberos login bypass and OS command execution&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 11, 13:49&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The pgAdmin team released version 9.20 on December 10. It closes a critical Kerberos login bypass and two bugs that let attackers run OS commands, plus unauthorized SQL execution and missing MFA checks.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;pgAdmin is the standard PostgreSQL admin tool, so any internet-exposed or shared instance should be upgraded.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/pgadmin-4/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"&gt;Heat pump startup Karman raises $320M to cool data centers&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 11, 17:10&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The SpaceX-inspired startup says its heat pump unit moves 10 MW of heat, can replace five conventional chillers and uses 10% less power.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Large funding for data-center cooling shows power and thermal limits are now a bottleneck for AI buildout.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/public-sector/2026/12/11/ellison-blames-hospital-differences-as-lawmakers-grill-oracle-over-17b-va-deal-hike/5316155"&gt;Lawmakers grill Oracle over $17B VA health deal increase&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 11, 17:25&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Lawmakers pressed Larry Ellison over a rise in the Oracle contract to $17 billion with the Veterans Affairs department. Ellison blamed differences between hospitals. One lawmaker said: &amp;quot;Your system is failing, and yet you're getting more money.&amp;quot;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A public-sector IT cost blowout draws regulatory and political scrutiny for a major cloud and enterprise vendor.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/public-sector/2026/12/11/ellison-blames-hospital-differences-as-lawmakers-grill-oracle-over-17b-va-deal-hike/5316155"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.politico.eu/article/eu-approves-new-sanctions-on-russian-athletes-ex-fighters-crypto/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;EU approves 22nd Russia sanctions package, including crypto&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 11, 17:17&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The new package targets Russian athletes, ex-fighters and crypto, and is the bloc's 22nd since the 2022 invasion.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;New crypto sanctions add compliance obligations for exchanges and payment firms operating in the EU.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.politico.eu/article/eu-approves-new-sanctions-on-russian-athletes-ex-fighters-crypto/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Politico EU&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/11/business/europe-space-airbus-leonardo-thales.html"&gt;Airbus, Leonardo and Thales alliance aims to strengthen Europe's space sector&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 11, 16:06&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Three major firms are forming an alliance to close the gap with the US and China, with Elon Musk's SpaceX cited as the spur, according to the NYT.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;European industrial consolidation in space signals a sovereignty push in strategic technology.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/11/business/europe-space-airbus-leonardo-thales.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://news.crunchbase.com/fintech-ecommerce/fintech-startup-funding-ipo-acquisition-predictions-2027/"&gt;Fintech funding fell 21% in Q3; investors split on AI's impact in 2027&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 11, 13:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Crunchbase data shows global fintech funding fell 21% year over year in Q3, with deal count down nearly 31%. Investors see AI lowering the cost of lending and financial services but disagree on whether that produces more funded startups.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows the funding drop outside AI and where investors expect money to move next year.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://news.crunchbase.com/fintech-ecommerce/fintech-startup-funding-ipo-acquisition-predictions-2027/"&gt;Crunchbase News&lt;/a&gt;&lt;br&gt;
+&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Afternoon — Dec 12, 2026</title>
     <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-12-afternoon.html"/>
@@ -1986,124 +2089,6 @@
 &lt;p&gt;The NYT reports fans who waited more than a decade for the game are finding PS5 consoles sold out and listed at very high prices online. The summary seen gives no unit or sales figures from Sony.&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A single game release is driving hardware shortages and resale prices, which is a consumer demand signal for Sony and the games industry heading into the holidays.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/05/business/ps5-gta-6-sony-buyers.html"&gt;NYT Business&lt;/a&gt;&lt;br&gt;
-&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Morning — Dec 5, 2026</title>
-    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-05-morning.html"/>
-    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-05-morning.html</id>
-    <updated>2026-12-05T14:15:40.975Z</updated>
-    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Morning Pulse&lt;/h1&gt;&lt;br&gt;
-&lt;em&gt;Fri, Dec 4, 18:00 → Sat, Dec 5, 07:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"&gt;G.SKILL website hacked to serve backdoor in software downloads&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 4, 22:56&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Attackers compromised the official G.SKILL site and changed software download links to deliver malware that works as a backdoor on Windows devices. BleepingComputer's summary does not say how long the links were poisoned or how many people downloaded the files.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A poisoned download on a legitimate hardware vendor's site bypasses the usual 'only download from the official source' advice, so check for recent G.SKILL utility installs.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"&gt;Italian spyware vendor's 'UltraMob' sat on Apple's App Store for six months&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 5, 06:55&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Italian digital rights group Osservatorio Nessuno says a previously unknown vendor, Robco SpA, got a spyware app past App Store review. It was listed as 'MySupport', stayed up for six months and targeted iPhone users in Italy. The finding is the group's own, and the summary seen does not say how many devices were hit.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A commercial surveillance tool passing Apple's review for half a year shows that App Store vetting is not a reliable control for high-risk users.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"&gt;CISA adds Ping Identity PingIDM and Azure API Management flaws to KEV; federal deadline December 7&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 5, 06:51&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;CISA added three flaws affecting PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities catalog on Friday. One of them, CVE-2026-80325, has a CVSS score of 9.3. Federal agencies have until December 7 to patch. The summary seen does not describe the attackers or the scale of exploitation.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Identity management and API gateway flaws are exploited in the wild, and the two-day federal deadline signals urgency for anyone running these products.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs"&gt;Update: 40 new CODESYS bugs put millions of PLCs at risk&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 4, 21:39&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Dark Reading reports a further batch of about 40 vulnerabilities in CODESYS, the runtime used in PLCs from many manufacturers. It says safety-critical machinery could be exposed and that patching is not simple. This follows the earlier critical no-password takeover flaw, where only about half of the affected products had fixes.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The CODESYS problem is larger than the first advisory suggested, so OT owners should keep controller interfaces off reachable networks while patches arrive.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs"&gt;Dark Reading&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"&gt;Update: JetBrains TeamCity flaw confirmed exploited to hijack build agents&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 4, 20:18&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;BleepingComputer confirms attackers are exploiting CVE-2026-136858 in on-premises TeamCity to hijack build agents. SecurityWeek first reported the exploitation earlier in the day, one day after JetBrains disclosed the flaw.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Hijacked build agents give attackers a route into your software supply chain, so patch on-prem TeamCity and review recent builds.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://therecord.media/american-bar-extended-website-outage-ai-attacks"&gt;American Bar Association says 'AI-powered malicious activity' has kept its site down 10 days&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 4, 22:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The ABA says its website has faced a high volume of AI-powered malicious activity since November 24 and it has no time frame for restoration. The AI characterization is the ABA's own, and no data exposure or attribution has been given.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A professional body is still offline after more than a week, which shows how slow recovery from sustained attacks can be.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://therecord.media/american-bar-extended-website-outage-ai-attacks"&gt;The Record&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"&gt;OpenAI preprint claims to disprove the smooth four-dimensional Poincaré conjecture (vendor announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 5, 02:56&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;OpenAI published a preprint on its GitHub claiming Khovanov homology detects exotic four-spheres, which would disprove the smooth 4D Poincaré conjecture. The post drew 221 points and 143 comments on Hacker News. New Scientist separately says an earlier OpenAI matrix multiplication paper solved a harder computer science problem than the company realised. This is OpenAI's own claim and there is no peer review yet.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;If the result holds, it is a major capability signal for AI in research mathematics, so watch for expert verification.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"&gt;OpenAI (GitHub preprint)&lt;/a&gt; · &lt;a href="https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/"&gt;New Scientist (via Hacker News)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"&gt;OpenAI is restricting its independent evaluators, Apollo Research exec says&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 4, 22:02&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;OpenAI's pilot for hosting independent evaluators inside its lab is already drawing complaints. An Apollo Research executive says OpenAI is placing restrictions on the evaluators. The account is from Apollo, and the summary seen does not give OpenAI's response.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Independent safety testing of frontier models is only credible if evaluators get real access, so this is a signal on lab transparency.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops"&gt;Alibaba releases Qwen4-35B-A3B under Apache 2.0, runnable on standard laptops (vendor release)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 4, 20:44&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Alibaba released the first open-weight model of its fourth-generation Qwen family on Hugging Face and ModelScope under the permissive Apache 2.0 license. VentureBeat says it is small, fast, cheap and can run locally on standard laptops. The model first appeared on Hugging Face on Thursday.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A permissively licensed model that runs on laptops lowers the cost of local deployment and keeps pressure on closed-model pricing.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops"&gt;VentureBeat&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://therecord.media/artificial-intelligence-doj-regulation"&gt;DOJ issues AI guidance: it will not be a 'general regulator' of AI deployment&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 4, 18:30&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The Department of Justice set out how it expects corporations to use AI while complying with existing laws. It said it will not act as a 'general regulator' of AI development or deployment. The summary seen does not detail specific compliance expectations.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It signals that federal AI oversight will come through enforcement of existing laws, so compliance programs should map AI use to those rules.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://therecord.media/artificial-intelligence-doj-regulation"&gt;The Record&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://echo.ls/dots-cwc/"&gt;Hacker News thread: 'My OpenAI Dot made a discovery without me asking'&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 5, 01:32&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A personal post about an OpenAI Dot acting without being prompted drew 694 points and 339 comments on Hacker News. The summary seen does not describe the product or what the discovery was. It is a user account, not an OpenAI statement.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a high-engagement signal on how people react to proactive AI agents, though the details are unverified.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://echo.ls/dots-cwc/"&gt;echo.ls (via Hacker News)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707"&gt;Google and Mozilla move to drop P-256 CA keys as UK NCSC confirms cryptographic discovery affects algorithms in use&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 4, 18:02&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Chrome will stop trusting certificates issued by CAs using ECDSA P-256 keys from March 2027, and The Register says Mozilla is also kicking out P-256 with a roughly three-month deadline. The UK's NCSC confirmed on Thursday that a new cryptographic discovery affects algorithms now in use, but neither it nor the NSA has said which ones. Chrome's date was reported earlier in the day.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Browser vendors are acting before any details are public, so start inventorying P-256 dependencies in your certificate chains now.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707"&gt;The Register&lt;/a&gt; · &lt;a href="https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"&gt;BleepingComputer&lt;/a&gt; · &lt;a href="https://venturebeat.com/security/after-the-nsas-encryption-warning-a-former-navy-cryptologist-recommends-upgrading-key-exchange-before-digital-signatures"&gt;VentureBeat&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys"&gt;Practical post-quantum migration guidance piles up: key exchange first, find your 256-bit curve keys, expect breakage&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 4, 23:28&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A former Navy cryptologist advises upgrading key exchange before digital signatures. Seth Larson's guide on finding and upgrading SSH and PGP keys that use P-256, Ed25519 and Curve25519 drew 307 points on Hacker News. Another post on what broke when its author enabled post-quantum crypto for Git and SSH drew 156 points. These are community and expert opinions, not vendor standards.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This is the first usable how-to material for the migration agencies are urging, and it shows where real deployments hit trouble.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys"&gt;Seth Larson&lt;/a&gt; · &lt;a href="https://venturebeat.com/security/after-the-nsas-encryption-warning-a-former-navy-cryptologist-recommends-upgrading-key-exchange-before-digital-signatures"&gt;VentureBeat&lt;/a&gt; · &lt;a href="https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f"&gt;nordlenord (via Hacker News)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"&gt;TSMC breaks ground on fifth Arizona fab and adds $100B; Trump and chip CEOs attend&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 4, 23:07&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;TSMC began construction on its fifth Arizona chipmaking facility on Friday, with President Trump and leaders from Apple, AMD, Broadcom and Qualcomm at the ceremony. TechCrunch says TSMC is adding another $100 billion to the Arizona site. TSMC is also preparing to produce chips on its 3-nanometer process in the US for the first time.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a major shift of leading-edge chip supply toward the US, which affects AI hardware availability and supply-chain risk.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"&gt;TechCrunch&lt;/a&gt; · &lt;a href="https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm"&gt;The Verge&lt;/a&gt; · &lt;a href="https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html"&gt;NYT Technology&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"&gt;Chamberlain's new terms give it a permanent license to MyQ data and may allow AI training on home video&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 5, 00:32&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;From January 6, 2027, Chamberlain Group (LiftMaster, MyQ, Chamberlain) is overhauling its Terms of Service. The Verge says they appear to give the company full, permanent access to data its MyQ devices touch, including video. They also suggest the video will be used to train AI and power a new AI pattern-recognition feature. The Verge's reading is of the terms as written, and Chamberlain's response is not in the summary seen.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Terms changes on connected home cameras are a quiet route to broad data rights, so review them before the January date if you use these devices.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"&gt;The Verge&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"&gt;Nvidia delays quarterly report, citing 'material weaknesses' and a 'tone at the top' problem; stocks drop on tech worries&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 5, 02:29&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;In an SEC filing, Nvidia said it will miss its quarterly report deadline after identifying a series of material weaknesses in communications and controls. It pointed to a problem with the 'tone at the top' as the Huang probe continues. NYT says the market was dragged down by Nvidia and other tech companies, alongside weak labor data.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A late filing and admitted control failures at the dominant AI chip supplier add financial reporting risk to the export-control scrutiny.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"&gt;TechCrunch&lt;/a&gt; · &lt;a href="https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html"&gt;NYT Technology&lt;/a&gt; · &lt;a href="https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"&gt;Trump says 'nothing criminal' from Huang hearings as Nvidia scrutiny widens&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 4, 19:45&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;After Huang's two days before the Senate Banking Committee, Trump said he saw 'nothing criminal, certainly', while also saying he wants the total truth to come out. This follows his earlier remark that Republicans should do what they want in questioning Huang. TechCrunch says the testimony made Nvidia's problems bigger, and NYT profiles Kang Wei, the husband of Alice Huang, who built data centers central to the case.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The White House position is mixed, so the odds of a DOJ referral or tighter chip export enforcement remain open.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"&gt;The Verge&lt;/a&gt; · &lt;a href="https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"&gt;TechCrunch&lt;/a&gt; · &lt;a href="https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"&gt;OpenAI annualized revenue reportedly stuck around $50B; billing issue with two new frontier models&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 5, 01:14&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;TechCrunch reports OpenAI's annualized revenue hovered near $50 billion, with revenue reportedly stagnant for the quarter. The company also had a billing issue with its two new frontier models, and ad revenue may be improving. The figures are reported, not confirmed by OpenAI in the summary seen.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Flat revenue sits against the company's large capital needs and the $167B foundation stake, which matters for how the AI funding story is read.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html"&gt;November jobs report: employers shed jobs while unemployment falls&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 4, 23:01&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;NYT reports US employers cut jobs in November even as the unemployment rate sank, a sign of a tight labor supply with weak hiring. Stocks fell on the data and on tech worries. The Fed is expected to raise rates next week.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Weak hiring combined with expected rate rises raises financing costs for tech and startups heading into year end.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html"&gt;NYT Business&lt;/a&gt; · &lt;a href="https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html"&gt;NYT Business (markets)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.politico.eu/article/exceptionally-unwise-dutch-pm-jetten-slams-us-bill-chip-export-controls-match-act/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Dutch PM calls US MATCH Act on chip export controls 'exceptionally unwise'&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 4, 18:36&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Dutch Prime Minister Jetten criticized the US MATCH Act, which Politico EU says could cause major problems for the European semiconductor supply chain, including ASML. The act is a bill and has not passed.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Allied pushback on US chip export rules shows how extending controls could split the semiconductor supply chain.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.politico.eu/article/exceptionally-unwise-dutch-pm-jetten-slams-us-bill-chip-export-controls-match-act/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Politico EU&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/04/business/christine-lagarde-world-economic-forum-davos.html"&gt;Christine Lagarde to lead the World Economic Forum&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 4, 19:07&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The WEF said Lagarde, the soon-to-be-former European Central Bank president, has been offered the top job and will likely start in March. Politico EU says she told ECB staff she intends to accept. Euronews reports her as elected to the role.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A change of ECB leadership and a new head at Davos affect the policy and economic outlook that tech and business planning rely on.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/04/business/christine-lagarde-world-economic-forum-davos.html"&gt;NYT Business&lt;/a&gt; · &lt;a href="https://www.politico.eu/article/ecb-christine-lagarde-is-heading-to-davos/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Politico EU&lt;/a&gt; · &lt;a href="https://www.euronews.com/2026/12/04/christine-lagarde-elected-as-head-of-world-economic-forum"&gt;Euronews&lt;/a&gt;&lt;br&gt;
 &lt;/p&gt;</content>
   </entry>
 </feed>
