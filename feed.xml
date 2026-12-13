@@ -5,7 +5,85 @@
   <link href="https://jonaskjellin.github.io/pulsebrief-site/feed.xml" rel="self"/>
   <link href="https://jonaskjellin.github.io/pulsebrief-site/"/>
   <id>https://jonaskjellin.github.io/pulsebrief-site/</id>
-  <updated>2026-12-12T20:40:35.525Z</updated>
+  <updated>2026-12-13T02:49:40.020Z</updated>
+  <entry>
+    <title>Afternoon — Dec 13, 2026</title>
+    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-13-afternoon.html"/>
+    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-13-afternoon.html</id>
+    <updated>2026-12-13T02:49:40.020Z</updated>
+    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Afternoon Pulse&lt;/h1&gt;&lt;br&gt;
+&lt;em&gt;Sat, Dec 12, 07:00 → Sat, Dec 12, 13:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"&gt;Ledger urges users to move funds after signing flaw puts private keys at risk in 8 crypto apps (vendor disclosure)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 12, 12:48&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Ledger said a flaw in its devices can let an attacker derive a private key once that key has signed enough transactions. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, plus 7 other apps that run on the devices. Updates are available, and at-risk users are advised to install them and then move their funds.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A hardware-wallet key-derivation weakness means updating alone may not be enough, so affected holders need to migrate funds.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"&gt;HashiCorp confirms HCP Terraform breach hit customers; service still offline (vendor disclosure)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 12, 11:53&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;IBM-owned HashiCorp said a &amp;quot;small subset&amp;quot; of customers were affected by the breach of its hosted HCP Terraform service and that it has told them directly. The service has been offline since Wednesday, when the company reported unauthorized access. The incident page still showed a full outage on Saturday, with no restoration date.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Terraform sits in the infrastructure-as-code path, so a breach plus a multi-day outage is a supply-chain and operations risk for anyone using the hosted service.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"&gt;Update: Microsoft says NemesIIS attackers used ARTEX AI to hunt for ASP.NET keys that could survive patching (vendor report)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 12, 11:10&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Microsoft said attackers using the ARTEX AI framework searched for machine keys, database credentials and other secrets on servers compromised via the NemesIIS flaw in classic ASP.NET. On one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. Microsoft does not say whether any of the stolen keys were used afterward.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This confirms the key-theft angle on NemesIIS, so patching must be paired with key rotation and compromise hunting on internet-facing IIS servers.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"&gt;Microsoft details ShadowWraith, a suspected Turla backdoor that compiles and runs C# in memory (vendor report)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 12, 10:44&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Microsoft said attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith. It compiles and runs C# source code sent by its operators in memory on the infected machine. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Behavior defined after infection makes file-based detection weak, so this is a state-linked technique worth checking against your detection coverage.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html"&gt;Update: Passport hack exposed travel documents of Macron, Modi, Prince Harry and Bill Gates&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 12, 10:02&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The NYT reports the researcher who breached border-control systems in six nations accessed the travel documents of leaders including Emmanuel Macron and Narendra Modi, as well as Prince Harry and Bill Gates. Earlier coverage described the breach in general terms. The mainstream pickup puts names on the exposure.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Wider coverage raises the profile of a breach of national identity-document systems and the chance of political and regulatory fallout.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/"&gt;WhatsApp launches on-device AI scam alert tool (vendor announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 12, 11:30&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;WhatsApp's new feature uses AI running locally on the device to detect potential scams. It can temporarily suspend chats and offer alternatives to protect users. Wired explains how it works and how to turn it on.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;On-device AI for scam detection is a notable consumer-security move, and it lands as AI-driven phishing and fraud rise.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/"&gt;Wired AI&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/"&gt;AI-assisted hunting pushes GitHub bug bounty payouts near $1M&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 12, 11:06&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;GitHub has paid more than $967,000 in bug bounty rewards since the start of the year. SecurityWeek ties the rise to AI-assisted vulnerability hunting.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a data point that AI is raising the volume and value of vulnerability discovery on a platform central to the software supply chain.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html"&gt;Police turn to AI to trace bullets and generate gun-crime leads&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 12, 11:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Some local police agencies are using an AI program to rapidly trace bullets from crime scenes. The NYT says it raises questions about the potential and limits of AI in gathering leads.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows AI moving into law-enforcement workflows, where accuracy and accountability questions will drive policy.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/columnists/2026/12/12/rustifarians-or-crustacean-rust-grows-ever-more-important-in-linux/5316030"&gt;Linux completely replaces its C Binder driver with a Rust version&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 12, 09:33&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Register reports that Linux has fully swapped its C Binder driver for a safer Rust implementation. Its column frames Rust as growing ever more important in the kernel.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Memory-safe code in core kernel components is a long-term shift in how foundational infrastructure is secured.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/columnists/2026/12/12/rustifarians-or-crustacean-rust-grows-ever-more-important-in-linux/5316030"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html"&gt;US chip restrictions and tariffs squeeze Southeast Asia, giving Mexico an opening&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 12, 11:01&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;New US chip restrictions and tariffs are pressuring Southeast Asia over concerns about China. The NYT reports Mexico hopes to gain from the shift.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Chip-related export controls are redirecting where electronics and supply-chain investment lands, which affects hardware sourcing.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html"&gt;Iran war could usher in a new energy world order&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 12, 11:01&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The war with Iran has spurred investment in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices. The NYT asks whether that momentum continues if fuel prices fall.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Energy-price swings shape investment in power and cleantech, and ultimately data-center and infrastructure costs.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.politico.eu/article/belgium-prime-minister-bart-de-wever-government-resignation-budget/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Belgian PM De Wever resigns over budget stalemate, asked to stay on as caretaker&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 12, 12:32&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Bart De Wever resigned as Belgium's prime minister after a budget stalemate fractured his coalition. King Philippe asked him to carry on as caretaker.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Political instability in an EU member state complicates the EU budget picture, which includes the digital levy dispute.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.politico.eu/article/belgium-prime-minister-bart-de-wever-government-resignation-budget/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Politico EU&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/12/business/tiaa-trusted-contacts.html"&gt;TIAA added two strangers as trusted contacts on a retiree's account&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 12, 11:01&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;TIAA asked a retired professor to name a trusted contact in case it had concerns about her well-being. It then added two people she had never met. The NYT reports on the case.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is an account-control and consumer-protection failure at a major retirement provider that could draw scrutiny.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/12/business/tiaa-trusted-contacts.html"&gt;NYT Business&lt;/a&gt;&lt;br&gt;
+&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Morning — Dec 12, 2026</title>
     <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-12-morning.html"/>
@@ -2091,74 +2169,6 @@
 &lt;p&gt;Pioneer Works in Red Hook faced backlash after hosting Palantir's holiday party, and it apologized and cancelled its Press Play literary arts festival. Dozens of artists spoke out, and at least one employee resigned after staff learned who had rented the space. A security guard was arrested for assaulting a Hell Gate reporter covering protests outside. This is based on reports relayed by The Verge.&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows the reputational cost for venues and partners of working with controversial defense and data firms.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"&gt;The Verge&lt;/a&gt;&lt;br&gt;
-&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Evening — Dec 5, 2026</title>
-    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-05-evening.html"/>
-    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-05-evening.html</id>
-    <updated>2026-12-05T22:41:17.139Z</updated>
-    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Evening Pulse&lt;/h1&gt;&lt;br&gt;
-&lt;em&gt;Sat, Dec 5, 13:00 → Sat, Dec 5, 18:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"&gt;GL.iNet admits it used reverse shells on customer routers during breach response&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 5, 16:05&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;GL.iNet confirmed it opened reverse-shell connections to customer routers while responding to a November security breach. It used an IP address that security researchers had already flagged as suspicious. The summary seen does not say how many devices were touched or whether customers were told beforehand.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A router vendor reaching into customer devices from a flagged IP shows how blurry the line between response and intrusion can be, so check GL.iNet gear for unexpected remote sessions.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"&gt;Update: Wired says 'vagueposting' is fueling AI-related encryption panic; encryption is not broken&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 5, 14:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Wired argues a week of confusing statements, misleading speculation and silence from major tech voices has driven rumors that encryption is broken. It says it is not. This follows the Anthropic and OpenAI joint statement, which backs a fast move to NIST's post-quantum standards, and the browser moves on P-256 keys. The statement summaries still do not name the affected algorithms.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a useful corrective for executive questions this week: the advice remains to inventory cryptography and plan migration, not to treat current encryption as failed.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"&gt;Wired Security&lt;/a&gt; · &lt;a href="https://www.anthropic.com/news/joint-statement-cryptography"&gt;Anthropic News (vendor statement)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/"&gt;CTM360: fake Google Play and App Store pages push casino scams&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 5, 15:10&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;CTM360 reports a campaign using counterfeit Google Play and App Store listing pages to steer victims toward online casino scams. The summary seen gives no victim counts or scale. The findings are from CTM360, a security vendor, and have not been independently confirmed.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Spoofed app-store pages erode the habit of trusting store-looking links, which matters for staff and customer-facing warnings.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://mistral.ai/products/vibe/"&gt;Mistral Vibe: Mistral's coding agent aimed at large codebases (vendor product page)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 5, 16:38&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Mistral's product page for Vibe, a coding agent pitched for very large codebases, drew 264 points and 99 comments on Hacker News. This is first-party vendor content. The summary seen gives no pricing, benchmarks or release details.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Another frontier-lab coding agent is competing for developer workflows, and it is a European alternative to US vendors.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://mistral.ai/products/vibe/"&gt;Mistral AI (via Hacker News)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html"&gt;Unusual bulk orders keep used booksellers afloat, raising suspicion of AI training&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 5, 14:49&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;NYT reports that odd orders are giving used booksellers a windfall. Some sellers suspect the books are being bought to train AI models they see as a threat to their livelihoods. The suspicion is the sellers' own, and the headline links it to Amazon and Anthropic without confirmed purchasers in the summary seen.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows AI training data demand reaching physical supply chains, and it adds to the copyright and data-sourcing debate.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"&gt;Odyssey CEO: video-trained 'world models' could unlock robotics, and video data is in demand&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 5, 16:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;On The Verge's Decoder, recorded live at AWS re:Invent, Odyssey CEO Oliver Cameron argues that self-driving took too narrow an approach and that world models trained on vast video could power robots. He says a data vendor pitched him video at $100 an hour, which he called high. The discussion also covers safety, where the compute would live, and reliance on China-made robots. These are the CEO's views, not results.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows where AI investment is heading beyond chatbots, and video data is becoming a priced input.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"&gt;The Verge&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme"&gt;Heists increasingly target cargo shipments of data centre equipment&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 5, 14:46&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The Economist reports a growing number of thefts of kit bound for data centres, described as another form of tech smuggling. The piece is dated December 3 and resurfaced on Hacker News on Saturday. The summary seen gives no loss totals.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;High-value AI hardware in transit is now a theft target, which adds a physical supply-chain risk to infrastructure planning.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme"&gt;The Economist (via Hacker News)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/"&gt;Pebble's $75 Index 01 ring puts AI agents at your fingertips&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 5, 17:15&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;TechCrunch reviewed Pebble's Index 01 ring. It handles notes and reminders and is useful even if you ignore the AI features. Details of the agent integrations are not in the summary seen.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a low-cost wearable aimed at AI agent input, an early sign of agents moving off phones.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"&gt;Huang said 'I do not recall' 138 times in closed-door testimony, and told House members he met a woman linked to Chinese intelligence&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 5, 17:45&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;TechCrunch counts 138 instances of 'I do not recall' and 122 of 'I don't know' in the transcript of Jensen Huang's closed-door House testimony. NYT reports he told members he met Alice Huang, a woman linked to Chinese intelligence, after joining Trump on a May trip to China. The transcript was released earlier on Saturday.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The testimony adds to Nvidia's export-control and governance exposure, alongside its delayed quarterly filing and talk of a second hearing.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"&gt;TechCrunch&lt;/a&gt; · &lt;a href="https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html"&gt;NYT Technology&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/05/qatar-energy-minister-wishes-he-could-erase-2026-from-his-memory-as-billions-and-billions-"&gt;Qatar's energy minister details 'billions and billions' lost to the Hormuz crisis; LNG projects delayed&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 5, 13:20&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Qatar's energy minister set out the financial cost of the Hormuz crisis and confirmed delays to major LNG projects. He warned against treating the situation as the new normal and called for better relations with Iran. The loss figures are his characterization, with no total given in the summary seen.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Delayed LNG supply feeds energy costs, which matter for data centre power pricing and broader market conditions.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/05/qatar-energy-minister-wishes-he-could-erase-2026-from-his-memory-as-billions-and-billions-"&gt;Euronews Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html"&gt;MLB heads into another painful lockout, with Wall Street now a player&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 5, 14:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;NYT DealBook reports that team owners have different incentives in the new lockout, with financial investors now involved in the sport's ownership. The summary seen gives no details on the bargaining positions.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Private capital in team ownership shows how financial-market incentives are changing labor disputes in major sports.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html"&gt;NYT Business&lt;/a&gt;&lt;br&gt;
 &lt;/p&gt;</content>
   </entry>
 </feed>
