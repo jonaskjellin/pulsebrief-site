@@ -5,7 +5,105 @@
   <link href="https://jonaskjellin.github.io/pulsebrief-site/feed.xml" rel="self"/>
   <link href="https://jonaskjellin.github.io/pulsebrief-site/"/>
   <id>https://jonaskjellin.github.io/pulsebrief-site/</id>
-  <updated>2026-12-16T15:56:23.691Z</updated>
+  <updated>2026-12-16T20:16:06.370Z</updated>
+  <entry>
+    <title>Afternoon — Dec 16, 2026</title>
+    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-16-afternoon.html"/>
+    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-16-afternoon.html</id>
+    <updated>2026-12-16T20:16:06.370Z</updated>
+    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Afternoon Pulse&lt;/h1&gt;&lt;br&gt;
+&lt;em&gt;Wed, Dec 16, 07:00 → Wed, Dec 16, 13:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"&gt;VMware flaws under fire: ransomware gangs exploit Tools auth bypass, and vCenter bug exploited in AI-assisted attack&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 16, 09:18&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;CISA warned Tuesday that ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw. Separately, SecurityWeek reports a threat actor cloned public PoC code and began exploiting the vCenter flaw on November 29, five days after disclosure, in what it calls an AI-assisted attack. These are two separate reports on VMware products, and the vCenter bug was already on CISA's KEV list.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Ransomware use of VMware bugs and exploitation within days of disclosure mean virtualization management layers need patching now, not at the next cycle.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"&gt;BleepingComputer&lt;/a&gt; · &lt;a href="https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://therecord.media/nemesiis-autohunt"&gt;Microsoft confirms the self-spreading NemesIIS worm&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 16, 12:02&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Microsoft said Tuesday that unidentified hackers built a worm that exploits the critical NemesIIS flaw to spread automatically between vulnerable web servers. This confirms earlier reports of the NemesIIS Autohunt worm and its infection of unpatched IIS servers, including at Trend Micro's Japanese unit.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Vendor confirmation that the worm is real and spreading means any unpatched internet-facing IIS server should be treated as at imminent risk.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://therecord.media/nemesiis-autohunt"&gt;The Record&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/"&gt;Insurance sector under attack: MetLife, Athene and Allstate all disclose incidents&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 16, 08:19&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;MetLife confirmed it took some systems offline after a breach of its US group benefits portals. Athene reported data exposure, and Allstate blamed service disruptions that began in mid-November on AI-driven cyberattacks. SecurityWeek describes a wave of intrusions across major US insurers this week.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Three large insurers disclosing incidents at once points to sector-wide targeting, and it raises third-party and benefits-portal risk for their customers and partners.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/"&gt;SecurityWeek&lt;/a&gt; · &lt;a href="https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/"&gt;BleepingComputer (MetLife)&lt;/a&gt; · &lt;a href="https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/"&gt;BleepingComputer (Allstate)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"&gt;Max-severity SAP NetWeaver flaw (CVSS 10.0) exploited to target privileged accounts&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 16, 11:24&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Onapsis says attackers are actively exploiting CVE-2026-120017, a missing-authentication flaw in SAP NetWeaver AS ABAP and the ABAP Platform that SAP patched last month. The bug lets unauthenticated attackers fully compromise vulnerable systems, and the attacks are going after privileged accounts.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;SAP systems hold core financial and operational data, and a patched but actively exploited 10.0 flaw means unpatched installations are exposed now.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"&gt;The Hacker News&lt;/a&gt; · &lt;a href="https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969"&gt;UK retail group breached: customer data taken at The Range, Homebase and Wilko&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 16, 12:45&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Register reports a breach that exposed personal details, order information and limited card details. The retail group is urging customers to change their passwords.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is another retail customer-data breach in the holiday peak, with credential-reuse and fraud risk for customers.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html"&gt;Iran-aligned group uses new RandReaper UEFI wiper against Israeli defense-linked firm&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 16, 08:14&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;ESET identified a new Iran-aligned threat group that used a Rust-based UEFI wiper, RandReaper, against an Israeli construction and device manufacturing company with defense-industry ties. The wiper is designed to render systems inoperable by destroying disk data.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Firmware-level wipers survive standard OS recovery, and the use of one signals destructive intent rather than espionage.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.anthropic.com/news/model-hardware-standard-arm"&gt;Anthropic extends Model Hardware Standard with Arm and HHMI Janelia (vendor announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 16, 01:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Anthropic says it is working with Arm and HHMI Janelia to widen the range of physical devices AI agents can operate through its Model Hardware Standard. The announcement gives no further detail in the summary. This is first-party vendor content.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a first-party signal that agent tooling is moving from software into hardware and lab devices, which extends the agent attack surface.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.anthropic.com/news/model-hardware-standard-arm"&gt;Anthropic News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379"&gt;Airbus's all-hands bug alarms went off 65 times as AI flaw-finding accelerates&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 16, 10:35&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Register reports that Airbus logged 65 all-hands vulnerability alarms against ten 'P-zero' panics in 2025, and that it expects attackers to soon need only an hour to pounce. A separate Hacker News post by a vendor with frontier-model access says they are finding more serious vulnerabilities than they can upstream. That post is opinion and the claim is unverified.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Large enterprises are reporting that AI-accelerated bug discovery is compressing response time from days to hours, which pressures every patching process.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379"&gt;The Register&lt;/a&gt; · &lt;a href="https://thehackernews.com/2026/12/rebuild-planet.html"&gt;The Hacker News (opinion)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/"&gt;Mira Murati on building an open-weight OpenAI rival and 'humbler' fundraising&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 16, 12:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;In a Wired interview, the Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse and the startup's latest, more modest fundraising ambitions. She also addresses her portrayal in the film Artificial.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It gives a read on how a major OpenAI spinout is positioning around open-weight models, a live policy and market fight.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/"&gt;Wired AI&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/"&gt;Microsoft fixes Windows Hello sign-in problems caused by December updates&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 16, 11:54&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Microsoft resolved a known issue that broke Windows Hello sign-in after the December 2026 Windows security updates. It is the latest in a run of December update problems that have included startup failures and TPM 2.0 performance warnings.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A fix for a login break gives admins a clear remediation path, but the month's update problems still call for staged rollouts.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/"&gt;Meta's data center push off to a rocky start, internal documents suggest&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 16, 12:45&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Wired reports internal documents indicating Meta will fall short of one computing capacity target for 2026, while an influx of former Amazon executives has left some employees on edge. Meta says it is still on track.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Missed capacity targets at a top AI spender show how hard it is to build compute fast enough.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/"&gt;Wired AI&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"&gt;GitLab patches critical ExifTool flaw that could allow code execution via crafted images&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 16, 12:24&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;GitLab released CE and EE updates for CVE-2026-151084 in the Image::ExifTool Perl library, versions 13.20 up to 13.68, which could allow arbitrary Perl code execution through crafted images. No exploitation is reported in the summary.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Self-hosted GitLab instances that process uploaded images should be updated promptly, since the flaw sits in a widely used library.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html"&gt;The US has the chips, but China controls the robots&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 16, 07:52&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The NYT argues that as supply chains are weaponized, countries are looking for the next technological choke points they can control. It contrasts US strength in chips with Chinese dominance in robotics.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It frames where the next trade and export-control fights may land, beyond semiconductors.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/16/nvidia-shares-down-50-from-peak-as-reports-of-further-huang-affairs-emerge"&gt;Nvidia shares down 50% from October peak as reports of further Huang affairs emerge&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 16, 09:06&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Nvidia fell another 3.6% on Tuesday, taking its losses to half its market value since October's record high. CEO Jensen Huang reportedly admitted to multiple affairs with foreign nationals at a closed-door congressional hearing last week. This follows the NYT's earlier reporting on questions over his testimony and Nvidia's paused China shipments.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A 50% drawdown at the leading AI chip maker, driven by leadership and policy risk, is a market-wide signal for AI infrastructure sentiment.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/16/nvidia-shares-down-50-from-peak-as-reports-of-further-huang-affairs-emerge"&gt;Euronews Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/"&gt;Vanta lays off 16% of staff, CEO says company got sluggish as it grew&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 16, 07:45&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The compliance automation company said that as it doubled headcount it did not see the revenue growth it expected. The CEO says the company became more sluggish as it grew.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A layoff at a prominent security and compliance vendor shows growth-stage pressure in the sector despite strong funding rounds elsewhere.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/16/qatar-appears-to-restart-nearly-all-undamaged-lng-units-as-another-tanker-is-hit-in-hormuz"&gt;Qatar restarts nearly all undamaged LNG units as another tanker is hit in Hormuz&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 16, 10:30&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Qatar is gradually restoring gas exports after months of disruption. Shipments remain below pre-war levels, repairs to damaged facilities will take years, and tankers still face risk transiting the Strait of Hormuz to reach buyers in Europe and Asia.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Energy supply to Europe and Asia remains fragile, which keeps pressure on energy costs and the wider economy.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/16/qatar-appears-to-restart-nearly-all-undamaged-lng-units-as-another-tanker-is-hit-in-hormuz"&gt;Euronews Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/offbeat/2026/12/16/uk-awards-rolls-royce-600m-to-design-reactor-factories-for-british-and-australian-subs/5316757"&gt;UK awards Rolls-Royce £600M to design reactor factories for British and Australian submarines&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 16, 12:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The three-year deal covers four new manufacturing facilities at Rolls-Royce's Derby site, as part of a wider £6B program.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a large defense-industrial commitment that shows where UK government spending is going.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/offbeat/2026/12/16/uk-awards-rolls-royce-600m-to-design-reactor-factories-for-british-and-australian-subs/5316757"&gt;The Register&lt;/a&gt;&lt;br&gt;
+&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Morning — Dec 16, 2026</title>
     <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-16-morning.html"/>
@@ -1905,139 +2003,6 @@
 &lt;p&gt;Foil aims to help companies tell good bots from bad as agents become part of digital life. Separately, World Mechanics launched with $30 million to study how generative AI models understand the physical world inside robots.&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Both bets target agent trust and interpretability, areas where security teams will need tooling.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/"&gt;TechCrunch (Foil)&lt;/a&gt; · &lt;a href="https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"&gt;TechCrunch (World Mechanics)&lt;/a&gt;&lt;br&gt;
-&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Evening — Dec 10, 2026</title>
-    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-10-evening.html"/>
-    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-10-evening.html</id>
-    <updated>2026-12-10T06:14:19.305Z</updated>
-    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Evening Pulse&lt;/h1&gt;&lt;br&gt;
-&lt;em&gt;Wed, Dec 9, 13:00 → Wed, Dec 9, 18:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/"&gt;Dragos uncovers TURNTAG, ICS malware that alters alarm and safety settings on exposed Rockwell PLCs&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 9, 14:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Dragos disclosed TURNTAG, the tenth ICS-focused malware it tracks. It targets internet-exposed Rockwell Automation PLCs at water, wastewater, oil and gas, and manufacturing sites. Wired links it to Iran's hacking campaign against more than 100 US water utilities. It calls the code simple but disruptive, and likely AI-coded.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This is a live, at-scale attack on critical infrastructure through PLCs left exposed to the internet, so take those devices off the public internet and check alarm and safety configurations.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/"&gt;Wired Security&lt;/a&gt; · &lt;a href="https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/"&gt;Fortra incident, described as AI-driven, leads to revoked Cobalt Strike licenses and offline security services&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 9, 13:41&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Fortra revoked Cobalt Strike licenses after a security incident it describes as AI-driven. It also took its email security and brand protection services offline. SecurityWeek calls the incident mysterious. The summary does not say how the attackers got in or what was accessed.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A security vendor's own breach can affect its customers' defenses, and a license revocation hints at tooling or customer data being exposed, so check any Fortra services you rely on.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/"&gt;Australia Post data breach affects 5.3 million people&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 9, 14:59&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Hackers accessed personal, contact and employment information at Australia Post. No banking or credit card details were taken. The summary does not name the attackers or say how they got in.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a breach touching millions of people, and the stolen contact and employment data is useful for follow-on phishing.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/"&gt;Update: Ivanti ITSM exploit attempt caught a day after the CVSS 10 flaw was disclosed&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 9, 15:23&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A honeypot captured an exploit attempt against Ivanti ITSM one day after the maximum-severity remote code execution flaw became public. SecurityWeek says it is unclear which bug was targeted. This builds on this morning's patch coverage, which did not mention exploitation.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Exploitation attempts have now started, so patch internet-facing Ivanti ITSM instances immediately.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/critical-fortinet-vulnerabilities/"&gt;Two critical Fortinet FortiAnalyzer/FortiManager flaws allow unauthenticated takeover; Censys sees about 3,100 exposed hosts&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 9, 15:52&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The two flaws let remote attackers run code or commands on FortiAnalyzer and FortiManager appliances without logging in. Censys counted 3,065 internet-facing hosts as of December 8. About half had at least one of the relevant TCP ports open. The summary does not mention active exploitation.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Management appliances for security infrastructure are high-value targets, so confirm patching and restrict their exposure.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/critical-fortinet-vulnerabilities/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/"&gt;Update: IIS2Bleed (CVE-2026-145705) lets unauthenticated attackers read IIS memory and steal ASP.NET keys&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 9, 16:52&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;BleepingComputer details the Windows flaw, which lets remote attackers read server memory and steal sensitive data. Under certain IIS/ASP.NET configurations the stolen keys can be chained into remote code execution. This builds on the earlier report that researchers had shown the chain with the NemesIIS bug.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Combined with the NemesIIS exploitation already underway, exposed IIS servers face a realistic path to RCE, so patch and consider rotating ASP.NET machine keys.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://therecord.media/china-anthropic-mythos-kimi"&gt;Chinese open-weight model matches Anthropic's Mythos at hacking in UK AI Security Institute tests&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 9, 14:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Britain's AI Security Institute found a Chinese model that anyone can download performed as well as one of the most tightly controlled US AI systems at breaking into simulated corporate networks. The model is linked to Kimi in the article URL. The summary does not give the scores.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;If frontier-level offensive capability is available as a free download, access controls on US models no longer limit the threat, and defenders must assume attackers have it.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://therecord.media/china-anthropic-mythos-kimi"&gt;The Record&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees"&gt;Google launches Gemini Agent for Workspace with Anthropic and OpenAI support, plus 'Minis' assistants (vendor announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 9, 15:30&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Google's enterprise agent for Workspace can work with models from Anthropic and OpenAI. It also adds Gemini Minis, small personal assistants such as Dots and Muse, for individual employees. The capability claims are Google's own.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A first-party move to make Workspace the multi-model agent layer for enterprises, which matters for vendor lock-in and agent access to company data.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees"&gt;VentureBeat&lt;/a&gt; · &lt;a href="https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork"&gt;Linux bug enables sandbox escape in Claude Cowork&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 9, 16:41&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Dark Reading reports a Linux bug that lets an attacker break out of the sandbox in Anthropic's Claude Cowork and quietly run code on the user's machine. Two sources cover it. The summaries seen give no detail on the bug or on whether it has been patched.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows that the sandboxes around desktop AI agents are a real attack surface, so verify patch status before giving agents access to endpoints.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork"&gt;Dark Reading&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images"&gt;'Dolos' attack hides malicious instructions inside images to derail AI agents&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 9, 17:58&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Dark Reading describes a steganographic variant of prompt injection that embeds instructions in images. The summary calls it the next, obfuscated phase of attacks that can derail AI agents. It gives no details on affected models or tests.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Text filtering will not catch instructions hidden in images, which complicates defenses for agents that process screenshots or documents.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images"&gt;Dark Reading&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/09/business/dealbook/china-spies-and-ai.html"&gt;CIA reportedly gives US companies classified intelligence on Chinese AI rivals&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 9, 13:49&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;NYT DealBook reports the CIA is furnishing US companies with classified intelligence on Chinese AI competitors amid the race to dominate the technology. The summary does not name the companies or say what is shared.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It signals that the US government now treats AI competition as a national-security contest, which affects export controls and how AI vendors work with intelligence agencies.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/09/business/dealbook/china-spies-and-ai.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://openai.com/index/mazda-openai-automotive-design-astra"&gt;Mazda and OpenAI test AI agents for automotive design with 'Astra' (vendor announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 9, 17:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;OpenAI says it is working with Mazda on AI agents that use simulations to test crash components and improve aerodynamics. The work also informs future research. The results and claims are OpenAI's, and the summary gives no metrics.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A first-party case study of agents moving into engineering workflows, and a hint at where OpenAI is selling enterprise agents.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://openai.com/index/mazda-openai-automotive-design-astra"&gt;OpenAI News (vendor)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"&gt;Four glibc flaws disclosed, including a 26-year-old privilege escalation (CVE-2026-136270)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 9, 15:54&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The GNU C Library maintainers disclosed four vulnerabilities on December 8. CVE-2026-136270 (CVSS 7.8) dates to glibc 2.2 and lets a local attacker gain elevated privileges through setuid programs. Another, present since glibc 2.0, may allow code execution with an application's permissions. Fixed packages are out for Ubuntu and Debian.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;glibc ships on nearly every Linux system, so patch shared hosts and multi-user systems first, where local privilege escalation matters most.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"&gt;The Hacker News&lt;/a&gt; · &lt;a href="https://cybersecuritynews.com/26-year-old-linux-glibc-security-flaws/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html"&gt;Researchers chain four gVisor flaws to escape the container sandbox and gain host root&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 9, 13:40&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Researchers at Xint showed that four vulnerabilities in Google's gVisor sandbox let a malicious container image break out and run code as root on the host. The escape worked in gVisor's default configuration, and the last fix shipped last week. Two sources cover it.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Anyone running untrusted workloads on gVisor should confirm they have the latest release, since the sandbox boundary can be defeated.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/saas/2026/12/09/cloudflare-hikes-r2-storage-prices-23-keeps-egress-free/5315545"&gt;Cloudflare raises R2 storage prices 23% but keeps egress free&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 9, 15:03&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Cloudflare blames hardware costs for the increase. New subscribers pay more from January and existing customers from March.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Rising hardware costs are now reaching cloud storage list prices, so review budgets for anything on R2.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/saas/2026/12/09/cloudflare-hikes-r2-storage-prices-23-keeps-egress-free/5315545"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/on-prem/2026/12/09/microsoft-issues-a-hotpatch-for-a-hotpatch-on-the-same-day/5315494"&gt;Microsoft issues a hotpatch for a hotpatch on the same day&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 9, 14:23&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;An October certificate update left some Windows Server 2025 systems without December's RCE fix. Microsoft released a follow-up hotpatch to cover them.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;If you run hotpatch-enabled Windows Server 2025, check that the RCE fix actually applied, given the exploitation already underway this week.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/on-prem/2026/12/09/microsoft-issues-a-hotpatch-for-a-hotpatch-on-the-same-day/5315494"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/security/2026/12/09/uk-plans-new-powers-to-keep-suspected-hackers-on-a-tight-leash/5315534"&gt;UK plans Computer Misuse Act overhaul: tighter controls on suspected hackers, statutory defense for security research&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 9, 13:01&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The Register reports the UK plans new powers to keep suspected hackers on a tight leash. The overhaul also promises a statutory defense for legitimate security research. The summary does not give a timeline.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A research defense in the law would reduce legal risk for security teams and researchers.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/security/2026/12/09/uk-plans-new-powers-to-keep-suspected-hackers-on-a-tight-leash/5315534"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/09/us/kodak-return-microfilm-document-storage.html"&gt;Kodak revives microfilm, citing concern over cyberattacks and data loss&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 9, 17:08&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A new range goes on sale in 2027, with Kodak promising centuries of preservation without software updates. NYT says renewed interest in analog records is driven by digital wariness. Two sources cover it.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a small but telling sign that resilience concerns are driving demand for offline, air-gapped records.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/09/us/kodak-return-microfilm-document-storage.html"&gt;NYT Business&lt;/a&gt; · &lt;a href="https://www.theregister.com/off-prem/2026/12/09/kodak-brings-microfilm-back-into-the-picture/5315609"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/09/business/dealbook/defense-tech-amca-fundraise.html"&gt;Defense tech start-up Amca raises $960 million and strikes Army deal to re-engineer military parts&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 9, 13:30&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The two-year-old company manufactures components for big weapons systems. The Army deal is for re-engineering military parts. NYT DealBook reports the round alongside the deal.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A near-billion-dollar raise by a two-year-old company shows how much capital is flowing into defense manufacturing and supply-chain startups.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/09/business/dealbook/defense-tech-amca-fundraise.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/09/europe-is-arming-itself-for-a-trade-fight-with-china-will-it-pull-the-trigger"&gt;EU is set to unveil a China trade package; analysts ask whether it will use it&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 9, 17:23&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The European Commission's new trade measures aim to reduce dependence on China and deter economic coercion. They include an anti-coercion 'kill switch' and connected-car security rules. Euronews says effectiveness depends on businesses' willingness to diversify and governments' appetite for confrontation.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It could reshape sourcing and compliance for tech and automotive firms operating in Europe.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/09/europe-is-arming-itself-for-a-trade-fight-with-china-will-it-pull-the-trigger"&gt;Euronews Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/09/putin-decree-lets-state-seize-russian-data-centres-that-refuse-to-share-capacity"&gt;Putin decree lets the state seize Russian data centres that refuse to share capacity&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 9, 14:20&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Data centre owners must hand over 10% of their capacity within 24 hours if a government commission orders it, to keep state-approved sites online during internet shutdowns. The decree follows Ukrainian drone strikes on Yandex, Sberbank and VK facilities.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows data centres are now treated as strategic wartime infrastructure, which is a risk factor for any operator in the region.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/09/putin-decree-lets-state-seize-russian-data-centres-that-refuse-to-share-capacity"&gt;Euronews Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/off-prem/2026/12/09/ai-appetite-pushes-colocation-revenue-past-20b-a-quarter/5315615"&gt;AI demand pushes colocation revenue past $20B a quarter&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 9, 17:45&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Hyperscalers account for 42% of the market. Growth is accelerating and wholesale leasing is gaining ground.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a concrete read on AI infrastructure demand, building on this week's $14.5B Samsung cooling deal.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/off-prem/2026/12/09/ai-appetite-pushes-colocation-revenue-past-20b-a-quarter/5315615"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://venturebeat.com/technology/the-saaspocalypse-has-winners-snowflake-databricks-and-crowdstrike-soar-while-buyers-cut-customer-service-and-design-software"&gt;'SaaSpocalypse' has winners: Snowflake, Databricks and CrowdStrike gain while buyers cut seat-priced apps&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 9, 15:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;VentureBeat says AI is dividing the software industry. Vendors selling the data platforms AI agents run on, or the security around those agents, are pulling ahead. Application vendors with per-seat pricing are under pressure from customers and investors.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows where software spending and valuations are moving, which matters for vendor selection and consolidation.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://venturebeat.com/technology/the-saaspocalypse-has-winners-snowflake-databricks-and-crowdstrike-soar-while-buyers-cut-customer-service-and-design-software"&gt;VentureBeat&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"&gt;AI app funding: Hercules raises $41M for business vibe coding; Astrocade says it quietly raised $60M&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 9, 17:33&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Hercules, founded by the person who sold Fig to Amazon and backed by General Catalyst and a16z, wants businesses to replace off-the-shelf software with AI-generated custom apps. Sequoia-backed Astrocade says it has tripled to 15 million monthly users and raised another $60 million. It faces rivals Roblox and Google.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Both rounds show investor appetite for AI-built software, which is the same shift pressuring seat-priced SaaS.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"&gt;TechCrunch (Hercules)&lt;/a&gt; · &lt;a href="https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/"&gt;TechCrunch (Astrocade)&lt;/a&gt;&lt;br&gt;
 &lt;/p&gt;</content>
   </entry>
 </feed>
