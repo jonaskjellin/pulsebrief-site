@@ -5,7 +5,135 @@
   <link href="https://jonaskjellin.github.io/pulsebrief-site/feed.xml" rel="self"/>
   <link href="https://jonaskjellin.github.io/pulsebrief-site/"/>
   <id>https://jonaskjellin.github.io/pulsebrief-site/</id>
-  <updated>2026-12-15T12:36:15.821Z</updated>
+  <updated>2026-12-16T01:04:39.368Z</updated>
+  <entry>
+    <title>Morning — Dec 16, 2026</title>
+    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-16-morning.html"/>
+    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-16-morning.html</id>
+    <updated>2026-12-16T01:04:39.368Z</updated>
+    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Morning Pulse&lt;/h1&gt;&lt;br&gt;
+&lt;em&gt;Mon, Dec 14, 18:00 → Tue, Dec 15, 07:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"&gt;Popup Maker WordPress plugin's notification feed hijacked in supply-chain attack&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 14, 22:56&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Attackers abused the official notification feed of the Popup Maker WordPress plugin to distribute malicious JavaScript to sites running it. The goal was to backdoor WordPress websites. The sources do not give the number of affected sites.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The attack came through a trusted update channel rather than a code flaw, so patching alone would not have stopped it. Anyone running WordPress should check sites using Popup Maker.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528"&gt;NemesIIS fallout widens: Chinese-speaking actors hit NASA, DOE and other agencies, going from break-in to SYSTEM in under 13 hours&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 14, 22:15&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Register reports that Chinese-speaking attackers used the ARTEX kit and the NemesIIS flaw to compromise NASA, the Department of Energy and other agencies. They went from initial access to a webshell and SYSTEM-level execution in under 13 hours. Dark Reading says this is one of several campaigns hitting the same critical Microsoft vulnerability, and Ars Technica calls it one of the most critical Windows vulnerabilities ever and says it keeps getting hammered.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This updates the earlier NemesIIS coverage with named high-value victims and a very fast attack timeline. Any IIS estate should be patched now.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528"&gt;The Register&lt;/a&gt; · &lt;a href="https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks"&gt;Dark Reading&lt;/a&gt; · &lt;a href="https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/"&gt;Ars Technica&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://therecord.media/ransomware-kazu-morocco-arrest"&gt;Kazu ransomware suspect arrested in Morocco after US and New Zealand take down infrastructure&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 14, 21:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;An alleged key operator of the Kazu ransomware gang was arrested in Morocco after several law enforcement agencies dismantled the group's operation over the weekend. The US and New Zealand were involved in taking down the infrastructure.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This is the second ransomware takedown with an arrest in a few days, after Akira, and shows sustained law-enforcement pressure.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://therecord.media/ransomware-kazu-morocco-arrest"&gt;The Record&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans"&gt;China-linked StormBamboo phishes Tibetans using Nepal-Tibet flood disaster lure&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 14, 21:49&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;StormBamboo sent spear-phishing emails exploiting the deadly Nepal-Tibet floods. The malware chain delivers the Sliver C2 implant to Tibetan targets.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Nation-state actors keep turning disasters into lures against civil-society targets, and the use of Sliver shows how widely open-source C2 frameworks are used.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans"&gt;Dark Reading&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/"&gt;Critical Python fastcore flaw still unpatched five months after disclosure, with PoC public&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 14, 20:32&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer. Proof-of-concept exploit code is available. The summary does not say whether it is being exploited.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A public exploit for an unpatched, widely used library is a supply-chain exposure to check for in Python dependencies now.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://openai.com/index/meet-skydive"&gt;OpenAI unveils Skydive, a ChatGPT agent that sees and operates your Mac in real time (vendor announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 14, 19:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;OpenAI's Skydive is built into the ChatGPT macOS desktop app. It watches the screen through a continuous live video feed and operates the mouse and keyboard on typed or voice instructions, which the user can guide while it works. The Register notes it streams your screen to OpenAI's model.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This is a first-party step toward persistent computer-use agents, and it raises privacy and endpoint-control questions for any organisation with Macs.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://openai.com/index/meet-skydive"&gt;OpenAI News&lt;/a&gt; · &lt;a href="https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime"&gt;VentureBeat&lt;/a&gt; · &lt;a href="https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control"&gt;DeepSeek releases V4.1-Flash-1214 as open weights under MIT license, trained on Nvidia GPUs and Huawei NPUs&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 14, 18:32&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;DeepSeek released the model on December 14. It is a mid-cycle upgrade to its fast multimodal family and includes autonomous desktop control. The Register reports it was trained on a mix of Nvidia GPUs and Huawei NPUs, so DeepSeek has not dropped Nvidia hardware.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A permissively licensed open-weights agentic model from China, with Huawei silicon in training, bears on both the capability race and export-control debates.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control"&gt;VentureBeat&lt;/a&gt; · &lt;a href="https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"&gt;Anthropic reports disrupting use of Claude in a deceptive recruitment operation for Russia's war in Ukraine (vendor announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 15, 01:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Anthropic published a report on how Claude was used in an operation that deceptively recruited foreign nationals for Russia's war against Ukraine. It also describes how the company responded.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This is a first-party threat-intelligence disclosure on state-linked misuse of a frontier model.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"&gt;Anthropic News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.anthropic.com/news/policy-principles-embedded-evaluators"&gt;Anthropic proposes seven principles for embedding independent evaluators inside frontier AI companies (vendor announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 15, 01:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Anthropic's policy post sets out seven principles for laws that would place independent evaluators inside frontier AI labs. They cover access, independence, public reporting and government action. OpenAI also published a related piece, Dean Ball's 'Is insurance the answer?', on insurers using independent assessments to price the risk of losing control of frontier agents.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Two labs are now publicly shaping how external oversight of frontier AI could work, which is a signal of future regulation.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.anthropic.com/news/policy-principles-embedded-evaluators"&gt;Anthropic News&lt;/a&gt; · &lt;a href="https://openai.com/index/is-insurance-the-answer"&gt;OpenAI News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://openai.com/index/enterprise-ai-in-2027"&gt;OpenAI says enterprise AI use more than doubled in 2026 and the gap between companies is widening (vendor announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 15, 07:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;OpenAI says enterprise AI use more than doubled in 2026 and agents spread across industries. Its post looks at how frontier firms work with AI and how to prepare for agentic enterprises in 2027. The figures are OpenAI's own and are framed as marketing.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a vendor view of enterprise adoption and the widening gap between leaders and laggards.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://openai.com/index/enterprise-ai-in-2027"&gt;OpenAI News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523"&gt;Meta is tearing books apart to scan them for AI training data&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 14, 23:02&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Register reports that Meta is physically ripping books apart to scan them as it tries to catch up with AI rivals, following a path Anthropic took. The report does not give volumes or legal details.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows how hard labs are competing for high-quality training data, and the practice is likely to draw copyright scrutiny.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.wired.com/story/a-child-safety-bill-would-make-using-encryption-a-liability-for-companies/"&gt;STOP CSAM Act, attached to a defense bill, would make encryption a liability for platforms&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 14, 18:55&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Wired reports the STOP CSAM Act is attached to a defense bill the House hopes to pass this week. It would let survivors sue platforms for reckless conduct, but it may push companies to scan encrypted files.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A fast-moving vehicle for rules that could undermine end-to-end encryption would affect every product handling private communications and files.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.wired.com/story/a-child-safety-bill-would-make-using-encryption-a-liability-for-companies/"&gt;Wired Security&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603"&gt;Cloudflare says there aren't enough CPUs for agents, brings its serverless platform on-prem for big buyers&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 15, 04:44&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Cloudflare argues the world lacks the CPU capacity to run AI agents and wants to use customers' own compute. It is bringing its serverless platform on-premises, but only for large customers. This is vendor positioning.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a sign that infrastructure vendors are reshaping architectures around agent workloads.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/virtualization/2026/12/15/red-hats-latest-vm-migration-kit-targets-microsofts-hyper-v/5316610"&gt;Red Hat's new VM migration kit targets Hyper-V as well as VMware (vendor announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 15, 06:52&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Red Hat released its latest virtual machine migration tooling, which now covers Microsoft's Hyper-V along with VMware.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Hypervisor migration remains a live issue and Red Hat is widening its pitch beyond VMware refugees.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/virtualization/2026/12/15/red-hats-latest-vm-migration-kit-targets-microsofts-hyper-v/5316610"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/personal-tech/2026/12/14/memory-price-relief-could-arrive-in-early-2027-as-device-demand-slumps/5316466"&gt;Memory price relief could arrive in early 2027 as device demand slumps&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 14, 18:40&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A Korean forecaster expects NAND prices to decline in Q1 and DRAM in Q2 2027. Cheaper PCs and phones may take longer to follow.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Memory costs have been a hardware-budget pressure, and this gives a rough timeline for relief.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/personal-tech/2026/12/14/memory-price-relief-could-arrive-in-early-2027-as-device-demand-slumps/5316466"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/legal/2026/12/14/afrinic-exits-receivership-as-court-finds-election-results-stand/5316562"&gt;AFRINIC exits receivership after court finds election results stand&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 15, 00:39&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Africa's regional internet registry is out of receivership after a court upheld its election results. It still faces 40 unresolved court cases.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Governance of a regional internet number registry affects IP address allocation across Africa.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/legal/2026/12/14/afrinic-exits-receivership-as-court-finds-election-results-stand/5316562"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html"&gt;White House aides helped reassure Nvidia about Jensen Huang amid the China chip scandal&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 15, 03:29&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The NYT reports that Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance's national security adviser, spoke with a lawyer advising Nvidia's board. The report is based on people with knowledge of the conversations. It continues the Nvidia export-control and Megaspeed story.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Direct White House involvement in a corporate governance question at the leading AI chip maker raises the stakes on export-control policy.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html"&gt;NYT Technology&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/15/forecast-topping-revenue-from-oracle-unable-to-ease-ai-concerns"&gt;Oracle beats forecasts but fails to ease investor concerns about AI&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 15, 06:37&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Oracle reported better-than-expected earnings and revenue for fiscal Q2. Investors remain cautious about AI spending and returns.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A strong beat did not lift sentiment, which suggests AI-infrastructure worries are running ahead of the earnings.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/15/forecast-topping-revenue-from-oracle-unable-to-ease-ai-concerns"&gt;Euronews Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html"&gt;Trump Media shareholders approve merger with nuclear fusion firm TAE Technologies&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 14, 23:29&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Shareholders of Trump Media, the parent of Truth Social, approved the merger with TAE Technologies. It comes at a time of financial strain for Trump Media.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A social media company merging with a fusion developer is an unusual pivot that also bears on the energy and AI-power narrative.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/14/business/sports-betting-states-cftc-prediction-markets.html"&gt;Two dozen state attorneys general sue CFTC over prediction market and sports betting rule&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 15, 03:31&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The states are challenging the Commodity Futures Trading Commission's authority over sports betting in an escalating national legal battle. The suit targets the CFTC's new prediction market rule.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The outcome could decide who regulates fast-growing prediction markets, a regulatory fight with big consequences for fintech and betting platforms.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/14/business/sports-betting-states-cftc-prediction-markets.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html"&gt;G20 summit in Miami overshadowed by fears of new US tariffs on China, Canada and the EU&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 14, 20:18&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The two-day summit is expected to be dominated by concern that President Trump will impose more tariffs. China, Canada and the European Union are the likely targets.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Tariff escalation among major trading partners would hit supply chains and tech hardware costs.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/14/meps-back-made-in-europe-car-rules-despite-chinese-retaliation-threats"&gt;European Parliament backs 'Made in Europe' rules despite Chinese retaliation threats&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 14, 19:27&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;MEPs widened the scope so products from Japan and South Korea can qualify for public contracts and support schemes. In other strategic sectors, only goods made in the EU, UK and EFTA countries will count.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This is EU industrial policy tilting procurement away from Chinese suppliers, and it invites retaliation.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/14/meps-back-made-in-europe-car-rules-despite-chinese-retaliation-threats"&gt;Euronews Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/14/business/china-retail-sales-slump.html"&gt;China's consumers hold back as subsidy effects fade&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 15, 03:28&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The NYT reports that the waning effect of government subsidies is exposing the depth of China's domestic economic troubles, with retail sales sluggish despite official efforts to encourage spending.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Weak Chinese demand affects global supply chains and the hardware and consumer-tech markets that depend on it.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/14/business/china-retail-sales-slump.html"&gt;NYT Business&lt;/a&gt;&lt;br&gt;
+&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Evening — Dec 15, 2026</title>
     <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-15-evening.html"/>
@@ -1880,129 +2008,6 @@
 &lt;p&gt;Founded by crypto entrepreneur Mokhtar Bacha, Formal limits agent actions at the network layer and has quickly signed big-name customers, according to TechCrunch. Separately, Kora Security emerged from stealth with $20M to pair forward-deployed engineers with an AI agent builder and evaluation infrastructure.&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Funding is flowing to AI-agent security controls, which is a signal for where the vendor market is heading.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/"&gt;TechCrunch&lt;/a&gt; · &lt;a href="https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/"&gt;SecurityWeek&lt;/a&gt;&lt;br&gt;
-&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Afternoon — Dec 8, 2026</title>
-    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-08-afternoon.html"/>
-    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-08-afternoon.html</id>
-    <updated>2026-12-08T22:21:24.131Z</updated>
-    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Afternoon Pulse&lt;/h1&gt;&lt;br&gt;
-&lt;em&gt;Tue, Dec 8, 07:00 → Tue, Dec 8, 13:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/"&gt;Fortra revokes all Cobalt Strike license keys after 'AI-driven cybersecurity event'&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 8, 08:36&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Fortra took the Cobalt Strike download server offline and revoked all license keys after what it called an 'AI-driven cybersecurity event'. The characterization comes from Fortra's own statement. The summary seen does not say what was accessed or whether keys were stolen. Cobalt Strike is a widely used red-team tool that is also heavily abused by ransomware crews.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Mass license revocation for a core offensive-security tool disrupts red teams and may be aimed at cutting off abuse, so check your own licensing status.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/"&gt;Update: CISA puts the Exchange zero-day in KEV and orders agencies to mitigate by Thursday&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 8, 07:10&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;CISA added CVE-2026-145693 (CVSS 9.3), a spoofing flaw in on-premises Exchange Server, to its Known Exploited Vulnerabilities catalog on Monday. Federal agencies must mitigate by Thursday. This builds on yesterday's Microsoft warning, which came with workarounds but no patch.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The KEV listing confirms broad active exploitation, so on-prem Exchange admins should apply the mitigations now and review mailbox access logs.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/"&gt;BleepingComputer&lt;/a&gt; · &lt;a href="https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/"&gt;Australia Post discloses breach affecting 5 million customers and 335,000 current and former employees&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 8, 10:57&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Australia Post said attackers stole data on 5 million customers and 335,000 current and former employees. The summary seen does not say what data types were taken, how the attackers got in, or who is responsible.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A national postal operator holding data on a large share of the population creates fraud and phishing exposure at scale.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/"&gt;Woolworths shuts down website and online shopping after new breach&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 8, 08:53&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Australia's largest supermarket chain took its website and online shopping offline after seeing criminal activity across additional systems. Stores remain open. The Register ties this to the earlier loyalty-scheme data breach, so it appears to be a second wave. The summaries seen do not give the scope of the new intrusion.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A second incident days after the first suggests attackers still had access, and Australian retail and logistics are being hit in close succession.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/"&gt;BleepingComputer&lt;/a&gt; · &lt;a href="https://www.theregister.com/security/2026/12/08/supermarket-chain-takes-itself-offline-after-seeing-criminal-activity-across-additional-systems/5315202"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html"&gt;Update: HashiCorp restricts releases and urges users to pause automated Terraform and Vault upgrades&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 8, 09:48&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;HashiCorp limited new software releases and told users to avoid automated upgrades of Terraform, Vault and its other products. This follows last week's attack, in which its own automation accounts were used to run credential-stealing code in its repositories. This is vendor-originated guidance. The summary seen is truncated on whether any tampered releases have been identified.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The vendor has now confirmed the hold on upgrades, so pin versions in CI pipelines until key-rotation guidance arrives.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/"&gt;South Africa's port operator races to restore container terminals after cyberattack&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 8, 13:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Transnet Port Terminals said a key operating system was taken offline after the attack and that it is working to restore container terminal operations. Two sources cover the incident. The summary seen does not name the attacker or give a restoration timeline.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Port terminal outages ripple through regional shipping and supply chains, adding to the run of operational-technology disruptions this week.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html"&gt;The New York Times sues SpaceX's AI unit for copyright infringement&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 8, 07:32&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The Times filed suit over the alleged unauthorized use of its news articles to develop and deploy generative AI. NYT describes it as its latest legal challenge on this issue. The summary seen does not give the damages sought or the court.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Another major publisher is going after a frontier-model developer, which raises the legal risk around training data for every model vendor.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"&gt;OpenAI customer story: Perplexity runs on GPT-6 Astra and GPT-6 Sol, builds with Codex and Daybreak (vendor content)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 8, 09:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;OpenAI published a customer story saying Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while Perplexity engineers build software with Codex and Daybreak. This is first-party marketing content. The summary seen gives no performance figures, and it is mainly a signal about OpenAI's current model lineup and tooling.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A vendor-run reference account tells you which OpenAI models and tools are in production at a major AI search company.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"&gt;OpenAI News (vendor)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/"&gt;Ex-Anthropic researcher says frontier labs engage in 'safety theater' and builds an alternative testing approach&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 8, 09:53&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Wired profiles Denis Shilov, a former Anthropic researcher who argues frontier labs are doing 'safety theater' rather than proper security testing. He has built an alternative. The summary seen does not describe how it works or whether any lab has adopted it.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It adds outside pressure on how AI models are red-teamed, which bears on how much to trust lab safety claims.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/"&gt;Wired AI&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"&gt;Six-month-old Inco raises $45M to use AI agents to speed up AI inference&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 8, 12:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Inco uses AI agents to make other AI run faster and cheaper. Its research is published freely, so it is betting its engineering know-how will keep it ahead, since the chips it needs are expensive. The summary seen does not name the investors.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Inference cost is the main constraint on AI deployment, and agent-driven optimization is a growing approach to it.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/08/eu-brings-amazon-and-microsoft-cloud-services-under-big-tech-rules"&gt;EU designates AWS and Microsoft Azure as DMA gatekeepers&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 8, 11:26&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The European Commission named Amazon Web Services and Microsoft Azure as 'gatekeepers' under the Digital Markets Act. The two companies have six months to comply with rules aimed at improving competition in cloud services.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a direct regulatory change for the two largest cloud platforms, with possible effects on lock-in, egress terms and interoperability.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/08/eu-brings-amazon-and-microsoft-cloud-services-under-big-tech-rules"&gt;Euronews Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/public-sector/2026/12/08/uk-gives-social-media-giants-until-may-26-to-boot-out-under-16s/5315248"&gt;UK gives social media platforms until May 26 to remove under-16s&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 8, 12:03&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The UK is requiring platforms, including Discord and Pinterest, to boot out under-16s by May 26. Many adults will also have to go through age checks. The summary seen does not detail enforcement or penalties.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It forces age-verification build-outs at scale, with privacy and compliance consequences for any platform with UK users.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/public-sector/2026/12/08/uk-gives-social-media-giants-until-may-26-to-boot-out-under-16s/5315248"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html"&gt;Linux kernel project issued 2,300+ CVE notices in two weeks, including a 9-year-old TCP port hijack flaw&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 8, 12:20&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Between November 24 and December 7 the kernel project issued more than 2,300 CVE notices. One of them, CVE-2026-143532, lets an unprivileged local user take over a TCP port that another user's service is listening on. This follows yesterday's disclosure of the TCP hijack bug. The summary seen does not mention active exploitation.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The CVE volume is a patch-triage problem for anyone running Linux at scale, and the TCP flaw affects multi-user hosts and containers.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html"&gt;Google releases Android 18 Beta 1 with NFC relay attack protections and a Rust PNG codec (vendor announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 8, 11:49&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Google previewed the next major Android release. It adds protections against NFC relay attacks, which criminals use to collect live card data and transmit it in real time. It also moves PNG decoding in the Skia graphics library to Rust.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It continues the shift to memory-safe code in core platform components and adds a defense against contactless-payment fraud.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html"&gt;WhatsApp rolls out optional on-device Scam Alert, keeping end-to-end encryption intact (vendor announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 8, 08:44&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Meta's WhatsApp is releasing Scam Alert, which warns users when a message from an unknown sender may be a scam. It pauses the chat and shows details such as where the sender is messaging from. WhatsApp says the detection runs on the device.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a large-scale anti-fraud feature built to work without breaking encryption, which is a design pattern other messaging apps may follow.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/"&gt;Hacker News debate: 'Local LLM development is here?'&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 8, 12:43&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A post arguing local LLM development has arrived drew 169 points and 200 comments on Hacker News. The summary seen gives no technical detail, and the discussion count suggests developers are actively debating it.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The strong engagement indicates interest in running models locally, a possible alternative to rising API prices.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/"&gt;klabbet blog (via Hacker News)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/08/qatarenergy-turns-to-us-lng-as-hormuz-crisis-puts-pressure-on-global-energy-markets"&gt;Hormuz disruption pushes QatarEnergy toward US LNG&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 8, 09:06&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Disruption in the Strait of Hormuz is changing where countries buy their energy. An economist speaking at the Doha Forum warned of mounting economic costs and no lasting solutions to the crisis.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Energy supply shocks feed inflation and rate expectations, which affect financing costs and tech and data-center spending.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/08/qatarenergy-turns-to-us-lng-as-hormuz-crisis-puts-pressure-on-global-energy-markets"&gt;Euronews Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/08/airline-profits-set-to-plunge-despite-passenger-traffic-rebound"&gt;Airline profits set to plunge in 2027 despite passenger traffic rebound&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 8, 11:41&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The industry trade association said traffic should edge up to about 5.1 billion passengers next year. Persistently high fuel costs will drag profits down.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a read-through on the energy-cost shock hitting a major sector.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/08/airline-profits-set-to-plunge-despite-passenger-traffic-rebound"&gt;Euronews Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/"&gt;Cybersecurity M&amp;amp;A: 31 deals announced in November&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 8, 12:53&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;SecurityWeek's roundup says CrowdStrike, Palo Alto Networks, IBM, Cogent and Cohere announced significant cybersecurity deals last month. The summary seen gives no deal values.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Steady consolidation changes the vendor landscape and affects security buying decisions.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/08/business/leapmotor-stellantis-fiat-ev-china.html"&gt;China's Leapmotor T03 becomes Italy's best-selling EV, 27 months after arriving&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 8, 11:01&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;NYT reports the tiny T03 has quickly overtaken local brands in Italy, home to Fiat, which is 127 years old. The story uses it to explain why Chinese electric cars are so popular in Europe. Stellantis is part of the story as Leapmotor's partner.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows Chinese EV makers taking share in European home markets, with trade and industrial policy implications.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/08/business/leapmotor-stellantis-fiat-ev-china.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/databases/2026/12/08/ecc-you-later-sap-users-prepare-to-sail-past-2027-support-deadline/5315236"&gt;SAP users prepare to sail past the 2027 ECC support deadline&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 8, 12:52&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A user group chief tells The Register that paying somewhat more for extended support beats botching a massive migration. Many customers are choosing to stay on ECC rather than hit the 2027 cutoff.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It points to enterprise IT budgets favoring support extensions over rushed ERP migrations, which affects SAP's roadmap and customer leverage.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/databases/2026/12/08/ecc-you-later-sap-users-prepare-to-sail-past-2027-support-deadline/5315236"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html"&gt;Attack on Pakistan's Reko Diq mine threatens foreign-investment push&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 8, 12:24&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A brutal attack on the Reko Diq copper and gold project could undermine Pakistan's efforts to attract investment from the US and others. NYT asks whether Islamabad can deliver on its pledge to protect the industry.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Security risk at a flagship critical-minerals project affects Western supply-chain diversification plans.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html"&gt;NYT Business&lt;/a&gt;&lt;br&gt;
 &lt;/p&gt;</content>
   </entry>
 </feed>
