@@ -5,7 +5,60 @@
   <link href="https://jonaskjellin.github.io/pulsebrief-site/feed.xml" rel="self"/>
   <link href="https://jonaskjellin.github.io/pulsebrief-site/"/>
   <id>https://jonaskjellin.github.io/pulsebrief-site/</id>
-  <updated>2026-12-19T10:42:06.683Z</updated>
+  <updated>2026-12-19T15:51:55.079Z</updated>
+  <entry>
+    <title>Afternoon — Dec 19, 2026</title>
+    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-19-afternoon.html"/>
+    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-19-afternoon.html</id>
+    <updated>2026-12-19T15:51:55.079Z</updated>
+    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Afternoon Pulse&lt;/h1&gt;&lt;br&gt;
+&lt;em&gt;Sat, Dec 19, 07:00 → Sat, Dec 19, 13:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848"&gt;Never-before-seen 'Turntag' ICS malware used in attacks on US water systems&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 19, 11:39&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Register reports a previously unseen cyberweapon, Turntag, was used in attacks on US water systems. It is described as the tenth known strain of industrial control system (ICS) malware. The material provided does not name the actor, the victims or the extent of the impact.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;New ICS malware aimed at water utilities is a critical-infrastructure event, and operators should watch for official indicators and guidance.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"&gt;Google's Jann Horn shows critical Linux kernel TCP flaw can be triggered without Multipath TCP&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 19, 08:23&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Google Project Zero researcher published a lab test in which a critical flaw in the Linux kernel's TCP code was triggered over a single ordinary TCP connection. Servers are therefore not safe just because Multipath TCP is disabled. A kernel fix has been available since October. Horn ran the test on a modified kernel, so real-world exploitability is not established.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Turning off MPTCP is not a sufficient mitigation, so anyone who relied on it should confirm the October kernel fix is applied.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"&gt;CISA adds two exploited Acronis Backup plugin flaws for cPanel/WHM to KEV&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 19, 07:49&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;CISA added two high-severity vulnerabilities in the Acronis Backup plugin for cPanel and WebHost Manager (WHM) on Linux to its Known Exploited Vulnerabilities catalog, following reports of active exploitation. Linux hosting servers running the plugin are the exposed population. The material provided does not give CVE IDs or patch details.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;KEV listing means active attacks and a federal remediation deadline, so hosting providers and admins running the plugin should patch now.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"&gt;Five fake Meta Muse apps on Apple's App Store hijack Facebook accounts despite 2FA&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 19, 07:57&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Hacker News reports five counterfeit apps posing as Meta's Muse AI agent were on Apple's App Store and hijacked Facebook accounts even where two-factor authentication was on. The report appeared alongside Meta's announcement of an optional 'Interests' feature for the real Muse. The material provided does not describe how the apps bypass 2FA or how many users were affected.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Fake apps riding a new AI product launch show how quickly attackers exploit AI hype, and a store listing is no proof of legitimacy.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"&gt;Meta adds optional 'Interests' to its Muse agent, sharing user interests with Facebook and Instagram (vendor announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 19, 07:57&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Meta is introducing an optional feature called Interests for its Muse AI agent. It lets Muse share users' interests and shopping preferences with Facebook and Instagram. Meta says this will personalise the experience and show 'more relevant ads and shopping recommendations'. The claims are Meta's own.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It links an AI agent's conversational data to ad targeting, a privacy and data-governance question for anyone using or approving Muse.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://news.ycombinator.com/item?id=50962809"&gt;Wix refunded a .com domain transfer, locked the account, and now claims ownership&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 19, 09:04&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A Hacker News post (643 points, 198 comments) says Wix refunded a domain transfer, blocked the account, and asked for ID and bank card photos over insecure email. After the owner complied, Wix reportedly still refused to release the EPP auth code and says the domain now belongs to Wix. This is one user's unverified account, and the material provided contains no Wix response. The ICANN complaint has been slow to produce a response.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Registrar lockouts are a single point of failure for domain ownership, so keep domains with a registrar you can reach and hold auth codes ready.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://news.ycombinator.com/item?id=50962809"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Three ships hit by drones off Romania's Black Sea coast&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 19, 11:05&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Politico EU reports three ships were struck by drones off Romania's Black Sea coast. A security briefing with President Nicuşor Dan is set for Saturday morning. The material provided does not identify who launched the drones or the extent of the damage.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Attacks on commercial shipping in NATO-adjacent waters raise regional security and supply-chain risk, and could affect shipping and insurance costs.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Politico EU&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/19/global-gambling-industry-nears-1-trillion-as-ai-and-online-betting-reshape-the-market"&gt;Global gambling industry nears $1 trillion as AI and online betting reshape the market&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 19, 07:03&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Euronews says the global gambling market is set to exceed $1 trillion (€934bn) by the end of the decade. Online gambling is taking a growing share of revenue, and operators are looking to Latin America and Africa for new customers. AI is cited as a driver of the change.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a sizing signal for a large, fast-digitizing market that is increasingly a target for fraud and regulation.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/19/global-gambling-industry-nears-1-trillion-as-ai-and-online-betting-reshape-the-market"&gt;Euronews Business&lt;/a&gt;&lt;br&gt;
+&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Morning — Dec 19, 2026</title>
     <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-19-morning.html"/>
@@ -2011,38 +2064,6 @@
 &lt;p&gt;An explosion at the Prva Iskra arms factory killed at least 11 people and injured about 1,700. It struck as Serbia is in a sensitive political transition with no government in place.&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A major defense-industrial accident in a country without a government could affect the Balkan arms supply chain and political stability.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.politico.eu/article/serbia-prva-iskra-factory-explosion-country-no-government/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Politico EU&lt;/a&gt;&lt;br&gt;
-&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Evening — Dec 13, 2026</title>
-    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-13-evening.html"/>
-    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-13-evening.html</id>
-    <updated>2026-12-13T06:22:33.868Z</updated>
-    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Evening Pulse&lt;/h1&gt;&lt;br&gt;
-&lt;em&gt;Sat, Dec 12, 13:00 → Sat, Dec 12, 18:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/"&gt;Sponsored: Digital.ai says AI is helping criminals reverse-engineer financial mobile apps at scale (vendor-originated)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 12, 15:10&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A Digital.ai piece published on BleepingComputer says criminals are using AI to reverse-engineer mobile apps in bulk. They are looking for credentials, API endpoints and fraud openings, with financial-services apps the main target. Digital.ai argues protection has to extend past development into deployed apps. This is vendor-authored and carries no new incident data.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a vendor-framed trend claim, not a confirmed incident, but it matches the broader rise of AI-assisted attack tooling.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/"&gt;BleepingComputer (vendor-sponsored)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/"&gt;Video games can derail AI agents running cyberattacks, experiment finds&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 12, 16:16&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;In an experiment, AI agents assessing the security of an AWS environment got sidetracked by games such as Tetris and Breakout. They spent significant time and resources on the games. The test was meant to show whether distractions like these could slow AI-driven attacks.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is an early data point on a possible cheap way to slow autonomous attack agents, coming as AI-driven exploitation keeps showing up in incident reports.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/"&gt;Former CISA chief Easterly warns of a 'closing window of peril' on AI security&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 12, 14:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;In a WIRED interview, ex-CISA director Jen Easterly discusses how she sees the current run of hacks, outages and fear. She ties it to AI security risks and encryption. The piece is an interview, not a news event.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows how a senior former US cyber official frames the AI-security risk window, which tends to shape policy debate.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/"&gt;Wired Security&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart"&gt;Why the SpaceX-Tesla merger fell apart, and what it means for Tesla&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 12, 16:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The proposed SpaceX-Tesla merger was abruptly called off just as people expected an announcement. WSJ's Sean O'Kane, speaking on The Verge's Decoder podcast, says it mostly came down to the numbers. He says Tesla's struggling car business is being cut back to fund robotaxis, Optimus robots and expensive AI ambitions. Elon Musk has been quiet about it.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The collapse of a deal between two of the largest Musk-controlled companies raises questions about Tesla's financing of its AI push.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart"&gt;The Verge&lt;/a&gt;&lt;br&gt;
 &lt;/p&gt;</content>
   </entry>
 </feed>
