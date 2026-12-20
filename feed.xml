@@ -5,7 +5,69 @@
   <link href="https://jonaskjellin.github.io/pulsebrief-site/feed.xml" rel="self"/>
   <link href="https://jonaskjellin.github.io/pulsebrief-site/"/>
   <id>https://jonaskjellin.github.io/pulsebrief-site/</id>
-  <updated>2026-12-19T19:45:08.513Z</updated>
+  <updated>2026-12-20T10:45:27.642Z</updated>
+  <entry>
+    <title>Morning — Dec 20, 2026</title>
+    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-20-morning.html"/>
+    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-20-morning.html</id>
+    <updated>2026-12-20T10:45:27.642Z</updated>
+    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Morning Pulse&lt;/h1&gt;&lt;br&gt;
+&lt;em&gt;Sat, Dec 19, 18:00 → Sun, Dec 20, 07:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://news.ycombinator.com/item?id=50968353"&gt;Developers report Anthropic's Opus 5.5 safeguards blocking legitimate biology-adjacent code&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 19, 19:29&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A Hacker News post (1,487 points, 467 comments) from a biomedical postdoc says Opus 5.5 now refuses to work on machine-learning code for healthy-donor blood-cell data. The session is flagged with a '[bio]' safeguard message, and the user says the model also failed on a generic bioinformatics grant task. The same user says Fable 5.2 still works. This is one user's account, and Anthropic's response is not in the material provided.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is the first widely visible user-side fallout from Anthropic's tightened safeguards, and it shows the cost of false positives for scientific teams that depend on one vendor.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://news.ycombinator.com/item?id=50968353"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"&gt;TechCrunch asks whether Anthropic's AI-research limits are about safety or about hobbling rivals&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 19, 21:05&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;TechCrunch examines Anthropic's plan to restrict AI R&amp;amp;D work, including blocking pretraining research on its next Opus model. It quotes the company as saying, 'We expect this approach to be unpopular.' The framing follows the earlier developer backlash and the 1,205-point Hacker News thread accusing Anthropic of threatening scientific freedom. The motive question is the outlet's framing, not an established fact.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A top lab's self-imposed limits are now being contested on competitive grounds as well as safety grounds, and that will shape the policy and open-model debate.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture"&gt;Paper claiming a proof of the Birch and Swinnerton-Dyer rank conjecture surfaces with an OpenAI GitHub link (unverified)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 20, 01:59&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A paper titled 'The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q' was posted on alphaxiv and drew 269 points and 221 comments on Hacker News. The submission links to a GitHub path under 'openai/math'. The material provided does not give the authors or the method, and there is no independent verification or confirmation from OpenAI. BSD is a famous open Millennium Prize problem, so treat the claim with caution until mathematicians review it.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;If AI-assisted work is behind a result like this, it would be a major capability signal, but for now it is an unconfirmed claim.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture"&gt;alphaxiv (via Hacker News)&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=50972208"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"&gt;FAA whistleblower says hasty AI rollout has air traffic controllers 'confused and frustrated'&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 19, 21:43&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;An FAA air traffic controller told TechCrunch that the 'hasty integration' of an AI tool called the SMART system has left colleagues confused and frustrated. It follows the NYT report that FAA officials are privately pushing to use human controllers only by 'exception' at high altitude. The material provided does not include the FAA's response, and the claim comes from a single whistleblower.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Operational complaints from inside the FAA add substance to the safety-critical AI-in-ATC story and raise the odds of regulatory and congressional scrutiny.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://compute.cheap/models/deepseek-v4-1-flash"&gt;Third-party host lists 'uncensored' DeepSeek v4.1 Flash at 812 tokens/s; 'Don't pay Claude API rates' tops Hacker News&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 19, 23:47&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A compute.cheap page advertising DeepSeek v4.1 1214 Flash as the cheapest and fastest uncensored option, at 812 tokens/s, drew 413 points. These are the seller's own speed and price claims. Separately, a blog post titled 'Don't pay Claude API rates' drew 781 points and 360 comments. The material provided does not describe its method, so it is unclear whether it covers alternatives or workarounds.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Developers are actively looking for cheaper, less restricted alternatives to frontier APIs, which matters for vendor pricing power and for teams weighing uncensored hosted models.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://compute.cheap/models/deepseek-v4-1-flash"&gt;compute.cheap (vendor, via Hacker News)&lt;/a&gt; · &lt;a href="https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"&gt;Lukas Schwab blog (via Hacker News)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data"&gt;AMD's Venice SoC gets a deep architectural analysis from Chips and Cheese&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 20, 04:36&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Chips and Cheese published a detailed look at the data-fabric and interconnect design of AMD's Venice SoC, titled 'Navigating the Data Canals'. It drew 66 points on Hacker News. The material provided does not include the findings or any performance figures.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a rare independent look at next-generation server silicon, relevant to infrastructure planning.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data"&gt;Chips and Cheese (via Hacker News)&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=50973175"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://news.ycombinator.com/item?id=50968901"&gt;User says LinkedIn Premium upsell hides service requests, then shows an empty list after payment (unverified)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 19, 20:18&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A Hacker News post claims LinkedIn made the 'services requests' list premium-only while still sending notifications naming requesters. The author says the list vanished immediately after subscribing to the top tier, and that support did not respond. It is a single user's account, and the material provided contains no LinkedIn response.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;If accurate, it is a dark-pattern and consumer-protection concern for a platform many professionals rely on for leads.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://news.ycombinator.com/item?id=50968901"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://github.com/gianklug/esp-dect"&gt;ESP-DECT: open project runs a DECT base station on a $5 ESP32-S3 without a DECT chip&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 20, 03:43&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A Show HN project implements a DECT cordless-phone base station in software on a roughly $5 ESP32-S3, with no dedicated DECT chip. It drew 92 points and 28 comments. The material provided does not give compatibility or security details.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Software-defined radio on commodity microcontrollers lowers the barrier to experimenting with, and testing the security of, legacy wireless protocols.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://github.com/gianklug/esp-dect"&gt;GitHub (via Hacker News)&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=50972864"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/"&gt;Hochul's veto looks like good news for NYC's surveillance pricing ban&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 19, 22:26&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;TechCrunch reports that New York Gov. Kathy Hochul's veto appears to clear the way for New York City's own ban on surveillance pricing, which the city passed on December 12. The material provided does not describe what was vetoed or give the ban's terms or effective date.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A city-level ban on personalized, data-driven pricing sets a compliance precedent for retailers and for the data-broker and ad-tech industries.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html"&gt;'Avengers: Doomsday' on pace for a record $380M North American opening despite poor reviews; 'Dune: Part Three' eyes $80M&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 19, 22:38&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The NYT reports that Marvel's 'Avengers: Doomsday' was on pace to collect about $380 million in North America, a record, despite poor reviews. 'Dune: Part Three' was headed for an $80 million debut. These are early weekend projections, not final figures.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a read on consumer spending and on studio finances heading into the holidays, in a market where review scores no longer predict results.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html"&gt;NYT Business&lt;/a&gt;&lt;br&gt;
+&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Evening — Dec 19, 2026</title>
     <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-19-evening.html"/>
@@ -2006,59 +2068,6 @@
 &lt;p&gt;Marine Le Pen said Macron should leave approval of the budget to his successor. Separately, Green party members voted to back Jean-Luc Mélenchon's presidential candidacy, which he says opens a possible path to victory.&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;&lt;blockquote&gt;&lt;em&gt;French political instability could delay the budget and shape EU regulatory and tech policy ahead of the presidential election.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.politico.eu/article/marine-le-pen-delay-eu-budget/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Politico EU&lt;/a&gt; · &lt;a href="https://www.politico.eu/article/deal-greens-path-victory-france-election-jean-luc-melenchon/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Politico EU&lt;/a&gt;&lt;br&gt;
-&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Afternoon — Dec 14, 2026</title>
-    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-14-afternoon.html"/>
-    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-14-afternoon.html</id>
-    <updated>2026-12-14T02:27:14.515Z</updated>
-    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Afternoon Pulse&lt;/h1&gt;&lt;br&gt;
-&lt;em&gt;Sun, Dec 13, 07:00 → Sun, Dec 13, 13:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"&gt;China-linked StormBamboo uses Nepal-Tibet flood lures to push Sliver implant at 200+ targets&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 13, 07:14&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Volexity attributes spear-phishing campaigns against Tibetan organizations to StormBamboo (formerly StormCloud), a China-nexus espionage group. The lures draw on the August 2026 Nepal-Tibet floods and aim to deliver the Sliver implant. The headline puts the number of targets at over 200. The group overlaps with clusters including Bronze Highland.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A state-linked group is using a legitimate open-source C2 framework (Sliver) with a topical lure, which makes it harder to detect by signature and a useful case for detection-coverage checks.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/13/business/holiday-shopping-fraud-ai.html"&gt;Scammers use AI to turbocharge holiday fraud; Visa blocked 15% more attempts on Black Friday&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 13, 11:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The NYT reports criminals are using AI tools to scale holiday shopping scams. Visa says it blocked 15 percent more fraud attempts on Black Friday than a year earlier.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Payment-network figures show AI-assisted fraud is now measurable at scale during peak retail season.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/13/business/holiday-shopping-fraud-ai.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/"&gt;Google's Nano Banana 3 image model brings precise editing of lighting, layers and text (vendor release)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 13, 12:30&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Wired's hands-on review says Google's latest image model can adjust lighting, separate layers and edit text with surgical precision. Wired argues this makes it easier than ever to pass off synthetic edits as real. The capability claims come from a reviewer's testing of Google's own product.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A first-party model release from Google that sharply lowers the effort needed for convincing image manipulation, which matters for fraud, disinformation and content-authenticity defenses.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/"&gt;Wired AI&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/13/business/thats-ai-teens.html"&gt;Teens turn 'That's AI' into a catchall retort for anything untrue or uncool&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 13, 11:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The NYT reports that young people are responding to AI disruption by turning the technology into a punchline. They use 'that's AI' to dismiss things they see as fake or lame.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a cultural signal of how a generation views AI-generated content, and a sign of growing skepticism about what is real online.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/13/business/thats-ai-teens.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/offbeat/2026/12/13/voyager-1-resumes-talking-to-engineers-after-a-computer-reset/5316115"&gt;Voyager 1 resumes communicating with engineers after a computer reset&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 13, 09:33&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The Register reports Voyager 1 is talking to engineers again after a computer reset. Because of the distance, a reply takes about two days to arrive.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a long-running example of remote recovery on decades-old systems with extreme latency.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/offbeat/2026/12/13/voyager-1-resumes-talking-to-engineers-after-a-computer-reset/5316115"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/13/gold-price-in-2027-analysts-expect-a-narrow-range-or-a-rise-after-the-2026-correction"&gt;Gold down 16% through November; analysts expect a narrow range or a rise in 2027&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 13, 07:16&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Euronews says gold hit a record high in 2026, then plunged about 16% through November. Analysts it cites expect a narrow range or a rise next year after the correction.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A large swing in a major safe-haven asset is a read on market risk appetite heading into 2027.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/13/gold-price-in-2027-analysts-expect-a-narrow-range-or-a-rise-after-the-2026-correction"&gt;Euronews Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html"&gt;US corporate investment fuels Ireland's boom but exposes housing and infrastructure gaps&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 13, 09:20&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The NYT reports that U.S. companies have helped drive an economic and immigration boom in Ireland. Leaders are now racing to fill gaps in housing, roads and other infrastructure.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Ireland is a key EU base for US tech and multinationals, so capacity strain there bears on where those firms invest.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.politico.eu/article/european-commission-david-lisnard-france-president-election/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;French presidential hopeful Lisnard says the European Commission must be 'put back in its place'&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 13, 11:42&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Cannes mayor David Lisnard made the remark ahead of a campaign rally in Lyon on Sunday. It is early rhetoric in France's presidential race.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Anti-Brussels positioning in a major EU member's election could shape future debate on EU regulation, including tech rules.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.politico.eu/article/european-commission-david-lisnard-france-president-election/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Politico EU&lt;/a&gt;&lt;br&gt;
 &lt;/p&gt;</content>
   </entry>
 </feed>
