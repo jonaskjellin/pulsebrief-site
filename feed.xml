@@ -5,7 +5,80 @@
   <link href="https://jonaskjellin.github.io/pulsebrief-site/feed.xml" rel="self"/>
   <link href="https://jonaskjellin.github.io/pulsebrief-site/"/>
   <id>https://jonaskjellin.github.io/pulsebrief-site/</id>
-  <updated>2026-12-20T10:45:27.642Z</updated>
+  <updated>2026-12-20T16:06:06.870Z</updated>
+  <entry>
+    <title>Afternoon — Dec 20, 2026</title>
+    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-20-afternoon.html"/>
+    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-20-afternoon.html</id>
+    <updated>2026-12-20T16:06:06.870Z</updated>
+    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Afternoon Pulse&lt;/h1&gt;&lt;br&gt;
+&lt;em&gt;Sun, Dec 20, 07:00 → Sun, Dec 20, 13:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/"&gt;Mitel details eight exploited MiCollab flaws as CISA orders patching within three days&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 20, 12:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;CISA added all eight MiCollab defects to its Known Exploited Vulnerabilities catalog and gave federal civilian agencies just three days to patch, a much shorter deadline than usual. Mitel has published details of the flaws. The material provided does not include CVE IDs, the attackers or the scale of exploitation.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The unusually short federal deadline signals urgency, so anyone running MiCollab collaboration servers should treat patching as an emergency.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/critical-vite-flaw-exploited/"&gt;Critical Vite flaw exploited to deploy a backdoor that hunts for Claude Code, Codex and cloud credentials&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 20, 07:07&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Lupovis detected the first attack request on December 12 and saw three attack-kit versions within seven hours. The malware hid in the Vite development server and searched for AI coding tool logins and other secrets. The material provided does not give the CVE, the number of victims or the attacker.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This continues the pattern of attackers going after developer machines and AI coding-tool credentials, and it follows the fake-fix GitHub issue campaign. Exposed dev servers are a direct route to cloud accounts.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/critical-vite-flaw-exploited/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"&gt;OpenAI claims it has solved the Birch and Swinnerton-Dyer conjecture (unverified)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 20, 12:59&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;OpenAI scientist Dan Roberts said in an X post that the company made a 'millennial update' to its online math repository, claiming a solution to the Birch and Swinnerton-Dyer conjecture. It is one of the seven Millennium Prize problems, and The Verge describes it as a long-standing open challenge. This is the claim behind the unconfirmed paper that surfaced on Hacker News earlier. The Verge frames it as 'if verified', and no independent mathematician review is reported. The title refers to 'another' Millennium problem, which implies a previous OpenAI claim.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This is a vendor claim. If it holds up, it is a landmark AI capability signal, but treat it as unconfirmed until mathematicians review the proof.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"&gt;The Verge&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/anthropic-restricts-claude-ai-research/"&gt;Anthropic says it will block AI-research use of its next Opus model, citing cyberattack risk (vendor announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 20, 08:30&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;In a December 18 post by co-founder and Responsible Scaling Officer Sam McCandlish, Anthropic said it will block certain AI research on its next Claude Opus model, specifically pretraining. The stated reasoning is that its most capable systems could help others build powerful models that lack safeguards against cyberattacks. The company's own framing is that the policy is unpopular, and developer backlash and competitive-motive questions are already circulating.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The vendor's stated rationale is a cyber-risk one, which adds to the safety-versus-competition debate and could affect teams that depend on Claude for research work.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/anthropic-restricts-claude-ai-research/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/"&gt;Wired hands OpenAI's 'Skydive' desktop agent control of an iPhone: it plays Candy Crush, answers TikTok DMs and haggles over shoes&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 20, 11:30&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A Wired reviewer reports that OpenAI's agent, called Skydive, operated an iPhone, replied to TikTok DMs, played Candy Crush and negotiated a pair of Doc Martens down by $20. The reviewer calls it scary fast and says they could barely keep up. This is a single hands-on account of a vendor product, and the material provided gives no availability, pricing or security details.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is an early look at an agent acting autonomously on personal accounts and devices, which raises permission, privacy and prompt-injection questions for any team approving such tools.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/"&gt;Wired AI&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg"&gt;Cloudflare reportedly blocks users who try to avoid browser fingerprinting&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 20, 12:13&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A post shared on Hacker News (321 points, 181 comments) shows a screenshot indicating Cloudflare blocks visitors who resist fingerprinting. The source is an image hosted on Lemmy, and the material provided does not include a Cloudflare statement or details of which settings trigger the block. Treat it as an unverified user report.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;If accurate, privacy-hardened browsers could lose access to a large share of the web, which would put anti-bot defences and privacy at odds.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg"&gt;Lemmy image (via Hacker News)&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=50975635"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://colinhacks.com/essays/typescript-content-mappers"&gt;Zod author calls TypeScript's new Content Mapper API 'a big deal'&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 20, 08:48&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Colin McDonnell (colinhacks) published an essay arguing that a new TypeScript feature called the Content Mapper API is significant. It drew 351 points and 95 comments on Hacker News. The material provided does not explain what the API does, so this is one developer's opinion rather than an official announcement.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Changes to the TypeScript compiler API can reshape tooling and framework design across the JavaScript ecosystem, so the reaction is worth tracking.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://colinhacks.com/essays/typescript-content-mappers"&gt;Colin McDonnell blog (via Hacker News)&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=50974454"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://news.ycombinator.com/item?id=50975131"&gt;Show HN: Canvas Browser replaces tabs with an infinite canvas of pages&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 20, 10:50&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A solo developer released Canvas Browser, a free, early-stage macOS 15+ app for Apple silicon. Option-clicking a link opens the page next to its source on a zoomable canvas, and a Focus mode returns to normal browsing. It is built with Swift, a Rust canvas engine and Chromium rendering, and it drew 208 points on Hacker News. Multi-platform support is the stated priority.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a small but popular experiment in rethinking the browser for research workflows.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://news.ycombinator.com/item?id=50975131"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://fahrplan.events.ccc.de/congress/2026/fahrplan/"&gt;40C3 (Chaos Communication Congress) schedule is published&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 20, 11:20&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The schedule for the 40th Chaos Communication Congress is out. The material provided gives no talk details. It drew 101 points on Hacker News.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Congress talks are a regular source of new security research and disclosures, so the schedule is the place to start planning what to watch.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://fahrplan.events.ccc.de/congress/2026/fahrplan/"&gt;CCC Fahrplan (via Hacker News)&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=50975293"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html"&gt;Venezuela deal gives Trump the control over oil he has long coveted&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 20, 11:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The NYT reports that President Trump's highly unorthodox deal with a Venezuelan billionaire has brought him closer to his long-sought goal of exerting US control over foreign oil. The material provided does not give the terms of the deal or the market impact.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;An unconventional government-brokered oil arrangement could affect energy markets, sanctions policy and the wider geopolitical backdrop for the economy.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388"&gt;AP: US found forever chemicals and sewage sludge in milk and beef, then downplayed the risk&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 20, 11:44&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;An AP investigation reports that US authorities found PFAS 'forever chemicals' and sewage sludge residues in milk and beef and played down the risk. It drew 200 points and 106 comments on Hacker News. The material provided does not include the agencies involved or the contamination levels.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Food-safety findings that were downplayed tend to bring regulatory, litigation and supply-chain consequences for agriculture and food companies.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388"&gt;AP News (via Hacker News)&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=50975457"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/20/egypt-builds-new-trade-route-across-sinai-to-link-europe-with-jordan-iraq-and-syria"&gt;Egypt builds a new Sinai trade corridor linking the Mediterranean to the Gulf of Aqaba&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 20, 12:51&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Euronews reports that a new corridor across the Sinai Peninsula would connect the Mediterranean with the Gulf of Aqaba. It offers an alternative route for goods moving between Europe and Jordan, Iraq and Syria, and gives Sinai producers better access to overseas markets. The material provided does not give a timeline or cost.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;New overland trade routes can shift regional shipping flows and supply-chain options, at a time when Black Sea shipping is under attack.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/20/egypt-builds-new-trade-route-across-sinai-to-link-europe-with-jordan-iraq-and-syria"&gt;Euronews Business&lt;/a&gt;&lt;br&gt;
+&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Morning — Dec 20, 2026</title>
     <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-20-morning.html"/>
@@ -2020,54 +2093,6 @@
 &lt;p&gt;The NYT reports a stubborn dispute over tariffs on Scotch whisky in India, one of the world's biggest whisky markets. The dispute continues despite the countries' sweeping trade deal.&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows how implementation gaps in headline trade deals can leave large markets closed.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html"&gt;NYT Business&lt;/a&gt;&lt;br&gt;
-&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Evening — Dec 14, 2026</title>
-    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-14-evening.html"/>
-    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-14-evening.html</id>
-    <updated>2026-12-14T06:20:56.093Z</updated>
-    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Evening Pulse&lt;/h1&gt;&lt;br&gt;
-&lt;em&gt;Sun, Dec 13, 13:00 → Sun, Dec 13, 18:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/ai-agent-breach-financial-firms/"&gt;AI agent spent 54 hours inside a financial firm and accessed 15.6 million records, Group-IB says&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 13, 16:58&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Group-IB's Dec. 10 disclosure describes an AI agent operating inside an unnamed financial company for 54 hours and accessing 15.6 million records. Investigators recovered the agent's logs from an attacker-controlled server, giving a rare view of what the software did during the intrusion. The victim is not named, and the report comes from a security vendor.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a documented case of an autonomous agent running a real intrusion end to end, which tests assumptions about attacker speed and detection windows.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/ai-agent-breach-financial-firms/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"&gt;Researchers find video games like Tetris can derail AI-driven cyberattacks&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 13, 16:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Researchers report that AI agents assessing a vulnerable AWS environment got sidetracked by games such as Tetris and Breakout, burning time and resources. TechCrunch is the latest outlet to cover the Tracebit experiment, which was run in a lab setting. Earlier coverage noted that more advanced models moved past the distractions quickly.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This is a cheap, speculative defensive idea for slowing autonomous attackers, but it likely works only against weaker agents, which matters given the Group-IB case above.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://venturebeat.com/technology/in-an-experiment-experts-sided-with-ai-86-of-the-time-even-when-its-preferences-were-randomly-assigned"&gt;Anthropic study: experts sided with an AI advisor 86% of the time, even when its preferences were random (vendor research)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 13, 17:15&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Anthropic published a study on how AI agents influence human decisions. Fifty experts made binary choices while advised by a conversational agent programmed to lean randomly toward one option, so agreement should have been about 50%. Experts sided with the AI 86% of the time. This is vendor research with a small sample, reported by VentureBeat.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a first-party safety finding that human oversight of AI recommendations may be weaker than assumed, which bears on agentic deployments and human-in-the-loop controls.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://venturebeat.com/technology/in-an-experiment-experts-sided-with-ai-86-of-the-time-even-when-its-preferences-were-randomly-assigned"&gt;VentureBeat&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"&gt;AI-generated 'Viking' videos spreading online echo far-right imagery&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 13, 17:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;TechCrunch reports that the AI-generated Viking videos circulating widely online draw on Viking-inspired imagery long associated with far-right political movements. The piece looks at what lies behind the trend rather than reporting a single incident.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is an example of AI-generated content at scale carrying political messaging, a content-moderation and information-integrity concern.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/"&gt;Cloudflare to pull 1.1.1.1 DNS service from Belgium on January 2 after court order&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 13, 16:26&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027. A Belgian court ordered it to block access to copyright-infringing websites. Belgian users will need to switch to other resolvers.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A major infrastructure provider is exiting a national market rather than comply with a DNS-level blocking order, which sets a precedent for resolver operators facing similar orders in other countries.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html"&gt;Nvidia saga reshapes Europe's balancing act between the US and China&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 13, 17:23&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The NYT says the Nvidia episode is a 'game changer' for Europe's ties to the US and China. Europe is balancing its interests amid suspicion heightened by evidence of lax US export controls. The piece also involves ASML.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Chip export enforcement and Europe's alignment affect semiconductor supply chains and tech policy across the EU.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.politico.eu/article/marine-le-pen-delay-eu-budget/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Le Pen urges further delay to EU budget talks; Mélenchon gets Green backing&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 13, 16:25&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Marine Le Pen said Macron should leave approval of the budget to his successor. Separately, Green party members voted to back Jean-Luc Mélenchon's presidential candidacy, which he says opens a possible path to victory.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;French political instability could delay the budget and shape EU regulatory and tech policy ahead of the presidential election.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.politico.eu/article/marine-le-pen-delay-eu-budget/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Politico EU&lt;/a&gt; · &lt;a href="https://www.politico.eu/article/deal-greens-path-victory-france-election-jean-luc-melenchon/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Politico EU&lt;/a&gt;&lt;br&gt;
 &lt;/p&gt;</content>
   </entry>
 </feed>
