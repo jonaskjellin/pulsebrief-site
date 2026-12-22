@@ -5,7 +5,115 @@
   <link href="https://jonaskjellin.github.io/pulsebrief-site/feed.xml" rel="self"/>
   <link href="https://jonaskjellin.github.io/pulsebrief-site/"/>
   <id>https://jonaskjellin.github.io/pulsebrief-site/</id>
-  <updated>2026-12-22T12:37:53.009Z</updated>
+  <updated>2026-12-22T17:57:44.185Z</updated>
+  <entry>
+    <title>Afternoon — Dec 22, 2026</title>
+    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-22-afternoon.html"/>
+    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-22-afternoon.html</id>
+    <updated>2026-12-22T17:57:44.185Z</updated>
+    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Afternoon Pulse&lt;/h1&gt;&lt;br&gt;
+&lt;em&gt;Tue, Dec 22, 07:00 → Tue, Dec 22, 13:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/"&gt;Ivanti ITSM cloud outage: attack began in Washington region, no restoration timeline&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 22, 10:44&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Ivanti suspended all ITSM cloud environments on Monday after what it and Microsoft describe as an AI-assisted attack that first hit the Washington (WAZ) data center region. SecurityWeek reports the attacker used credentials harvested in the intrusion against customer environments and succeeded in at least one case. The Register says stolen application credentials were used to go through customers' Microsoft environments, and Ivanti has given no timeline for restoring service. This updates the earlier Storm-3429 item.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Ivanti is a SaaS vendor whose stored credentials opened customers' Microsoft tenants, so rotate anything shared with it and audit Entra service principals.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/"&gt;SecurityWeek&lt;/a&gt; · &lt;a href="https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"&gt;BleepingComputer&lt;/a&gt; · &lt;a href="https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/defense-suppliers/"&gt;AI-powered hackers targeted 130 defense suppliers and gained admin access to an aerospace firm's Artifactory server&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 22, 12:35&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Cybersecurity News reports that AI-powered attackers targeted 130 defense and aerospace organizations in the US and Europe. A separate sweep linked to the same activity reached a European aerospace manufacturer's JFrog Artifactory server, where the attackers got administrator access and ran commands. The manufacturer was one of hundreds in the sweep. The coverage does not name the actor, though it fits the ARTEX activity reported earlier. Only one source covers it so far.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A build-artifact server is a supply-chain foothold, and defense suppliers are being hit at scale with AI-assisted tooling.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/defense-suppliers/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html"&gt;US unseals ShinyHunters indictment naming two French suspects over 60+ company hacks&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 22, 08:33&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The DOJ unsealed an indictment, returned in December 2025, charging Adel Zohair El Mainy (Yuro) and Rafael Lenoir (Hollow). Both are held in France. It alleges hacks of more than 60 companies and says the pair took part in ShinyHunters operations from 2020 and set up BreachForums v2 in 2023. Three outlets cover it, and the charges are allegations. This adds names and charge details to the earlier murder-for-hire coverage.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is the most concrete law-enforcement action yet against the group behind many of this year's major breaches.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html"&gt;The Hacker News&lt;/a&gt; · &lt;a href="https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/"&gt;BleepingComputer&lt;/a&gt; · &lt;a href="https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/pymilvus-3-0-6-supply-chain-attack/"&gt;Malicious PyMilvus 3.0.6 on PyPI steals AWS, GitHub and AI-tool credentials&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 22, 12:11&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A malicious release of PyMilvus, the official Python SDK for the Milvus vector database, was published to PyPI on December 22 at 07:24 UTC. It targets AWS credentials, source-control tokens and authentication data used by AI developer tools, and runs its credential-stealing code as soon as it is installed. Only one source covers it so far.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is another supply-chain hit on AI developer tooling. Check for pymilvus 3.0.6 in builds and rotate credentials if it was pulled.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/pymilvus-3-0-6-supply-chain-attack/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/"&gt;Apple patches MobileBackup iOS zero-day exploited in 'extremely sophisticated' attacks&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 22, 08:06&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Apple fixed CVE-2026-145459, a flaw that can lead to arbitrary code execution, in updates covered by BleepingComputer and SecurityWeek. Apple says it was exploited in targeted attacks. SecurityWeek adds that OpenAI's GPT-6.2 Cyber model assisted the investigation. This follows the patch reported earlier.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is an actively exploited iOS flaw, so push updates to managed devices, especially for high-risk users.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/"&gt;BleepingComputer&lt;/a&gt; · &lt;a href="https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"&gt;OpenWrt fixes 13-year-old uhttpd flaw that gives unauthenticated root&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 22, 09:51&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;OpenWrt 25.12.7 fixes a critical flaw in uhttpd, the default web server behind the LuCI interface. Anyone who can reach a router's web interface can run commands as root without logging in. The default firewall blocks web-interface access from the internet, so exposure depends mostly on local-network reach or changed settings.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a critical bug that has sat in a widely deployed router OS for 13 years. Update any router or edge device running OpenWrt.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://news.ycombinator.com/item?id=51002983"&gt;Developer backlash against Anthropic's Claude restrictions dominates Hacker News&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 22, 07:05&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Several of the most-upvoted Hacker News posts this morning concern Anthropic's new restrictions on research, mathematics, biology and security work. A post about canceling a Max subscription has 1,184 points, one reporting that Claude won't finish an XSS audit on the user's own site without 'Defense Access' has 1,449, and 'Where did you move to from Claude Code' has 921. These are user anecdotes, not measured churn, but the volume is notable. It follows Friday's restriction announcement and the Opus 5.6 launch.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;If developers are leaving over security guardrails, that weakens a leading vendor's position among coders and makes the Chinese-model alternatives more attractive.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://news.ycombinator.com/item?id=51002983"&gt;Hacker News (cancel Max)&lt;/a&gt; · &lt;a href="https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"&gt;Hacker News (XSS audit refusal)&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=51002896"&gt;Hacker News (alternatives to Claude Code)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/"&gt;OpenAI's GPT-6.2 Cyber helped investigate the Apple zero-day (vendor model)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 22, 08:06&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;SecurityWeek reports that OpenAI's new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, the exploited iOS MobileBackup flaw. It is an early public example of the defender-focused model released Sunday doing real vulnerability work. Details on how much it contributed are not given, and the claim is reported secondhand.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a real-world data point for the AI-for-defense argument, coming a day after OpenAI loosened restrictions for security pros.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/"&gt;Nadella: AI labs' pricing for cyber defense is a problem&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 22, 11:50&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;SecurityWeek frames Satya Nadella's weekend comments as taking aim at how AI labs price defensive capability. He echoed other industry leaders' concern that the barrier to sophisticated attacks keeps falling. The coverage repeats earlier reporting that Nadella warned labs risk a 'permanent tax' on defense.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The Microsoft CEO is pressing the cost of AI-enabled defense into the debate over lab restrictions, as Ivanti and other incidents are blamed on AI-assisted attackers.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html"&gt;Tophant details MopMonk, an offensive-security LLM that it says lifts DeepSeek's ExploitGym score by 58% (vendor-originated)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 22, 13:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Shanghai-based Tophant Technology published the architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview. It is a domain-specific model for authorized red-teaming, penetration testing and automated binary and web vulnerability validation. The 58% benchmark gain on ExploitGym is the vendor's own claim and has not been independently verified.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Purpose-built offensive-security models from outside the big US labs are arriving as US labs restrict their own, which changes who has access to exploit-capable AI.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html"&gt;The Hacker News (vendor-sourced)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/ai-and-ml/2026/12/22/open-source-is-a-big-advantage-for-vuln-detection-postgresql-core-team-member-says/5317930"&gt;PostgreSQL core team member: open source is an advantage for AI vulnerability detection&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 22, 11:34&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Register reports a PostgreSQL core team member arguing that the 'many eyes on the code' idea is amplified when LLMs do the looking. The argument is that open code can be scanned and fixed by more parties, defenders included. This is one maintainer's view, not a finding.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a counterpoint in the debate over whether AI helps attackers or defenders more, and it favors open-source projects.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/ai-and-ml/2026/12/22/open-source-is-a-big-advantage-for-vuln-detection-postgresql-core-team-member-says/5317930"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/critical-node-js-flaw-crash-google-cloud-apps/"&gt;Critical Node.js flaw (CVE-2026-143945) allows unauthenticated crash or remote code execution&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 22, 12:59&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Google Cloud warned on December 21 that a critical Node.js vulnerability could let a remote attacker crash an application or run code on its server without signing in. It affects Node.js 26 releases before 26.15.1. A fix is available across the affected Google Cloud products, but the coverage is unclear on whether customers must act. No active exploitation has been reported.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a critical unauthenticated bug in a runtime that sits under a lot of web back ends. Check Node.js 26 deployments for 26.15.1.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/critical-node-js-flaw-crash-google-cloud-apps/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://developer.bosch-homecomfortgroup.com/"&gt;Bosch launches official heat pump APIs for local and remote access&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 22, 12:36&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Bosch Home Comfort published a developer portal with official APIs for its heat pumps, covering both local and remote access. The Hacker News thread has 315 points and 163 comments. The excerpt gives no details of the API scope or authentication.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Vendor-supported local APIs are the exception in connected-home hardware, and they reduce dependence on cloud services.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://developer.bosch-homecomfortgroup.com/"&gt;Bosch developer portal (via Hacker News)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk"&gt;The Verge: 2026 smart-home AI assistants are chattier but still don't understand your home&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 22, 13:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A year of testing Alexa Plus, Gemini for Home and Siri AI found that generative assistants understand speech better but still fail at basic device control. In one example Alexa returned an AI-generated coffee grinder image instead of making coffee. This is a reviewer's assessment, not a benchmark.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows the gap between the marketing of agentic AI at home and its reliability. Hold off on standardizing on it.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk"&gt;The Verge&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://news.ycombinator.com/item?id=51004044"&gt;Hacker News users ask for a non-AI front page&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 22, 10:36&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;An 'Ask HN' post requesting an additional front page that filters out AI content has 1,083 points and 481 comments. It reflects fatigue with AI dominating developer discussion. It is a community signal, not a product change.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a sign of how much AI now crowds out other developer topics, even as AI is also driving the most contentious debates.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://news.ycombinator.com/item?id=51004044"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/22/commerzbank-ceo-to-step-down-amid-takeover-by-unicredit"&gt;Commerzbank CEO Orlopp and three board members to step down amid UniCredit takeover&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 22, 10:44&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Commerzbank chief executive Bettina Orlopp and three other board members are set to leave as Italy's UniCredit takes over Germany's second-largest private bank. The exits clear the way for UniCredit to reshape management. The coverage provided gives no timeline or deal terms.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a large cross-border bank consolidation in Europe and a major leadership change at a systemically important German lender.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/22/commerzbank-ceo-to-step-down-amid-takeover-by-unicredit"&gt;Euronews Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/22/europes-auto-market-grows-industry-in-competitiveness-crisis"&gt;Europe's car registrations rise 7.3% in November, but the industry faces a competitiveness crisis&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 22, 07:58&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;European registrations grew 7.3% in November, but Chinese competition and the shift to electric vehicles are pressuring manufacturers. Stellantis lost market share. The growth masks structural weakness among legacy automakers.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It adds to the picture of European industry under pressure from China, which is also stalling the EU's 'Made in Europe' rules.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/22/europes-auto-market-grows-industry-in-competitiveness-crisis"&gt;Euronews Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/22/germany-a-bit-out-of-training-but-no-case-for-restructuring-says-economy-minister"&gt;German economy minister: no case for restructuring, EU should ease off regulation&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 22, 11:10&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;In an interview with Euronews, Katherina Reiche said Germany is 'a bit out of training' but that no restructuring is needed. She pointed to industrial AI, defence start-ups and a nuclear rethink as ways to regain economic strength, and said the EU should ease regulation. This is the minister's stated policy position.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It signals Berlin's direction on AI, defence and regulation, which affects vendors and investors in Europe's largest economy.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/22/germany-a-bit-out-of-training-but-no-case-for-restructuring-says-economy-minister"&gt;Euronews Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/22/ageing-population-and-shrinking-workforce-pose-growing-threat-to-greek-economy"&gt;Bank of Greece: working-age population to fall by over 2.2 million by 2050&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 22, 12:40&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Bank of Greece's 2026 Interim Monetary Policy Report projects the population aged 20-64 will fall by more than 2.2 million by 2050. It frames ageing and a shrinking workforce as a growing threat to the Greek economy.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a long-range demographic warning with implications for growth, labor supply and automation demand in the eurozone.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/22/ageing-population-and-shrinking-workforce-pose-growing-threat-to-greek-economy"&gt;Euronews Business&lt;/a&gt;&lt;br&gt;
+&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Morning — Dec 22, 2026</title>
     <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-22-morning.html"/>
@@ -2005,129 +2113,6 @@
 &lt;p&gt;The suit accused the insurer of overbilling the US government by billions of dollars through its Medicare Advantage plans. A judge dismissed it.&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It removes a major legal overhang for the largest US health insurer and affects how Medicare Advantage billing is policed.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/15/business/united-healthcare-medicare-billing-lawsuit.html"&gt;NYT Business&lt;/a&gt;&lt;br&gt;
-&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Evening — Dec 16, 2026</title>
-    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-16-evening.html"/>
-    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-16-evening.html</id>
-    <updated>2026-12-16T07:41:34.822Z</updated>
-    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Evening Pulse&lt;/h1&gt;&lt;br&gt;
-&lt;em&gt;Tue, Dec 15, 13:00 → Tue, Dec 15, 18:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"&gt;Trend Micro breached through NemesIIS flaw, partner portal credentials stolen&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 15, 17:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Trend Micro disclosed a data breach after attackers exploited the NemesIIS vulnerability in Microsoft IIS to steal customer information, including partner portal credentials. A security vendor falling to the same flaw that hit NASA, DOE and others, and that now has a self-spreading worm, shows how widely it is being exploited. The scope of the data taken has not been detailed.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Stolen partner credentials from a security vendor are a downstream risk for its customers and partners, and it confirms NemesIIS is hitting well-resourced targets.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/"&gt;Agentic attacker hijacks engine maker's SerDia update host, hitting hundreds of organizations&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 15, 13:54&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A threat actor using an agentic offensive framework compromised the hosting service the engine manufacturer uses to deliver SerDia updates. The supply chain attack affected hundreds of organizations, according to SecurityWeek and a second outlet.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This is a supply chain compromise carried out with AI-driven tooling, which is a sign of how fast and wide such attacks can now spread.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"&gt;Suspected AI agent exploits critical Citrix NetScaler SVM flaw, steals configs in six hours&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 15, 13:35&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Defused Cyber says an agentic threat actor is exploiting the newly patched CVE-2026-141110 (CVSS 9.4), an authentication bypass in NetScaler Service Virtual Machine. The attack stole configuration data in about six hours. The AI-agent attribution is the researchers' suspicion, not confirmed.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A critical flaw is being exploited within days of its patch, probably by automation, so unpatched NetScaler appliances need attention now.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/"&gt;MetLife confirms data breach from November cyberattack&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 15, 15:28&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The benefits giant, which has more than 100 million customers worldwide, confirmed a data breach following a cyberattack in November. TechCrunch calls it the latest financial services company to be hacked, and three sources covered it. Details on the data exposed were not in the summary.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a breach at a very large financial services firm, and it adds to a run of attacks on the sector.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/"&gt;Hostile Harbor phishing kit automates 2,800 Microsoft 365 takeovers across 265 organizations&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 15, 17:18&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;BleepingComputer reports that the Hostile Harbor kit has been used for more than 2,800 account takeovers. It establishes persistent access in as little as 18 seconds, which shows how automated the attacks have become.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Persistence that fast leaves little time for human response, so Microsoft 365 tenants should look at session and token controls, not just password resets.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses"&gt;LG cyberattacks shut 15 battery plants in South Korea, drawing government probes&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 15, 14:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Three cyberattacks on LG companies forced the shutdown of 15 battery plants and prompted government and law enforcement investigations, according to Dark Reading. The case has put South Korea's industrial cyber defenses under scrutiny.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a physical production shutdown at a major manufacturer, which shows the operational cost of industrial cyber incidents.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses"&gt;Dark Reading&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"&gt;UK CMA orders Meta to let rival AI agents back into WhatsApp&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 15, 13:41&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The Competition and Markets Authority ordered Meta to allow rival AI agents on WhatsApp while its investigation continues, after WhatsApp blocked the Instinct agent. The Register reports that Meta faces hefty fines if it keeps competitors locked out.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is an early regulatory ruling on whether messaging platforms can gatekeep AI agent access, which sets a precedent for distribution of agents.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"&gt;TechCrunch&lt;/a&gt; · &lt;a href="https://www.theregister.com/applications/2026/12/15/brit-competition-cops-order-meta-to-let-rival-ai-agents-back-into-whatsapp/5316672"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/public-sector/2026/12/15/uk-pm-warns-dangerous-ai-incident-could-be-weeks-away-still-wants-tech-in-every-public-service/5316631"&gt;UK PM warns a dangerous AI incident could be weeks away, but still wants AI in every public service&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 15, 13:45&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Prime Minister Burnham warned that a dangerous AI incident could be weeks away. He still wants the technology across public services and promised human oversight, with the government pitching cancer screening, tailored tuition and faster planning decisions.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows a head of government pairing a public safety warning with an aggressive adoption push, which signals the likely direction of UK policy.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/public-sector/2026/12/15/uk-pm-warns-dangerous-ai-incident-could-be-weeks-away-still-wants-tech-in-every-public-service/5316631"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696"&gt;Apple holds Siri Recap and Live Rewind Watch features in beta as New Hampshire reviews privacy and consent&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 15, 16:46&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Apple has delayed the Watch features, which overheard more than wearers bargained for, and they remain in beta. New Hampshire is reviewing consent and privacy concerns. The delay comes as iOS 27.3 shipped with an improved Siri AI.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a consent and privacy test for always-listening AI features on consumer hardware, and a state regulator is already involved.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://docs.fly.io/sprites/sprites-2/overview"&gt;Fly.io publishes Sprites 2 documentation (vendor content)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 15, 17:32&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Fly.io released documentation for Sprites 2, which drew 137 points and 86 comments on Hacker News. The summary gives no feature details, so see the docs for specifics. This is vendor-published material.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a developer-platform release drawing early community attention in the agent and cloud tooling space.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://docs.fly.io/sprites/sprites-2/overview"&gt;Fly.io Docs&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"&gt;Freebuff raises $15M to fund free AI tools with ads&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 15, 15:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate. It is betting that advertising can pay for free AI tools.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Ad-supported AI is a counter to subscription pricing, and the user and revenue figures are the company's own claims.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/"&gt;Apple ships iOS 27.3 and a 347-fix macOS release, but iCloud Private Relay IP leak returns&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 15, 13:28&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Apple's security releases fixed 347 vulnerabilities, mostly in macOS, including bugs that allow remote code execution, root access and Gatekeeper bypasses. They also address a Chrome flaw that has been exploited. Mysk researchers found that iOS 27.3 reintroduced a bug in which Safari opens WebTransport connections outside Private Relay and can expose a user's real IP address.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The size and severity of the patch set make this an urgent update, and the Private Relay regression weakens a privacy feature users rely on.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/"&gt;SecurityWeek&lt;/a&gt; · &lt;a href="https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html"&gt;The Hacker News&lt;/a&gt; · &lt;a href="https://cybersecuritynews.com/ios-27-3-private-relay-flaw/"&gt;Cyber Security News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html"&gt;Azure outage hits cloud services and briefly takes down Meta services, a month after a major disruption&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 15, 14:59&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Microsoft said Azure problems were mostly resolved by Monday morning and did not appear to be caused by a security breach. Meta services were also briefly down. It comes a month after another major disruption.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Repeated hyperscaler outages are a reminder of concentration risk in cloud dependencies.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/15/tesla-gets-green-light-for-assisted-driving-in-all-27-eu-countries"&gt;Tesla gets approval for assisted driving in all 27 EU countries&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 15, 14:25&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A modified version of Tesla's self-driving system can exceed the speed limit by up to 10% and requires drivers to be ready to take over at all times. The approval covers the whole EU.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It opens Europe's largest market to Tesla's driver-assistance software, with the driver-supervision requirement kept in place.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/15/tesla-gets-green-light-for-assisted-driving-in-all-27-eu-countries"&gt;Euronews Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/storage/2026/12/15/backblaze-says-ai-hard-disk-shortage-limits-its-choice-of-drives/5316684"&gt;Backblaze says AI-driven hard disk shortage limits its drive choices&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 15, 15:07&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Hyperscaler appetite for smaller models is pushing the storage firm toward higher-capacity drives, and the shortage is narrowing what it can buy.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;AI demand is now squeezing mainstream storage supply, which affects infrastructure costs and procurement.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/storage/2026/12/15/backblaze-says-ai-hard-disk-shortage-limits-its-choice-of-drives/5316684"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://jo3-l.dev/posts/chonky-sdk/"&gt;Anthropic and OpenAI Go SDKs added 75 MB to a developer's binary&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 15, 17:19&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A developer's post on Hacker News (206 points, 114 comments) describes how importing the two vendors' Go SDKs blew up a Go binary's size by 75 MB. It is a community post rather than vendor news.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a concrete dependency-bloat cost for teams embedding LLM SDKs in services.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://jo3-l.dev/posts/chonky-sdk/"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"&gt;Nvidia reportedly pauses several AI chip shipments to China&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 15, 16:11&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Nvidia is pausing shipments even though it is technically permitted to sell the chips under current US export-control laws. It follows the White House involvement in Nvidia's China chip scandal reported earlier and the rare-earth tension around the Trump-Xi meeting.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A voluntary halt by the leading AI chip maker signals political risk that goes beyond the written export rules.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/"&gt;SpaceX and Anthropic shares are up since their debuts, while other 2026 IPOs are mixed&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 15, 13:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Crunchbase's review of this year's listings finds SpaceX and Anthropic above their IPO levels. Aftermarket performance of more traditionally sized offerings is mixed, with a few stellar performers and several larger offerings posting disappointing returns.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows which of this year's tech listings the market is rewarding, which bears on IPO sentiment going into 2027.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/"&gt;Crunchbase News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/"&gt;Aurascape raises $55M Series B&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 15, 17:32&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The company plans to expand its sales, channel and customer success teams and to enter new markets worldwide.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a mid-size funding round in security that shows investor appetite is continuing.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/"&gt;Apple lets developers offer group subscriptions in the App Store&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 15, 17:07&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Apple's new Group Purchases could help it accelerate App Store revenue growth by reaching beyond individual consumers. The change expands the store's business model.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It changes how software can be sold to families and teams through Apple's store, which affects app-business models.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/"&gt;GM promotes autonomy pioneer Sterling Anderson to president, shaping CEO succession&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 15, 17:50&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Anderson, a pioneer of the autonomous vehicle industry, will report directly to chair and CEO Mary Barra. TechCrunch says GM's succession plans are being shaped by AI, autonomy and robotics.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A legacy automaker is putting an autonomy specialist in line for the top job, which points to where it sees its future.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/"&gt;Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 15, 16:02&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The discount for the new convenience option could help Amazon push people to buy or renew their Prime subscriptions.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It raises the delivery-speed bar for retailers during the holiday peak.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/"&gt;TechCrunch&lt;/a&gt;&lt;br&gt;
 &lt;/p&gt;</content>
   </entry>
 </feed>
