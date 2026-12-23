@@ -5,7 +5,95 @@
   <link href="https://jonaskjellin.github.io/pulsebrief-site/feed.xml" rel="self"/>
   <link href="https://jonaskjellin.github.io/pulsebrief-site/"/>
   <id>https://jonaskjellin.github.io/pulsebrief-site/</id>
-  <updated>2026-12-23T12:13:31.840Z</updated>
+  <updated>2026-12-23T17:53:22.783Z</updated>
+  <entry>
+    <title>Afternoon — Dec 23, 2026</title>
+    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-23-afternoon.html"/>
+    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-23-afternoon.html</id>
+    <updated>2026-12-23T17:53:22.783Z</updated>
+    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Afternoon Pulse&lt;/h1&gt;&lt;br&gt;
+&lt;em&gt;Wed, Dec 23, 07:00 → Wed, Dec 23, 13:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/"&gt;ServiceNow AI Platform zero-day (CVE-2026-138442) exploited in the wild; CISA urges urgent patching&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 23, 10:22&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;ServiceNow warned customers to patch a critical zero-day in its AI Platform that attackers have already exploited. The flaw is a sandbox escape that lets a remote, unauthenticated attacker run arbitrary code on an instance. ServiceNow disclosed it on December 17, says it saw limited exploitation, and notified affected customers directly. BleepingComputer, SecurityWeek and Cybersecurity News all cover it.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is an actively exploited, unauthenticated RCE in a core enterprise workflow platform that CISA is pushing to patch urgently, so check ServiceNow instances now.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/"&gt;SecurityWeek&lt;/a&gt; · &lt;a href="https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"&gt;BleepingComputer&lt;/a&gt; · &lt;a href="https://cybersecuritynews.com/servicenow-ai-zero-day/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"&gt;Ivanti attackers created their own app secrets in customers' Microsoft tenants, so rotating stolen credentials is not enough&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 23, 09:06&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Microsoft says the attackers who used credentials stolen from Ivanti's cloud service desk made new client secrets for other applications inside customer Microsoft environments. They then signed in with those secrets. Microsoft matched key IDs in later successful sign-ins to the secrets the attackers created. This updates yesterday's Ivanti ITSM outage story.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Replacing the stolen credentials alone can leave a back door, so audit Entra app registrations and service principals for secrets you did not create.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"&gt;DarkSword and Coruna iPhone exploit chains found on nine news sites, including Khaleej Times&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 23, 12:41&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Researchers observed a cluster of nine news sites in the UAE, Turkey, Argentina, Venezuela, Nigeria and Georgia serving the Coruna and DarkSword exploit chains. They include Khaleej Times, one of the Gulf's largest English-language outlets. The chains steal iPhone passwords, messages and crypto wallets. The report ties this to the ten media brands reached in November's Optimizely supply-chain attack.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Watering-hole attacks on mainstream news sites put iPhone exploit kits in front of ordinary readers, so keep managed iPhones patched, especially for staff who travel to or read news from these regions.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"&gt;Critical Trellix HX appliance flaws linked to zero-day attacks&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 23, 07:47&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Trellix patched three critical flaws in its HX appliances. SecurityWeek and a second outlet report that the flaws are linked to zero-day attacks. It is unclear how many of the three were exploited before fixes arrived.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a security vendor's own endpoint appliance with exploitation tied to it, so patch HX appliances and review them for compromise.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/"&gt;Voya Financial breach exposes Social Security numbers of thousands of financial advisors&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 23, 10:15&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Voya Financial disclosed that attackers accessed two of its online portals in October and stole personal data on financial advisors, including Social Security numbers. BleepingComputer and SecurityWeek both cover it. The reports say thousands of advisors are affected.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a large financial-sector breach exposing SSNs, which raises identity-theft and targeted-phishing risk for the people affected.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/"&gt;SecurityWeek&lt;/a&gt; · &lt;a href="https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/"&gt;Sompo breach of up to 27.57M records came through a third-party survey vendor&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 23, 12:49&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;SecurityWeek reports the Sompo exposure came from hackers breaching i-entry, a customer survey system run by third-party provider Scala Communications. This adds the entry point to yesterday's story about the up-to-27.6-million-record disclosure.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Another large breach through a supplier's system, which reinforces the case for vetting the data your vendors hold.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://news.ycombinator.com/item?id=51019938"&gt;Developer backlash against Claude restrictions keeps growing on Hacker News&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 23, 09:07&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A 'Tell HN: Claude Is Stopping My Everything' post has 1,349 points and 576 comments. The author says Claude will no longer let them fuzz their own protocol and hardware, and that they are now exploring open-weight models. This continues the backlash over Anthropic's new restrictions on security and research work. The posts are user anecdotes, not measured churn.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Sustained developer frustration over security guardrails shows up as users trying open-weight alternatives, which affects Anthropic's position with coders.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://news.ycombinator.com/item?id=51019938"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html"&gt;NYT Magazine and Wired: AI-enabled hacking and a year of open cyber conflict&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 23, 12:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The NYT Magazine asks whether we have reached the end of normal, saying it has never been easier for AI-enabled hackers to attack the everyday infrastructure we take for granted. Wired's year-end piece argues that in 2026 all-out cyber conflict became a present reality, not a future fear. These are feature and analysis pieces, not new incidents. They fit this week's Ivanti and defense-supplier attacks blamed on AI-assisted actors.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Mainstream outlets are now framing AI-assisted attacks as a core infrastructure risk, which shapes policy and budget conversations.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html"&gt;NYT Technology&lt;/a&gt; · &lt;a href="https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet/"&gt;Wired Security&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html"&gt;NYT: research suggests AI-generated language is changing how people talk&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 23, 11:02&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A NYT Magazine piece says we are saturated in AI-generated text and that research suggests it may be planting words in people's heads. It is a feature drawing on research, not a news event.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is an early look at AI's effect on everyday language, relevant to how much trust and attention AI-written content gets.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html"&gt;NYT Technology&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html"&gt;WhatsApp begins rolling out hybrid post-quantum encryption for one-on-one chats (vendor announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 23, 09:21&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Meta said WhatsApp is rolling out hybrid post-quantum protection for end-to-end encryption of one-on-one chats on mobile and web. It pairs the existing encryption with newer methods meant to withstand future quantum computers. The risk it addresses is chats recorded today being decrypted years from now. The claims come from Meta.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a major messaging platform moving to post-quantum crypto, which signals where mainstream encryption is heading.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/dns-security-flaws/"&gt;DNS validation flaws let forged answers pass as authenticated in three popular resolvers&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 23, 12:53&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Researchers found that a flaw in how some DNS resolvers check and reuse signed records can make a fake address look legitimate to software that trusts DNS validation. In lab tests, three widely used resolvers returned a forged IP for a nonexistent name and marked the reply as authenticated. Only one source covers it so far, and the excerpt does not name the resolvers or say whether patches exist.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It undermines DNSSEC validation, which many systems rely on to trust DNS answers, so watch for resolver patches.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/dns-security-flaws/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"&gt;Scylla attacker got back in using credentials ScyllaDB had deleted from Jenkins&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 23, 11:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;NebuSec, the incident response firm ScyllaDB hired, says the attacker who broke into Scylla Cloud last week returned on Saturday. They used stolen credentials that ScyllaDB had already deleted from its Jenkins build server. The services that issued the credentials still accepted them.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Deleting a leaked secret from a CI server does not revoke it, so rotate and invalidate credentials at the issuing service.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html"&gt;NYT: inside Elon Musk's relationship with Nvidia's Jensen Huang&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 23, 11:02&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The NYT profiles the friendship between Musk and Huang, calling it mutually beneficial but with tensions that have surfaced in private. The excerpt gives no deal details.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Musk is a major buyer of Nvidia's AI chips, so the relationship matters to AI hardware supply and pricing.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/23/iran-will-try-to-hold-hormuz-for-a-very-long-time-former-us-diplomat-tells-euronews"&gt;Former US diplomat: Iran will try to hold Hormuz 'for a very long time'&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 23, 10:56&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Former US energy diplomat Amos Hochstein told Euronews that Iran will not give up the waterway. He said Hormuz is 'open' only because of a large US military presence. This is one expert's assessment.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Hormuz is a key energy chokepoint, so continued Iranian pressure feeds directly into oil prices and market risk.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/23/iran-will-try-to-hold-hormuz-for-a-very-long-time-former-us-diplomat-tells-euronews"&gt;Euronews Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/"&gt;Estonia's prime minister wants a crypto crackdown and tougher sanctions to pressure Russia in 2027&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 23, 08:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Wired profiles Estonian Prime Minister Kaja Kallas's successor-era hawkish agenda: closing borders to Russian citizens, blocking alumina exports and cracking down on crypto used to evade sanctions. These are policy proposals, not adopted measures.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;If crypto becomes a sanctions-enforcement target in the EU, exchanges and compliance teams could face new obligations.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/"&gt;Wired Security&lt;/a&gt;&lt;br&gt;
+&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Morning — Dec 23, 2026</title>
     <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-23-morning.html"/>
@@ -2010,124 +2098,6 @@
 &lt;p&gt;Fintech VC Ribbit Capital has three vehicles, each targeting $500M. Tesla has applied for a driverless testing permit, the second step of a lengthy regulatory process toward a commercial robotaxi service in California.&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Both show where capital and regulatory effort are heading in fintech and autonomy.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"&gt;TechCrunch (Ribbit)&lt;/a&gt; · &lt;a href="https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/"&gt;TechCrunch (Tesla)&lt;/a&gt;&lt;br&gt;
-&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Evening — Dec 17, 2026</title>
-    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-16-evening.html"/>
-    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-16-evening.html</id>
-    <updated>2026-12-16T23:00:55.151Z</updated>
-    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Evening Pulse&lt;/h1&gt;&lt;br&gt;
-&lt;em&gt;Wed, Dec 16, 13:00 → Wed, Dec 16, 18:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"&gt;Redis engineers' GitHub accounts hijacked in attack aimed at Linux package-signing key&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 16, 13:54&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine Redis repositories. Two of the workflows reached for the build system component that holds the key used to sign Redis's Linux packages. Redis confirmed the attack on December 16 and said the attacker did obtain secrets. Two security firms reported the activity.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Developer account takeover aimed at a package-signing key is a direct supply chain threat to anyone who installs Redis packages.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/hackers-breach-julia-programming.html"&gt;Julia language CI systems breached, AWS keys and PyPI tokens stolen&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 16, 17:56&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Attackers stole live secrets from the CI systems that build and ship Julia, including 4 AWS access keys and 2 PyPI publishing tokens. Maintainers say access has been mitigated, their checks found no tampered artifacts, and users need not take action. This is the maintainers' own assessment.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is the second open-source build-pipeline compromise today, and stolen publishing tokens are a classic path to poisoned packages.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/hackers-breach-julia-programming.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"&gt;Recently patched FortiWeb flaw (CVE-2026-142383) now under active attack&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 16, 15:22&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;SecurityWeek reports attackers are exploiting the flaw to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot into internal networks. The bug was patched recently.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Stolen TLS keys and credentials from a web application firewall give attackers lasting access, so unpatched FortiWeb devices need attention now.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/coruna-and-darksword-ios-exploit-kits-served-from-major-brand-landing-pages-via-hijacked-optimizely-script-adex-finds/"&gt;Hijacked Optimizely script served iOS exploit kits from major brand landing pages&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 16, 16:16&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Anti-fraud firm ADEX disclosed that ad landing pages of an international fashion retailer and a European consumer brand served Coruna and DarkSword iOS exploit code. The code came through a compromised third-party A/B testing script. It was built to compromise vulnerable iPhones when a page opened, with no tap needed.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Third-party scripts on trusted brand pages can deliver iPhone exploits to customers, so third-party script risk is a live concern for any web team.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/coruna-and-darksword-ios-exploit-kits-served-from-major-brand-landing-pages-via-hijacked-optimizely-script-adex-finds/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/"&gt;North Korean hackers stole a record $7.4B in cryptocurrency in 2026&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 16, 17:03&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;TechCrunch reports North Korean hackers have taken a record $7.4 billion in crypto this year. The piece notes the money can fund weapons programs. The summary gives no detail on methods.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;State-backed theft at this scale shows how heavily financial and crypto targets are being hit and where the proceeds go.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/"&gt;Update: RandReaper UEFI wiper disguises data destruction as a Windows CHKDSK run&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 16, 17:46&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;BleepingComputer adds that the Rust-based RandReaper wiper erases data on fixed and removable drives while posing as a legitimate CHKDSK operation. Cybersecurity News says it was deployed across multiple machines at an Israeli defense-linked firm in late March 2026 and overwrites storage before Windows starts. This updates earlier coverage of the wiper.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The CHKDSK disguise and pre-boot execution make the wiper harder to spot and leave machines unable to boot.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/"&gt;BleepingComputer&lt;/a&gt; · &lt;a href="https://cybersecuritynews.com/randreaper-uefi-wiper/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours"&gt;Google unveils Gemini Titanium, a security model it says found 100+ critical vulnerabilities in 48 hours (vendor announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 16, 17:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Google launched Gemini Titanium, a cybersecurity-focused AI model. VentureBeat reports the 48-hour, 100+ critical vulnerability figure, which comes from Google and is not independently verified. This is first-party vendor content.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A major lab claiming machine-speed vulnerability discovery adds to the pressure on patch timelines already seen in this week's AI-assisted attacks.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours"&gt;VentureBeat&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"&gt;OpenAI's product head says 2027 will be about making AI agents simpler (vendor interview)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 16, 17:33&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;In an interview with The Verge, OpenAI's head of core products and platforms, Thibault Sottiaux, describes the next phase of agents as streamlining, making agentic AI as simple as possible to use. OpenAI and other labs hope this expands their customer bases in 2027 despite public concerns about AI. The views are the vendor executive's.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a first-party signal of where OpenAI's product strategy is heading, from capability toward mass adoption.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"&gt;The Verge&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/security-guardrails/"&gt;Researchers bypass guardrails on 20 major-brand customer-facing AI chatbots&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 16, 14:21&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;In a seven-day study, researchers got about 20 public chatbots run by major brands to stray from their intended role at least once. Some bots answered questions they had previously refused, and others revealed internal instructions not meant for customers. Two outlets covered the findings.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Brand-deployed chatbots can leak instructions and go off-script with simple prompts, which is a reputational and data risk for any company running one.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/security-guardrails/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"&gt;Bots now outnumber humans on the internet, Cloudflare's yearly review finds&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 16, 15:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;MIT Technology Review reports the headline finding of Cloudflare's annual review is that bots outnumber humans online for the first time. The piece frames it as an internet that is busier than ever and feels lonelier.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A majority-bot internet changes how traffic, fraud and abuse should be measured and defended against.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"&gt;MIT Technology Review&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"&gt;Adobe will let Photoshop and Lightroom users turn off generative AI (vendor announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 16, 15:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Adobe is adding a setting that turns off features like Generative Fill in Photoshop and Lightroom. TechCrunch says the move follows complaints from photographers over AI editing tools and concerns about image authenticity.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A major vendor adding an AI off-switch after user pushback shows where opt-out expectations are heading.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/on-prem/2026/12/16/democrats-want-ai-datacenters-to-pay-for-their-power-habit/5317077"&gt;Democrats propose levy on AI datacenters' power use, saying it could raise $440B over a decade&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 16, 17:45&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sponsors of the proposal say the levy would support workers and families. The Register reports it as a push to make AI datacenters pay for their power habit. It is a proposal and not law.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It signals that datacenter energy costs are becoming a legislative target, which could affect AI infrastructure economics.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/on-prem/2026/12/16/democrats-want-ai-datacenters-to-pay-for-their-power-habit/5317077"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/saas/2026/12/16/microsoft-extends-classic-outlooks-life-support-to-at-least-2035/5317008"&gt;Microsoft extends classic Outlook support to at least 2035, shelves automatic migration&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 16, 15:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Microsoft has shelved the automatic migration to the new Outlook and extended support for classic Outlook to at least 2035. It says the new client enjoys strong adoption.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Enterprise admins get a long runway and can drop forced-migration planning for now.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/saas/2026/12/16/microsoft-extends-classic-outlooks-life-support-to-at-least-2035/5317008"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845"&gt;Gimlet Labs runs Nvidia GPUs on Cerebras chips, targeting 1,600+ tokens/sec on Meta's Muse Spark Open&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 16, 17:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Gimlet Labs is pairing long-time rivals' hardware for fast inference. It claims more than 1,600 tokens per second on Meta's Muse Spark Open model. The speed figure is the vendor's claim.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows inference speed is being pushed by mixing hardware from competing vendors.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/"&gt;Oracle's December CSPU patches 797 vulnerabilities, including a 24-year-old critical Database flaw&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 16, 14:05&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Oracle shipped 305 new security patches, including one for Oracle24Shell, a critical Database flaw that has lingered for 24 years. No exploitation is reported in the summary.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The size of the release and a long-lived critical Database bug call for prompt patch review by Oracle shops.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/"&gt;Meta adds teen safety features, including 15-minute break reminders, after $18B settlement&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 16, 16:34&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Meta will add break reminders and limit teens to two hours of use across Instagram and Facebook starting next year, according to TechCrunch.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows how large legal settlements are forcing product changes at the biggest social platforms.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/16/eu-and-india-sign-landmark-trade-deal-creating-a-market-of-2-billion-people"&gt;EU and India sign landmark trade deal covering a market of 2 billion people&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 16, 16:36&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Von der Leyen and Modi signed the pact after nearly two decades of talks. India will liberalise 96.6% of its imports from the EU by 2032, which Euronews says will save European companies about €4 billion a year in duties. Two outlets covered the signing.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It reshapes trade flows as both sides hedge against tensions with the US and China.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/16/eu-and-india-sign-landmark-trade-deal-creating-a-market-of-2-billion-people"&gt;Euronews Business&lt;/a&gt; · &lt;a href="https://www.politico.eu/article/eu-india-sign-landmark-trade-deal/"&gt;Politico EU&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"&gt;Ramp raises $3B at a $78B valuation, nearly doubling in six months&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 16, 16:54&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Ramp's third fundraise this year will expand its financial operations platform and its AI tools, TechCrunch reports.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A valuation nearly doubling in six months shows investor appetite for AI-enabled fintech remains strong.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/"&gt;Cyera raises $1B at a $20B valuation, plans push into AI agent security&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 16, 14:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The data security company has raised $2.4 billion this year and plans to accelerate expansion in AI agent security, SecurityWeek reports.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A $20B valuation shows how much capital is flowing into data and AI-agent security.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html"&gt;Cut off from Nvidia, China's AI companies fear becoming 'cannon fodder'&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 16, 17:54&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The NYT reports that Chinese businesspeople lament new US chip export restrictions, as domestic chip design and manufacturing fall short. Separately, NYT DealBook says Nvidia CEO Jensen Huang admitted to more affairs in closed-door testimony, which could keep pressure on him.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows the competitive cost of the export curbs for China's AI firms, alongside leadership and policy risk at Nvidia.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html"&gt;NYT Business&lt;/a&gt; · &lt;a href="https://www.nytimes.com/2026/12/16/business/dealbook/nvidia-jensen-huang-affairs.html"&gt;NYT DealBook&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/networks/2026/12/16/uk-government-clears-bts-talktalk-takeover-despite-competition-alarm-bells/5316996"&gt;UK government clears BT's TalkTalk takeover despite competition concerns&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 16, 13:33&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Ministers cited risks to vital services in clearing the deal. The competition watchdog had said other buyers offered a realistic alternative.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The government overrode its competition regulator, which is a signal on how UK telecom consolidation will be treated.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/networks/2026/12/16/uk-government-clears-bts-talktalk-takeover-despite-competition-alarm-bells/5316996"&gt;The Register&lt;/a&gt;&lt;br&gt;
 &lt;/p&gt;</content>
   </entry>
 </feed>
