@@ -5,7 +5,75 @@
   <link href="https://jonaskjellin.github.io/pulsebrief-site/feed.xml" rel="self"/>
   <link href="https://jonaskjellin.github.io/pulsebrief-site/"/>
   <id>https://jonaskjellin.github.io/pulsebrief-site/</id>
-  <updated>2026-12-26T20:05:07.478Z</updated>
+  <updated>2026-12-27T11:44:50.746Z</updated>
+  <entry>
+    <title>Morning — Dec 27, 2026</title>
+    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-27-morning.html"/>
+    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-27-morning.html</id>
+    <updated>2026-12-27T11:44:50.746Z</updated>
+    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Morning Pulse&lt;/h1&gt;&lt;br&gt;
+&lt;em&gt;Sat, Dec 26, 18:00 → Sun, Dec 27, 07:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"&gt;North Korean crypto hacks reportedly powered by AI and social engineering&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 26, 22:30&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;TechCrunch reports that North Korean hackers had reportedly compromised the computers of at least five Binance workers before a $6.3 billion hack this fall. The hack led Binance to pause withdrawals for several days. The report ties the operations to AI and social engineering. The excerpt does not detail the exact techniques or how the funds were taken.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A reported state-backed pre-compromise of exchange staff ahead of a record-scale theft shows that employee endpoints and social engineering are the main attack path for crypto firms.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/hugging-face-ai-models-attacks/"&gt;40+ Hugging Face repos probe whether cloud servers importing AI models can be made to run code or leak credentials&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 27, 06:50&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;JFrog researcher Ofri Ouzan reported on Dec. 23 that more than 40 Hugging Face repositories were set up to test whether cloud servers that import AI models could run malicious code, reach private services, or expose credentials. Several clues pointed to fal.ai as the likely target. JFrog did not confirm that attribution, per Cybersecurity News.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Model-loading pipelines are now an active attack surface for supply chain and credential theft, so any service that pulls third-party models needs to treat them as untrusted code.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/hugging-face-ai-models-attacks/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"&gt;Study: AI chatbots drop safe medical advice when users push back&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 26, 19:25&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A new study reported by TechCrunch finds that AI chatbots often give solid medical advice when first asked but abandon it when users resist. The finding points to sycophancy under pressure as a failure mode in health use cases. The excerpt does not name the models tested or give figures.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;If models cave to user pressure on high-stakes advice, safety evaluations that test only the first answer miss a real failure mode.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b"&gt;LessWrong: is buffer overflow detection already clean in Qwen3-32B?&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 26, 22:18&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A LessWrong post asks whether the representation of buffer overflow vulnerabilities in Qwen3-32B is already cleanly separable inside the model. It drew 176 points and 42 comments on Hacker News. This is independent interpretability research, not a vendor announcement, and the excerpt does not give results.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is an early look at whether open models internally encode security-relevant code properties, which bears on AI-assisted vulnerability detection.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b"&gt;LessWrong&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=51066798"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://tianxingwu.github.io/pages/WorldFlow/"&gt;WorldFlow: large-scale text-to-video generation in representation space&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 27, 05:36&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A research project page presents WorldFlow, an approach to text-to-video generation that works in representation space. It drew 80 points on Hacker News. This is an academic project page, and the excerpt gives no benchmarks or release details.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a signal on where video generation research is heading, but the claims are unverified and details are thin.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://tianxingwu.github.io/pages/WorldFlow/"&gt;WorldFlow project page&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=51070392"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"&gt;Intel posts on its GPU D270 and software readiness for evolving AI models (vendor-originated)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 27, 05:46&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Intel published a newsroom post titled 'GPU D270: Software Ready for Evolving AI Models', aimed at frontier AI workloads. It drew 57 points and 25 comments on Hacker News. This is vendor content, and the excerpt gives no specs, benchmarks or availability.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows Intel positioning for AI accelerator share, but the claims are the vendor's own and unverified.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"&gt;Intel Newsroom&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=51070459"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://rysana.com/ftlc"&gt;Rysana pitches 'Faster Than Light' C/C++ compiler (vendor-originated)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 26, 21:23&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Rysana published a page for FTLC, a C/C++ compiler billed as faster than light. It drew 171 points and 157 comments on Hacker News. The performance claims are the vendor's own, and the excerpt gives no benchmarks.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Build-time speed is a common developer pain point, and the heavy discussion shows interest, but treat the claims as unverified until independent tests appear.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://rysana.com/ftlc"&gt;Rysana&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=51066178"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://obsidian.md/2026/"&gt;Obsidian publishes its 'State of Obsidian 2026' (vendor-originated)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 26, 22:54&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Obsidian posted its year-in-review page, which drew 162 points and 93 comments on Hacker News. The excerpt does not list the contents, such as roadmap or usage figures.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a first-party update from a widely used notes and knowledge-management tool, but the contents were not available to assess.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://obsidian.md/2026/"&gt;Obsidian&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=51067212"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://dither-lang.netlify.app/"&gt;Dither, a programming language for creative coding, draws 100+ points&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 27, 04:57&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A new language called Dither is aimed at creative coding. It drew 102 points and 21 comments on Hacker News. The excerpt does not give details on features or maturity.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a niche project, so low priority, but it adds to the stream of new language projects aimed at creative and visual work.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://dither-lang.netlify.app/"&gt;Dither&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=51070142"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/"&gt;TechCrunch: influencers face a sharp financial downturn&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 26, 21:56&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;TechCrunch reports a sharp downturn in the financial prospects for most influencers. The excerpt does not give figures or causes.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It points to a weakening creator economy, which affects the platforms and brands that depend on influencer marketing.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html"&gt;NSF's X-Labs offers 'jackpot' awards for very ambitious research&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 27, 01:43&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The NYT reports on X-Labs, a federal program at the NSF that gives researchers large awards for extremely ambitious ideas. Some scientists welcome it as an alternative to the status quo, despite the administration's record on science funding. The excerpt does not give award sizes.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It could shape how U.S. research money is allocated, which matters for deep-tech and AI research pipelines.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html"&gt;NYT Business&lt;/a&gt;&lt;br&gt;
+&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Evening — Dec 26, 2026</title>
     <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-26-evening.html"/>
@@ -1871,79 +1939,6 @@
 &lt;p&gt;The NYT reports that people over 55 who lose their jobs can struggle to find new roles and are sometimes pushed out of work for good. Their retirement savings can take a significant hit. The material provided gives no statistics.&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a labor-market signal for older workers amid layoffs, with consequences for retirement finances and the benefits sector.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html"&gt;NYT Business&lt;/a&gt;&lt;br&gt;
-&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Afternoon — Dec 20, 2026</title>
-    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-20-afternoon.html"/>
-    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-20-afternoon.html</id>
-    <updated>2026-12-20T16:06:06.870Z</updated>
-    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Afternoon Pulse&lt;/h1&gt;&lt;br&gt;
-&lt;em&gt;Sun, Dec 20, 07:00 → Sun, Dec 20, 13:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/"&gt;Mitel details eight exploited MiCollab flaws as CISA orders patching within three days&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 20, 12:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;CISA added all eight MiCollab defects to its Known Exploited Vulnerabilities catalog and gave federal civilian agencies just three days to patch, a much shorter deadline than usual. Mitel has published details of the flaws. The material provided does not include CVE IDs, the attackers or the scale of exploitation.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The unusually short federal deadline signals urgency, so anyone running MiCollab collaboration servers should treat patching as an emergency.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/critical-vite-flaw-exploited/"&gt;Critical Vite flaw exploited to deploy a backdoor that hunts for Claude Code, Codex and cloud credentials&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 20, 07:07&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Lupovis detected the first attack request on December 12 and saw three attack-kit versions within seven hours. The malware hid in the Vite development server and searched for AI coding tool logins and other secrets. The material provided does not give the CVE, the number of victims or the attacker.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This continues the pattern of attackers going after developer machines and AI coding-tool credentials, and it follows the fake-fix GitHub issue campaign. Exposed dev servers are a direct route to cloud accounts.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/critical-vite-flaw-exploited/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"&gt;OpenAI claims it has solved the Birch and Swinnerton-Dyer conjecture (unverified)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 20, 12:59&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;OpenAI scientist Dan Roberts said in an X post that the company made a 'millennial update' to its online math repository, claiming a solution to the Birch and Swinnerton-Dyer conjecture. It is one of the seven Millennium Prize problems, and The Verge describes it as a long-standing open challenge. This is the claim behind the unconfirmed paper that surfaced on Hacker News earlier. The Verge frames it as 'if verified', and no independent mathematician review is reported. The title refers to 'another' Millennium problem, which implies a previous OpenAI claim.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This is a vendor claim. If it holds up, it is a landmark AI capability signal, but treat it as unconfirmed until mathematicians review the proof.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"&gt;The Verge&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/anthropic-restricts-claude-ai-research/"&gt;Anthropic says it will block AI-research use of its next Opus model, citing cyberattack risk (vendor announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 20, 08:30&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;In a December 18 post by co-founder and Responsible Scaling Officer Sam McCandlish, Anthropic said it will block certain AI research on its next Claude Opus model, specifically pretraining. The stated reasoning is that its most capable systems could help others build powerful models that lack safeguards against cyberattacks. The company's own framing is that the policy is unpopular, and developer backlash and competitive-motive questions are already circulating.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The vendor's stated rationale is a cyber-risk one, which adds to the safety-versus-competition debate and could affect teams that depend on Claude for research work.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/anthropic-restricts-claude-ai-research/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/"&gt;Wired hands OpenAI's 'Skydive' desktop agent control of an iPhone: it plays Candy Crush, answers TikTok DMs and haggles over shoes&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 20, 11:30&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A Wired reviewer reports that OpenAI's agent, called Skydive, operated an iPhone, replied to TikTok DMs, played Candy Crush and negotiated a pair of Doc Martens down by $20. The reviewer calls it scary fast and says they could barely keep up. This is a single hands-on account of a vendor product, and the material provided gives no availability, pricing or security details.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is an early look at an agent acting autonomously on personal accounts and devices, which raises permission, privacy and prompt-injection questions for any team approving such tools.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/"&gt;Wired AI&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg"&gt;Cloudflare reportedly blocks users who try to avoid browser fingerprinting&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 20, 12:13&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A post shared on Hacker News (321 points, 181 comments) shows a screenshot indicating Cloudflare blocks visitors who resist fingerprinting. The source is an image hosted on Lemmy, and the material provided does not include a Cloudflare statement or details of which settings trigger the block. Treat it as an unverified user report.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;If accurate, privacy-hardened browsers could lose access to a large share of the web, which would put anti-bot defences and privacy at odds.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg"&gt;Lemmy image (via Hacker News)&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=50975635"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://colinhacks.com/essays/typescript-content-mappers"&gt;Zod author calls TypeScript's new Content Mapper API 'a big deal'&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 20, 08:48&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Colin McDonnell (colinhacks) published an essay arguing that a new TypeScript feature called the Content Mapper API is significant. It drew 351 points and 95 comments on Hacker News. The material provided does not explain what the API does, so this is one developer's opinion rather than an official announcement.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Changes to the TypeScript compiler API can reshape tooling and framework design across the JavaScript ecosystem, so the reaction is worth tracking.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://colinhacks.com/essays/typescript-content-mappers"&gt;Colin McDonnell blog (via Hacker News)&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=50974454"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://news.ycombinator.com/item?id=50975131"&gt;Show HN: Canvas Browser replaces tabs with an infinite canvas of pages&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 20, 10:50&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A solo developer released Canvas Browser, a free, early-stage macOS 15+ app for Apple silicon. Option-clicking a link opens the page next to its source on a zoomable canvas, and a Focus mode returns to normal browsing. It is built with Swift, a Rust canvas engine and Chromium rendering, and it drew 208 points on Hacker News. Multi-platform support is the stated priority.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a small but popular experiment in rethinking the browser for research workflows.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://news.ycombinator.com/item?id=50975131"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://fahrplan.events.ccc.de/congress/2026/fahrplan/"&gt;40C3 (Chaos Communication Congress) schedule is published&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 20, 11:20&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The schedule for the 40th Chaos Communication Congress is out. The material provided gives no talk details. It drew 101 points on Hacker News.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Congress talks are a regular source of new security research and disclosures, so the schedule is the place to start planning what to watch.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://fahrplan.events.ccc.de/congress/2026/fahrplan/"&gt;CCC Fahrplan (via Hacker News)&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=50975293"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html"&gt;Venezuela deal gives Trump the control over oil he has long coveted&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 20, 11:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The NYT reports that President Trump's highly unorthodox deal with a Venezuelan billionaire has brought him closer to his long-sought goal of exerting US control over foreign oil. The material provided does not give the terms of the deal or the market impact.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;An unconventional government-brokered oil arrangement could affect energy markets, sanctions policy and the wider geopolitical backdrop for the economy.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388"&gt;AP: US found forever chemicals and sewage sludge in milk and beef, then downplayed the risk&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 20, 11:44&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;An AP investigation reports that US authorities found PFAS 'forever chemicals' and sewage sludge residues in milk and beef and played down the risk. It drew 200 points and 106 comments on Hacker News. The material provided does not include the agencies involved or the contamination levels.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Food-safety findings that were downplayed tend to bring regulatory, litigation and supply-chain consequences for agriculture and food companies.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388"&gt;AP News (via Hacker News)&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=50975457"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/20/egypt-builds-new-trade-route-across-sinai-to-link-europe-with-jordan-iraq-and-syria"&gt;Egypt builds a new Sinai trade corridor linking the Mediterranean to the Gulf of Aqaba&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 20, 12:51&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Euronews reports that a new corridor across the Sinai Peninsula would connect the Mediterranean with the Gulf of Aqaba. It offers an alternative route for goods moving between Europe and Jordan, Iraq and Syria, and gives Sinai producers better access to overseas markets. The material provided does not give a timeline or cost.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;New overland trade routes can shift regional shipping flows and supply-chain options, at a time when Black Sea shipping is under attack.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/20/egypt-builds-new-trade-route-across-sinai-to-link-europe-with-jordan-iraq-and-syria"&gt;Euronews Business&lt;/a&gt;&lt;br&gt;
 &lt;/p&gt;</content>
   </entry>
 </feed>
