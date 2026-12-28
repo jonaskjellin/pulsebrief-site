@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Morning — Dec 28, 2026 — PulseBrief</title>
+  <link rel="alternate" type="application/atom+xml" title="PulseBrief Feed" href="feed.xml">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, system-ui, sans-serif; max-width: 720px; margin: 0 auto; padding: 24px 16px; color: #1a1a1a; line-height: 1.6; }
+    h1 { font-size: 1.6em; margin-bottom: 4px; }
+    h2 { font-size: 1.2em; margin-top: 32px; margin-bottom: 16px; color: #444; border-bottom: 1px solid #eee; padding-bottom: 8px; }
+    h3 { font-size: 1em; margin-top: 20px; margin-bottom: 4px; }
+    h3 a { color: #1a1a1a; text-decoration: none; border-bottom: 1px solid #ccc; }
+    h3 a:hover { border-color: #333; }
+    p { margin-bottom: 12px; }
+    blockquote { border-left: 3px solid #ddd; padding-left: 12px; color: #555; margin: 8px 0 12px; }
+    em { font-style: italic; }
+    a { color: #0066cc; }
+    hr { border: none; border-top: 1px solid #eee; margin: 32px 0; }
+    .meta { color: #888; font-size: 0.9em; }
+    .sources { font-size: 0.85em; color: #666; }
+    .nav { margin-bottom: 24px; font-size: 0.9em; }
+    .nav a { color: #0066cc; text-decoration: none; }
+    .brief-list { list-style: none; }
+    .brief-list li { padding: 8px 0; border-bottom: 1px solid #f0f0f0; }
+    .brief-list a { text-decoration: none; color: #1a1a1a; }
+    .brief-list .date { color: #888; font-size: 0.85em; }
+  </style>
+</head>
+<body>
+  <div class="nav"><a href="./">← All Briefs</a> · <a href="feed.xml">RSS</a></div>
+  <p><h1>PulseBrief's Morning Pulse</h1><br>
+<em>Sun, Dec 27, 18:00 → Mon, Dec 28, 07:00</em></p><br>
+<p><h2>Cyber Security</h2></p><br>
+<p><h3><a href="https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html">Halo pulls its entire hosted HaloPSA platform offline after no-login exploit goes public</a></h3><br>
+<em>Dec 28, 04:49</em></p><br>
+<p>A researcher published an exploit chain with working proof-of-concept code that lets attackers run code on HaloPSA servers without signing in, and security companies that reviewed the code back his account. Halo has taken its whole hosted PSA platform offline in response. HaloPSA handles support tickets, billing and client work for MSPs and IT teams, so a compromise can reach many downstream customers.</p><br>
+<p><blockquote><em>Public PoC plus a platform shutdown makes this an active-risk event for MSPs, and a supply-chain concern for their clients.</em></blockquote></p><br>
+<p>Sources: <a href="https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html">The Hacker News</a></p><br>
+<p><h3><a href="https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html">Critical Cacti flaw lets unauthenticated attackers create permanent admin accounts on some nginx setups</a></h3><br>
+<em>Dec 28, 06:46</em></p><br>
+<p>A researcher found that someone with no login can create a permanent administrator account in Cacti. The bypass works only where nginx passes requests to PHP-FPM without first checking that the requested file exists. The advisory, published on the Cacti GitHub page, lists versions 1.2.0 through 1.2.31 as affected.</p><br>
+<p><blockquote><em>Cacti sits inside network monitoring stacks, so an admin takeover gives attackers a view into the wider infrastructure.</em></blockquote></p><br>
+<p>Sources: <a href="https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html">The Hacker News</a></p><br>
+<p><h3><a href="https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html">Critical Apache ActiveMQ flaw allows unauthenticated RCE when a WebSocket connector is exposed</a></h3><br>
+<em>Dec 28, 05:16</em></p><br>
+<p>A critical flaw in ActiveMQ Classic lets an attacker run code without logging in on any installation with a reachable WebSocket connector. Fixed releases 5.19.13 and 6.4.1 were already out when Apache disclosed the issue over the weekend. Apache also published 11 advisories for Airflow provider packages at the same time.</p><br>
+<p><blockquote><em>ActiveMQ brokers are a repeat target for exploitation, so internet-facing instances need a patch check.</em></blockquote></p><br>
+<p>Sources: <a href="https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html">The Hacker News</a></p><br>
+<p><h3><a href="https://it.arizona.edu/incident">University of Arizona systems down after cybersecurity incident</a></h3><br>
+<em>Dec 28, 04:45</em></p><br>
+<p>The University of Arizona's IT department posted an incident notice saying systems are down after a cybersecurity incident. The Hacker News thread has 149 points. The excerpt does not say what kind of attack it was, what data is affected, or when services will return.</p><br>
+<p><blockquote><em>Universities are frequent ransomware and data-theft targets, and a campus-wide outage in the holiday window is a developing story.</em></blockquote></p><br>
+<p>Sources: <a href="https://it.arizona.edu/incident">University of Arizona IT</a> · <a href="https://news.ycombinator.com/item?id=51081476">Hacker News</a></p><br>
+<p><h3><a href="https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/">Telco breaches pile up: Rogers discloses its second of 2026, Vodafone attack dated to Dec 22</a></h3><br>
+<em>Dec 27, 18:18</em></p><br>
+<p>SecurityWeek reports that hackers accessed an internal Rogers system holding data on some internet and TV customers in three Canadian provinces, the company's second breach this year. TechCrunch says Vodafone's cyberattack happened on December 22 and exposed 'limited information about some customers'. Euronews adds that Britain's cyber chief warns AI could help criminals and hostile states target critical infrastructure within two years.</p><br>
+<p><blockquote><em>Two telco breaches in one window, with scope still unclear for both, keep fraud and phishing risk high for their customers.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/">SecurityWeek</a> · <a href="https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/">TechCrunch</a> · <a href="https://www.euronews.com/2026/12/27/vodafonethree-hit-by-cyberattack-as-uk-faces-record-year-for-security-breaches">Euronews</a></p><br>
+<p><h3><a href="https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html">Vim flaw runs OS commands when a crafted text file is opened, even with strict modelines</a></h3><br>
+<em>Dec 28, 04:04</em></p><br>
+<p>Opening a specially crafted file in a vulnerable terminal Vim can run operating system commands with the user's privileges, and the strict modeline setting does not block it. The flaw is tracked as CVE-2026-160591 and rated 8.5 (High). Patch 9.2.1608 fixes it.</p><br>
+<p><blockquote><em>Vim is installed almost everywhere developers and admins work, so the patch is worth applying even though no exploitation has been reported.</em></blockquote></p><br>
+<p>Sources: <a href="https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html">The Hacker News</a></p><br>
+<p><h2>AI &amp; Machine Learning</h2></p><br>
+<p><h3><a href="https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html">Intruder breached Mistral AI's Vibe sandboxes; customer code and secrets exposure unresolved (vendor-disclosed)</a></h3><br>
+<em>Dec 28, 05:34</em></p><br>
+<p>Mistral AI told affected customers by email last week that an unidentified intruder accessed a limited number of Vibe sandboxes in early November. The sandboxes are temporary cloud workspaces where the Vibe assistant runs coding and office tasks. Depending on the task, a sandbox may have held source code from GitHub repositories or uploaded files. Whether customer code and secrets were actually exposed is not yet resolved.</p><br>
+<p><blockquote><em>It is a breach at an AI coding-agent platform, and it shows that agent sandboxes holding repos and credentials are a real target.</em></blockquote></p><br>
+<p>Sources: <a href="https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html">The Hacker News</a></p><br>
+<p><h3><a href="https://twitter.com/addyosmani/status/2137276318526148657">HN thread claims an Anthropic engineer confirmed putting a trojan in Claude Desktop (unverified)</a></h3><br>
+<em>Dec 28, 03:32</em></p><br>
+<p>A Hacker News post titled 'Anthropic engineer confirms putting a trojan in Claude Desktop' linked to a tweet and drew 1,868 points and 529 comments. The excerpt does not include the tweet's content, so the claim, its context and any Anthropic response are unverified. The title may overstate what the tweet says.</p><br>
+<p><blockquote><em>It is the top-scoring story in the window and concerns the trust and integrity of a major vendor's desktop AI client, so it is worth watching for an Anthropic statement.</em></blockquote></p><br>
+<p>Sources: <a href="https://twitter.com/addyosmani/status/2137276318526148657">Twitter/X (addyosmani)</a> · <a href="https://news.ycombinator.com/item?id=51080837">Hacker News</a></p><br>
+<p><h3><a href="https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/">Trump message warns Republicans a chip export bill would make an attack on Taiwan 'inevitable'</a></h3><br>
+<em>Dec 27, 23:15</em></p><br>
+<p>TechCrunch reports that a message sent on behalf of President Trump warned congressional Republicans that new chip export controls 'could end up, literally, in World War III'. The excerpt does not name the bill or say how Congress is responding.</p><br>
+<p><blockquote><em>The White House is lobbying against export-control legislation aimed at AI chips, which could shift the rules for chipmakers and AI buyers.</em></blockquote></p><br>
+<p>Sources: <a href="https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/">TechCrunch</a></p><br>
+<p><h3><a href="https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/">Google details guardrails to stop Gemini from weakening cryptography (vendor-originated)</a></h3><br>
+<em>Dec 27, 20:32</em></p><br>
+<p>TechCrunch covers Google's announcement that it is adding guardrails to keep Gemini from weakening cryptography. This follows the DeepMind blog post on cryptanalysis safeguards. TechCrunch notes that restricting model capabilities in the name of safety can be a fraught decision for tech companies.</p><br>
+<p><blockquote><em>It is a first-party move by a frontier lab to limit one class of AI-enabled attack capability, and it is now getting mainstream coverage.</em></blockquote></p><br>
+<p>Sources: <a href="https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/">TechCrunch</a></p><br>
+<p><h2>Technology</h2></p><br>
+<p><h3><a href="https://status.ansible.community">Ansible Galaxy down for over 24 hours with no recovery ETA</a></h3><br>
+<em>Dec 28, 01:46</em></p><br>
+<p>The Ansible community status page shows Galaxy has been down for more than 24 hours with no estimate for recovery. The Hacker News thread has 185 points and 77 comments. The excerpt does not give a cause.</p><br>
+<p><blockquote><em>Galaxy is where many automation pipelines pull roles and collections, so a prolonged outage can break builds and deployments.</em></blockquote></p><br>
+<p>Sources: <a href="https://status.ansible.community">Ansible community status</a> · <a href="https://news.ycombinator.com/item?id=51079983">Hacker News</a></p><br>
+<p><h3><a href="https://axxzywastaken.github.io/aurora-feed/">M4 Max on Linux reportedly gets up to 2.8x the battery life</a></h3><br>
+<em>Dec 28, 01:56</em></p><br>
+<p>A project page claims that Linux on an M4 Max Mac delivers up to 2.8 times the battery life. The Hacker News thread has 615 points and 310 comments. The excerpt gives no test method, so the claim is unverified.</p><br>
+<p><blockquote><em>If the numbers hold, it would be a big step for Linux on Apple Silicon, and it drew strong developer interest.</em></blockquote></p><br>
+<p>Sources: <a href="https://axxzywastaken.github.io/aurora-feed/">Aurora Feed</a> · <a href="https://news.ycombinator.com/item?id=51080048">Hacker News</a></p><br>
+<p><h3><a href="https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html">FM radio cartridge for the Game Boy draws 120+ points on HN</a></h3><br>
+<em>Dec 28, 05:39</em></p><br>
+<p>A hobbyist electronics write-up describes an FM radio cartridge for the Game Boy. The Hacker News thread has 121 points and 10 comments. The excerpt gives no build details.</p><br>
+<p><blockquote><em>It is a niche hardware project, low priority, but it is part of the steady flow of retro-hardware work that does well on HN.</em></blockquote></p><br>
+<p>Sources: <a href="https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html">epbarger.github.io</a> · <a href="https://news.ycombinator.com/item?id=51081936">Hacker News</a></p><br>
+<p><h2>Business &amp; Markets</h2></p><br>
+<p><h3><a href="https://www.nytimes.com/2026/12/27/business/elizabeth-holmes-legal-team.html">Elizabeth Holmes's longtime law firm withdraws days before a hearing on her evidence claim</a></h3><br>
+<em>Dec 27, 20:07</em></p><br>
+<p>Elizabeth Holmes's longtime lawyers say they are withdrawing as counsel for the Theranos founder, according to TechCrunch and the NYT. The move comes days before a scheduled hearing on her claim that the government hid evidence in her fraud conviction. She now has a new legal team.</p><br>
+<p><blockquote><em>The change in counsel could affect the timing and outcome of a high-profile case on startup fraud.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.nytimes.com/2026/12/27/business/elizabeth-holmes-legal-team.html">NYT Business</a> · <a href="https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/">TechCrunch</a></p><br>
+<p><h3><a href="https://www.nytimes.com/2026/12/27/business/media/avengers-doomsday-movies-box-office-sales.html">'Avengers: Doomsday' stays No. 1 with $118M but posts the steepest second-weekend drop in the series</a></h3><br>
+<em>Dec 27, 19:38</em></p><br>
+<p>The Marvel sequel held the top North American box-office spot with $118 million in ticket sales. It also had the biggest second-weekend decline of any 'Avengers' film.</p><br>
+<p><blockquote><em>It is a read on the health of the theatrical business and the pull of big franchises.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.nytimes.com/2026/12/27/business/media/avengers-doomsday-movies-box-office-sales.html">NYT Business</a></p><br>
+<p><h3><a href="https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html">Thousands of legal immigrants lose Medicare and Medicaid after eligibility rules narrowed</a></h3><br>
+<em>Dec 27, 19:52</em></p><br>
+<p>The NYT reports that the Trump administration and the Republican-controlled Congress narrowed Medicare and Medicaid eligibility rules. Thousands of longtime beneficiaries who are legal immigrants have lost access to care. The excerpt gives no exact numbers.</p><br>
+<p><blockquote><em>It is a regulatory change with direct effects on healthcare providers, insurers and the people who depend on coverage.</em></blockquote></p><br>
+<p>Sources: <a href="https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html">NYT Business</a><br>
+</p>
+</body>
+</html>

@@ -5,7 +5,100 @@
   <link href="https://jonaskjellin.github.io/pulsebrief-site/feed.xml" rel="self"/>
   <link href="https://jonaskjellin.github.io/pulsebrief-site/"/>
   <id>https://jonaskjellin.github.io/pulsebrief-site/</id>
-  <updated>2026-12-27T20:34:50.312Z</updated>
+  <updated>2026-12-28T14:07:47.779Z</updated>
+  <entry>
+    <title>Morning — Dec 28, 2026</title>
+    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-28-morning.html"/>
+    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-28-morning.html</id>
+    <updated>2026-12-28T14:07:47.779Z</updated>
+    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Morning Pulse&lt;/h1&gt;&lt;br&gt;
+&lt;em&gt;Sun, Dec 27, 18:00 → Mon, Dec 28, 07:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"&gt;Halo pulls its entire hosted HaloPSA platform offline after no-login exploit goes public&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 28, 04:49&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A researcher published an exploit chain with working proof-of-concept code that lets attackers run code on HaloPSA servers without signing in, and security companies that reviewed the code back his account. Halo has taken its whole hosted PSA platform offline in response. HaloPSA handles support tickets, billing and client work for MSPs and IT teams, so a compromise can reach many downstream customers.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Public PoC plus a platform shutdown makes this an active-risk event for MSPs, and a supply-chain concern for their clients.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"&gt;Critical Cacti flaw lets unauthenticated attackers create permanent admin accounts on some nginx setups&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 28, 06:46&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A researcher found that someone with no login can create a permanent administrator account in Cacti. The bypass works only where nginx passes requests to PHP-FPM without first checking that the requested file exists. The advisory, published on the Cacti GitHub page, lists versions 1.2.0 through 1.2.31 as affected.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Cacti sits inside network monitoring stacks, so an admin takeover gives attackers a view into the wider infrastructure.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"&gt;Critical Apache ActiveMQ flaw allows unauthenticated RCE when a WebSocket connector is exposed&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 28, 05:16&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A critical flaw in ActiveMQ Classic lets an attacker run code without logging in on any installation with a reachable WebSocket connector. Fixed releases 5.19.13 and 6.4.1 were already out when Apache disclosed the issue over the weekend. Apache also published 11 advisories for Airflow provider packages at the same time.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;ActiveMQ brokers are a repeat target for exploitation, so internet-facing instances need a patch check.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://it.arizona.edu/incident"&gt;University of Arizona systems down after cybersecurity incident&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 28, 04:45&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The University of Arizona's IT department posted an incident notice saying systems are down after a cybersecurity incident. The Hacker News thread has 149 points. The excerpt does not say what kind of attack it was, what data is affected, or when services will return.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Universities are frequent ransomware and data-theft targets, and a campus-wide outage in the holiday window is a developing story.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://it.arizona.edu/incident"&gt;University of Arizona IT&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=51081476"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/"&gt;Telco breaches pile up: Rogers discloses its second of 2026, Vodafone attack dated to Dec 22&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 27, 18:18&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;SecurityWeek reports that hackers accessed an internal Rogers system holding data on some internet and TV customers in three Canadian provinces, the company's second breach this year. TechCrunch says Vodafone's cyberattack happened on December 22 and exposed 'limited information about some customers'. Euronews adds that Britain's cyber chief warns AI could help criminals and hostile states target critical infrastructure within two years.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Two telco breaches in one window, with scope still unclear for both, keep fraud and phishing risk high for their customers.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/"&gt;SecurityWeek&lt;/a&gt; · &lt;a href="https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/"&gt;TechCrunch&lt;/a&gt; · &lt;a href="https://www.euronews.com/2026/12/27/vodafonethree-hit-by-cyberattack-as-uk-faces-record-year-for-security-breaches"&gt;Euronews&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"&gt;Vim flaw runs OS commands when a crafted text file is opened, even with strict modelines&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 28, 04:04&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Opening a specially crafted file in a vulnerable terminal Vim can run operating system commands with the user's privileges, and the strict modeline setting does not block it. The flaw is tracked as CVE-2026-160591 and rated 8.5 (High). Patch 9.2.1608 fixes it.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Vim is installed almost everywhere developers and admins work, so the patch is worth applying even though no exploitation has been reported.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"&gt;Intruder breached Mistral AI's Vibe sandboxes; customer code and secrets exposure unresolved (vendor-disclosed)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 28, 05:34&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Mistral AI told affected customers by email last week that an unidentified intruder accessed a limited number of Vibe sandboxes in early November. The sandboxes are temporary cloud workspaces where the Vibe assistant runs coding and office tasks. Depending on the task, a sandbox may have held source code from GitHub repositories or uploaded files. Whether customer code and secrets were actually exposed is not yet resolved.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a breach at an AI coding-agent platform, and it shows that agent sandboxes holding repos and credentials are a real target.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://twitter.com/addyosmani/status/2137276318526148657"&gt;HN thread claims an Anthropic engineer confirmed putting a trojan in Claude Desktop (unverified)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 28, 03:32&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A Hacker News post titled 'Anthropic engineer confirms putting a trojan in Claude Desktop' linked to a tweet and drew 1,868 points and 529 comments. The excerpt does not include the tweet's content, so the claim, its context and any Anthropic response are unverified. The title may overstate what the tweet says.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is the top-scoring story in the window and concerns the trust and integrity of a major vendor's desktop AI client, so it is worth watching for an Anthropic statement.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://twitter.com/addyosmani/status/2137276318526148657"&gt;Twitter/X (addyosmani)&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=51080837"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"&gt;Trump message warns Republicans a chip export bill would make an attack on Taiwan 'inevitable'&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 27, 23:15&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;TechCrunch reports that a message sent on behalf of President Trump warned congressional Republicans that new chip export controls 'could end up, literally, in World War III'. The excerpt does not name the bill or say how Congress is responding.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The White House is lobbying against export-control legislation aimed at AI chips, which could shift the rules for chipmakers and AI buyers.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"&gt;Google details guardrails to stop Gemini from weakening cryptography (vendor-originated)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 27, 20:32&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;TechCrunch covers Google's announcement that it is adding guardrails to keep Gemini from weakening cryptography. This follows the DeepMind blog post on cryptanalysis safeguards. TechCrunch notes that restricting model capabilities in the name of safety can be a fraught decision for tech companies.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a first-party move by a frontier lab to limit one class of AI-enabled attack capability, and it is now getting mainstream coverage.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://status.ansible.community"&gt;Ansible Galaxy down for over 24 hours with no recovery ETA&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 28, 01:46&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Ansible community status page shows Galaxy has been down for more than 24 hours with no estimate for recovery. The Hacker News thread has 185 points and 77 comments. The excerpt does not give a cause.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Galaxy is where many automation pipelines pull roles and collections, so a prolonged outage can break builds and deployments.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://status.ansible.community"&gt;Ansible community status&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=51079983"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://axxzywastaken.github.io/aurora-feed/"&gt;M4 Max on Linux reportedly gets up to 2.8x the battery life&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 28, 01:56&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A project page claims that Linux on an M4 Max Mac delivers up to 2.8 times the battery life. The Hacker News thread has 615 points and 310 comments. The excerpt gives no test method, so the claim is unverified.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;If the numbers hold, it would be a big step for Linux on Apple Silicon, and it drew strong developer interest.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://axxzywastaken.github.io/aurora-feed/"&gt;Aurora Feed&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=51080048"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html"&gt;FM radio cartridge for the Game Boy draws 120+ points on HN&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 28, 05:39&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A hobbyist electronics write-up describes an FM radio cartridge for the Game Boy. The Hacker News thread has 121 points and 10 comments. The excerpt gives no build details.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a niche hardware project, low priority, but it is part of the steady flow of retro-hardware work that does well on HN.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html"&gt;epbarger.github.io&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=51081936"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/27/business/elizabeth-holmes-legal-team.html"&gt;Elizabeth Holmes's longtime law firm withdraws days before a hearing on her evidence claim&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 27, 20:07&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Elizabeth Holmes's longtime lawyers say they are withdrawing as counsel for the Theranos founder, according to TechCrunch and the NYT. The move comes days before a scheduled hearing on her claim that the government hid evidence in her fraud conviction. She now has a new legal team.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The change in counsel could affect the timing and outcome of a high-profile case on startup fraud.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/27/business/elizabeth-holmes-legal-team.html"&gt;NYT Business&lt;/a&gt; · &lt;a href="https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/27/business/media/avengers-doomsday-movies-box-office-sales.html"&gt;'Avengers: Doomsday' stays No. 1 with $118M but posts the steepest second-weekend drop in the series&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 27, 19:38&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Marvel sequel held the top North American box-office spot with $118 million in ticket sales. It also had the biggest second-weekend decline of any 'Avengers' film.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a read on the health of the theatrical business and the pull of big franchises.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/27/business/media/avengers-doomsday-movies-box-office-sales.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html"&gt;Thousands of legal immigrants lose Medicare and Medicaid after eligibility rules narrowed&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 27, 19:52&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The NYT reports that the Trump administration and the Republican-controlled Congress narrowed Medicare and Medicaid eligibility rules. Thousands of longtime beneficiaries who are legal immigrants have lost access to care. The excerpt gives no exact numbers.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a regulatory change with direct effects on healthcare providers, insurers and the people who depend on coverage.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html"&gt;NYT Business&lt;/a&gt;&lt;br&gt;
+&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Evening — Dec 27, 2026</title>
     <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-27-evening.html"/>
@@ -1811,104 +1904,6 @@
 &lt;p&gt;NYT Magazine tells the inside story of the $111 billion deal to form what it calls potentially the world's most powerful media company, involving Skydance and Warner Bros. It is a long-form feature on how the deal was done.&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a look at the largest media consolidation in play, with implications for studios, streaming and advertising.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/21/magazine/david-larry-ellison-skydance-warner-bros.html"&gt;NYT Business&lt;/a&gt;&lt;br&gt;
-&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Afternoon — Dec 21, 2026</title>
-    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-21-afternoon.html"/>
-    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-21-afternoon.html</id>
-    <updated>2026-12-21T20:12:38.011Z</updated>
-    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Afternoon Pulse&lt;/h1&gt;&lt;br&gt;
-&lt;em&gt;Mon, Dec 21, 07:00 → Mon, Dec 21, 13:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"&gt;Eurostar discloses data breach exposing customer information&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 21, 12:22&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Eurostar, the operator of Western Europe's largest high-speed rail network, said hackers stole data belonging to an undisclosed number of customers. Politico EU reports the incident comes as people travel home for Christmas. The material provided does not say what data was taken, how many people are affected or how the attackers got in.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A consumer-facing breach at a major cross-border operator at peak travel time raises phishing and regulatory (GDPR) exposure, and the scale is still unknown.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"&gt;BleepingComputer&lt;/a&gt; · &lt;a href="https://www.politico.eu/article/eurostar-suffers-cyberattack-affecting-customer-data/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Politico EU&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/"&gt;UK tax agency HMRC breach affected 8.5 million; attackers used an Oracle WebLogic flaw the agency knew about but had not patched&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 21, 11:40&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;SecurityWeek reports that HM Revenue and Customs was hacked in 2023 through an Oracle WebLogic vulnerability it was aware of but did not patch. The breach affected 8.5 million people. The material provided does not give the data types involved or the attacker.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A government agency was breached through a known, unpatched flaw. This is a clear example of patch-management failure at very large scale.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html"&gt;FBI exposes North Korea-linked fake blockchain firm tied to the $6.3B Binance heist&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 21, 08:27&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The FBI is warning of a social engineering campaign by TraderTraitor (also tracked as Jade Sleet, Slow Pisces and UNC4899). The campaign targets DevOps employees at blockchain and crypto companies, and the actors ran a fictitious company as cover. The headline links the group to a $6.3 billion Binance heist, but the material provided does not give the details of that link.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The FBI is publicly naming a state-backed actor that targets developers and DevOps staff, the same population at risk from the recent developer-tooling and credential-theft campaigns.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/"&gt;Guitar Center (4.4M people) and Konami (2.2M records) disclose breaches&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 21, 09:26&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data. Separately, Konami said hackers compromised its Konami Style online service and may have leaked account data, including personal information, covering up to 2.2 million records.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Two consumer-brand breaches in a single morning, with payment card data involved at one, keep fraud and credential-reuse risk high for the holiday shopping season.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/"&gt;SecurityWeek (Guitar Center)&lt;/a&gt; · &lt;a href="https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/"&gt;SecurityWeek (Konami)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.wired.com/story/credit-card-skimmer-attacks-on-e-commerce-are-back-in-a-big-way/"&gt;Credit card skimmer attacks on e-commerce are back, with 100+ sites infected in recent weeks&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 21, 12:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Wired reports that a raft of reports document more than 100 sites infected with card skimmers in recent weeks. The material provided does not name the campaigns, the platforms or the attackers.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Skimmer activity at this level during peak holiday spending means higher card-fraud exposure for merchants and shoppers.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.wired.com/story/credit-card-skimmer-attacks-on-e-commerce-are-back-in-a-big-way/"&gt;Wired Security&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html"&gt;AuroraEx investment scam spreads Android rooting malware and iOS malware aimed at 150+ crypto wallet apps&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 21, 12:30&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;ESET details two mobile malware families distributed through a fraudulent investment platform called AuroraEx: GhostBroker on Android and DarkSwordBroker on iPhones. The platform moved from a web-only version to an app-based one. The headline says the malware targets more than 150 crypto wallet apps. The material provided is truncated.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Android rooting and iOS malware delivered by a scam site show that mobile-targeted fraud is getting more technically capable.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/microsoft-ceo-ai-powered-cyberattacks/"&gt;Nadella warns AI agents put nation-state-level attacks within anyone's reach, and AI labs risk a 'permanent tax' on cyber defence&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 21, 10:05&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;In a December 20 post on X, Microsoft CEO Satya Nadella said AI agents could put cyberattack capabilities once limited to nation-states within reach of people without those resources. He said a simple message could set a persistent attacker in motion. Euronews adds that he warned AI labs risk imposing a 'permanent tax' on cyber defence, and that the comments come days after hackers exploited a flaw in Microsoft's own software to target US government agencies. The material provided does not describe that exploitation. His warning is about a lower barrier to entry, not a specific attack.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It comes from the head of a major AI and security vendor, and it lines up with the ongoing argument over lab restrictions and AI-enabled offense.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/microsoft-ceo-ai-powered-cyberattacks/"&gt;Cybersecurity News&lt;/a&gt; · &lt;a href="https://www.euronews.com/2026/12/21/microsofts-nadella-warns-ai-labs-risk-imposing-a-permanent-tax-on-cyber-defence"&gt;Euronews Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/"&gt;Congress rushes to tighten AI chip export controls after Nvidia investigations&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 21, 09:37&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;SecurityWeek reports that Congress is rushing to clamp down on national security risks after Nvidia technology made its way to China. This is the context for the Senate-passed export controls bill that the House could take up Monday. The material provided does not give the bill's specific terms.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The legislation is moving fast and could change how AI hardware reaches China, which affects both chip vendors and anyone buying compute.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/"&gt;Huawei's Atlas 950 is China's best attempt to catch up with Nvidia, with a custom AI model to go with it&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 21, 11:45&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Wired got a look at Huawei's Atlas 950 AI machine, which it calls China's best attempt to catch up in the AI arms race. Huawei has also developed a custom AI model to help companies use it. Wired's headline says it 'just might (eventually) work', so this is a hands-on impression, not a performance verdict.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It bears on whether US export controls actually hold back Chinese AI capability, the question driving the congressional push.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/"&gt;Wired AI&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/"&gt;Wired: AI data-center opposition has shifted from water and power to fear of what the AI will do&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 21, 12:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Wired argues that for about two years people opposed data centers because they consumed water and electricity. In 2026 a new objection emerged: the AI systems the data centers empower. This is an analysis piece, not a news report.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Shifting public sentiment affects permitting and politics for AI infrastructure, as the Texas item in this brief shows.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/"&gt;Wired AI&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html"&gt;Post-quantum migration deadlines tighten: Chrome sets March 15, 2027 and NIST says it will set an earlier date&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 21, 12:30&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The Hacker News reports that Chrome has set a post-quantum deadline of March 15, 2027 and NIST says it will set an earlier date than 2030. This followed Anthropic's November 30 publication of a theoretical quantum attack on the math behind ML-KEM and ML-DSA. The attack does not break either standard, and NIST says it remains confident in both. The piece appears to be a how-to for organisations, so treat its framing as advocacy. The material provided is truncated and mentions an NSA action on December 2 without details.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Concrete browser and standards deadlines turn post-quantum migration from a long-term plan into a near-term project. The Anthropic research is vendor-originated.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix"&gt;Omdia analysts: OT has no real air gap, and AI speeds up exploitation and raises 2027 risks&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 21, 12:05&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Dark Reading ran three interviews with Omdia analysts. Hollie Hennessy says air gapping and legacy defences no longer protect OT environments. Theresa Lanowitz says AI accelerates vulnerability exploitation and traditional pen testing falls short. Rik Turner covers AI as both a force multiplier and a threat, plus digital sovereignty and quantum risks for 2027. These are analyst opinions, not incidents.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;They give a quick read on the themes CISOs are being told to plan for in 2027.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix"&gt;Dark Reading (Hennessy)&lt;/a&gt; · &lt;a href="https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience"&gt;Dark Reading (Lanowitz)&lt;/a&gt; · &lt;a href="https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks"&gt;Dark Reading (Turner)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/"&gt;MIT Technology Review publishes its list of the six worst technologies of 2026&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 21, 11:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;MIT Technology Review's annual list names the technological mistakes, menaces and misfires of the year, aimed at companies and people deploying technology in worrying ways. The material provided does not include the six entries.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is an editorial year-end verdict from a major outlet, and likely to shape the narrative on which technologies drew the most criticism.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/"&gt;MIT Technology Review&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/21/altria-and-japan-tobacco-raise-imperial-brands-bid-before-christmas-deadline"&gt;Altria and Japan Tobacco raise Imperial Brands bid to about £29B in a fourth joint offer&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 21, 10:54&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Altria and Japan Tobacco made a fourth joint offer for Imperial Brands, the UK maker of Davidoff cigarettes, valuing it at about £29 billion (€34.7bn). Imperial rejected the three earlier proposals. The raised bid comes before a Christmas deadline.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a deal of roughly €35 billion, and the repeated raises suggest the bidders are serious and a deal could land soon.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/21/altria-and-japan-tobacco-raise-imperial-brands-bid-before-christmas-deadline"&gt;Euronews Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html"&gt;Texas data center developers bet the incoming Democratic governor won't derail them&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 21, 11:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The NYT reports that Texas's incoming Democratic governor has promised to pause data center permitting. Many developers have not been dissuaded by the regulatory uncertainty. The material provided does not give project counts or investment figures.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Texas is a major AI-infrastructure market, so a permitting pause would affect build-out plans and power demand.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.politico.eu/article/eu-countries-fail-again-to-agree-on-industrial-accelerator-act-and-car-package/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;EU countries again fail to agree 'Made in Europe' industrial rules&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 21, 11:02&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;EU countries failed again to agree on the Industrial Accelerator Act and the car package. The Lithuanian presidency will take over leading negotiations in January. A separate Euronews analysis says Europe got tougher on China in 2026 and asks whether it can stay united when the costs become apparent.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The rules will decide local-content and trade-defence conditions for European industry, and the delay pushes the outcome into 2027.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.politico.eu/article/eu-countries-fail-again-to-agree-on-industrial-accelerator-act-and-car-package/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Politico EU&lt;/a&gt; · &lt;a href="https://www.euronews.com/2026/12/21/europe-got-tough-on-china-in-2026-but-is-it-ready-to-pay-the-price"&gt;Euronews Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series"&gt;Xbox and Skydance expand partnership: first Halo feature film and a Warcraft TV series&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 21, 12:53&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Microsoft's Xbox division announced the first-ever Halo feature film on Friday and a Warcraft TV series, both under an expanded partnership with Skydance. The untitled Warcraft series will be executive produced by Jonathan Nolan, Lisa Joy and Athena Wickham, the Westworld team. The material provided gives no dates or budgets. This is a vendor-originated announcement.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows Microsoft leaning on its gaming IP for media revenue.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series"&gt;The Verge&lt;/a&gt;&lt;br&gt;
 &lt;/p&gt;</content>
   </entry>
 </feed>
