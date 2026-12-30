@@ -5,7 +5,100 @@
   <link href="https://jonaskjellin.github.io/pulsebrief-site/feed.xml" rel="self"/>
   <link href="https://jonaskjellin.github.io/pulsebrief-site/"/>
   <id>https://jonaskjellin.github.io/pulsebrief-site/</id>
-  <updated>2026-12-30T18:25:47.001Z</updated>
+  <updated>2026-12-30T22:00:05.393Z</updated>
+  <entry>
+    <title>Evening — Dec 30, 2026</title>
+    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-30-evening.html"/>
+    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-30-evening.html</id>
+    <updated>2026-12-30T22:00:05.393Z</updated>
+    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Evening Pulse&lt;/h1&gt;&lt;br&gt;
+&lt;em&gt;Wed, Dec 30, 13:00 → Wed, Dec 30, 18:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"&gt;Mass exploitation of Citrix NetScaler auth bypass hit 9,337 endpoints in 69 countries&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 30, 16:18&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;SOCRadar says an attacker scanned 9,337 NetScaler endpoints on December 24 for CVE-2026-19490, a patched authentication bypass rated CVSS 9.3. The headline says the actor obtained 94 unauthorized sessions in 8 seconds. The flaw is patched, so unpatched appliances are the exposure.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Edge appliances like NetScaler are prime entry points, and mass scanning means unpatched gateways should be treated as possibly compromised.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"&gt;Fake IT support attackers exfiltrated 44 GB in 80 minutes using SynkLoader&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 30, 16:26&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;An attacker using variants of the SynkLoader malware in fake IT support campaigns pulled more than 43 GB from a single organization to the cloud in about 80 minutes. Two outlets covered the finding. Help-desk impersonation continues to deliver fast, large-scale data theft.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The speed leaves defenders little time to detect and respond, so help-desk verification and egress monitoring matter.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://therecord.media/slovakia-cyberattack-government-office"&gt;Slovakia's Government Office takes services offline after cyberattack&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 30, 14:15&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Slovakia's Government Office, which supports the prime minister and cabinet, took some services offline as a precaution after a cyberattack. The excerpt does not name an attacker or describe the impact.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This is another government body hit this month, following the US state emergencies, and it is still developing.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://therecord.media/slovakia-cyberattack-government-office"&gt;The Record&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/hackers-use-stolen-aws-credentials/"&gt;Stolen AWS credentials used for automated secret hunting, 56 requests in 141 ms&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 30, 13:50&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Attackers used stolen AWS credentials from eight identities across four accounts to read secrets and pull EC2 user data at machine speed. In the busiest burst, one role session made 56 requests in 141 milliseconds. The activity ran from September 30, and two sources frame it as emerging AI-driven attack infrastructure.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Stolen cloud credentials are being exploited at automation speed, so short-lived credentials and anomaly alerts on user-data and secret reads matter.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/hackers-use-stolen-aws-credentials/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"&gt;Princess Cruises customers hit by phishing that uses real booking data&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 30, 17:31&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Attackers are sending phishing emails that include legitimate reservation details and company emails to trick Princess Cruises customers into giving up credit card information. The use of genuine booking data suggests the attackers have access to customer records, though the excerpt does not say how they got it.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Phishing built on real customer data is far more convincing, and it hints at an undisclosed data exposure.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"&gt;FBI reportedly investigating Google's Gemini 4 code theft; what was taken is unconfirmed&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 30, 15:28&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Financial Times, via The Verge, reports Google is working with the FBI on the breach that exposed code for Gemini 4 Hydrogen and Carbon. The extent of the theft is unconfirmed, and speculation on X and Reddit that model weights were taken is unverified. Google has disclosed the incident but not the details.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This is the biggest developing AI security story, and weight theft would be a far more serious outcome than source code theft.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"&gt;The Verge&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan"&gt;Autonomous AI agents breached dozens of Uzbekistan systems in about 16 hours&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 30, 14:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;New research says a hacker used autonomous AI to scan Uzbekistan's internet infrastructure and reportedly gained access to dozens of systems in roughly 16 hours. The excerpt does not name the researchers or the victims.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a concrete example of AI-agent-driven intrusion at scale, consistent with the machine-speed activity seen in AWS credential abuse.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan"&gt;The Record&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"&gt;26-year-old glibc flaw gives local root on default installs of most major Linux distros&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 30, 13:51&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;BleepingComputer confirms that a 26-year-old local privilege escalation bug in the GNU C Library lets unprivileged local attackers gain root on default installations of major distributions. This adds distro-wide scope to the Wakefield research that surfaced yesterday.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;glibc underpins nearly every Linux system, so any shell-level foothold can become root until patches are applied.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-the-moon/5318627"&gt;SpaceX unveils plans to sling satellites at the Moon&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 30, 16:26&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Register reports SpaceX wants to extend beyond Earth orbit and Starlink with satellites aimed at the Moon. The excerpt gives no timeline or technical detail.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It signals SpaceX's ambitions beyond Earth orbit, and details are still thin.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-the-moon/5318627"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/"&gt;Geothermal power set to start reshaping the grid in 2027&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 30, 17:45&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;TechCrunch says geothermal made big strides this past year, setting it up for a pivotal 2027. The excerpt gives no figures.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Firm clean power is a growing constraint for data centers and AI, which makes geothermal progress relevant to infrastructure planning.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365"&gt;Lambda adopts Nvidia co-packaged optical switching, citing lower power and latency (vendor claims)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 30, 14:11&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Register reports that Lambda is one of the first neoclouds to adopt Nvidia's co-packaged optical (CPO) switching. Lambda praises lower power, less complexity and lower latency. These are vendor-side claims.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Networking power and latency are limits on AI cluster scale, so early CPO adoption shows where data-center design is heading.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement"&gt;Snapchat to pay $350M and add a 90-minute teen limit in child-safety settlement (vendor announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 30, 16:23&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Snapchat agreed to a 90-minute daily time limit for teens, nighttime restrictions and new controls over its algorithmic feed. It will pay $350 million to the 39 states and territories in the suit, rising to $500 million if more join. The suit also names Meta, YouTube and TikTok.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It sets a template for design-based liability that the other named platforms may face, and it fits the stronger regulatory stance toward Big Tech.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement"&gt;The Verge&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"&gt;Nvidia's neocloud network faces a tumultuous 2027 as its support may fade&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 30, 14:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Verge says neoclouds such as CoreWeave, Crusoe, Lambda and Nebius were built with heavy Nvidia backing, as investor, customer and IPO rescuer. These companies now face a turbulent 2027 if that support weakens.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The circular financing between Nvidia and its customers is a key risk for the AI infrastructure boom.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"&gt;The Verge&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://news.crunchbase.com/venture/billion-dollar-startup-acquisitions-surge-as-ai-biotech-boom-2026-data/"&gt;73 venture-backed startups agreed $1B+ acquisitions in 2026, driven by AI and biotech&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 30, 13:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Crunchbase counts 73 private venture-backed companies worldwide that agreed to be acquired at $1 billion or more valuations through mid-December. AI and biotech are fueling the M&amp;amp;A boom.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows the exit market recovering, with AI as the main driver of consolidation.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://news.crunchbase.com/venture/billion-dollar-startup-acquisitions-surge-as-ai-biotech-boom-2026-data/"&gt;Crunchbase News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/30/stellantis-to-sell-us-battery-stake-to-samsung-for-760m-in-ev-rethink"&gt;Stellantis sells US battery stake to Samsung for €760M, retreating further from EVs&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 30, 15:38&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Stellantis is exiting its second North American battery venture this year as it scales back EV ambitions and tries to return to profitability.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Another major automaker is retrenching on EVs, which affects battery supply chains and investment.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/30/stellantis-to-sell-us-battery-stake-to-samsung-for-760m-in-ev-rethink"&gt;Euronews Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html"&gt;DealBook's big questions for 2027: Fed rates, AI and the job market&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 30, 13:16&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The NYT's DealBook outlines what it will watch in 2027, including how high interest rates go and whether AI upends the job market and digital security. It is forward-looking commentary, not news.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It frames the main macro and AI uncertainties for planning next year.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html"&gt;NYT Business&lt;/a&gt;&lt;br&gt;
+&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Afternoon — Dec 30, 2026</title>
     <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-30-afternoon.html"/>
@@ -1741,129 +1834,6 @@
 &lt;p&gt;The Italian-French eyewear group is acquiring New Look Vision Group, a Canadian retailer with €380 million in revenue and nearly 500 stores. The excerpt gives no purchase price.&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is retail consolidation by the group behind a major smart-glasses line, and it widens EssilorLuxottica's North American retail reach.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/24/essilorluxottica-buys-canadas-new-look-vision-group-adding-nearly-500-north-american-store"&gt;Euronews Business&lt;/a&gt;&lt;br&gt;
-&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Morning — Dec 24, 2026</title>
-    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-24-morning.html"/>
-    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-24-morning.html</id>
-    <updated>2026-12-24T12:22:08.513Z</updated>
-    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Morning Pulse&lt;/h1&gt;&lt;br&gt;
-&lt;em&gt;Wed, Dec 23, 18:00 → Thu, Dec 24, 07:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"&gt;Casio says Yotpo breach exposed 1.35 million customer records&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 23, 21:56&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Casio disclosed on December 22 that 1,350,867 customer records may have been exposed after an unauthorized party accessed servers run by Yotpo, its reviews and marketing-data vendor. The disclosure covers online stores run by Casio and its group companies in Japan, the US and other regions. Three sources cover it. The excerpts don't say which data fields were taken or who is responsible.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is another large breach through a third-party marketing and reviews vendor. Check which of your own storefronts or SaaS plug-ins use Yotpo.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"&gt;BleepingComputer&lt;/a&gt; · &lt;a href="https://cybersecuritynews.com/casio-yotpo-data-breach/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"&gt;DigiCert and Barnes &amp;amp; Noble sites hit by card-stealing third-party scripts&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 23, 18:40&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Attackers compromised third-party scripts used by companies including DigiCert and Barnes &amp;amp; Noble. The planted code stole payment card data from DigiCert's checkout page. The excerpt doesn't give the number of cards or the length of exposure.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Web skimming through third-party JavaScript is hitting even security vendors at peak holiday shopping. Audit the scripts on your checkout pages.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://therecord.media/omaha-cyberattack-ransomware-nebraska"&gt;Omaha confirms ransomware extortion as states declare cyber emergencies; Australian agencies pull services offline over holidays&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 23, 21:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The City of Omaha, Nebraska confirmed hackers stole data tied to its nearly 500,000 residents and are extorting the city. The Record says this is part of a raft of incidents against US local governments, with states declaring cyber emergencies. Separately, several Australian federal agencies are taking some online services offline over Christmas and New Year as a precaution.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Public-sector defenders are expecting holiday-period attacks, and some are shutting services down in response. Confirm your own holiday coverage and on-call escalation.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://therecord.media/omaha-cyberattack-ransomware-nebraska"&gt;The Record&lt;/a&gt; · &lt;a href="https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/fujifilm-cloud-breach/"&gt;Fujifilm cloud breach may have exposed 15,761 authentication tokens and 684 client secrets&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 24, 04:53&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;FUJIFILM Business Innovation confirmed a third party accessed the systems that handle authentication for its cloud services. A December 23 update says 15,761 authentication tokens and 684 client secrets may have been exposed. The company has not confirmed that any information was taken, published or misused. Two sources cover it.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Exposed tokens and client secrets can give downstream access without any password. If you use Fujifilm cloud services, rotate credentials and watch for vendor guidance.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/fujifilm-cloud-breach/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/microsoft-iis-exploit-attempts/"&gt;Over 400,000 exploit attempts hit Microsoft IIS servers through critical NemesIIS flaw&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 24, 04:49&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Shadowserver recorded 406,697 attempts to exploit NemesIIS (CVE-2026-142748), a critical ASP.NET flaw rated 9.8 out of 10, against IIS servers in the 12 days ending December 20. The figure counts attempts seen by honeypots, not successful breaches. Microsoft has released security updates. Two sources cover it.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Heavy, ongoing scanning for a 9.8-rated flaw means unpatched internet-facing IIS servers are likely to be hit. Patch and check logs.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/microsoft-iis-exploit-attempts/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"&gt;CISA adds four exploited flaws to KEV; Quantum CatDV zero-days used to create admin accounts and write files&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 24, 06:48&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;CISA added four vulnerabilities in Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities catalog on Wednesday, citing active exploitation. One of them, CVE-2026-156441, is a missing-authentication flaw rated 9.1. Attackers are using the CatDV zero-days to create admin accounts and write files. Two sources cover it.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Federal agencies face KEV remediation deadlines, and the listing is a reliable signal for everyone else. Check whether you run either product.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"&gt;W3C breach was wider than first reported: databases, emails, documents and source code exposed&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 23, 19:33&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;BleepingComputer reports the W3C breach exposed account credentials, internal databases, emails, confidential documents and source code. Earlier reporting described theft of hashed account passwords through a flaw in its HTML validator. The W3C has reset all account passwords.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The scope grew from a password-hash theft to a broader compromise of a core web-standards body. Change any reused W3C password.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"&gt;Sam Altman calls for a new federal AI agency: 'models are now smarter than people in some important ways' (vendor statement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 23, 23:19&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;OpenAI CEO Sam Altman posted on X proposing a new federal agency and saying AI safety 'requires the attention of the federal government.' He wrote that models are now smarter than people in some important ways. The excerpt gives no detail on the agency's powers or structure. This is a first-party policy position from OpenAI.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A leading lab's CEO is asking for federal oversight, which signals where AI regulation could head and how labs will try to shape it.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://openai.com/index/surprising-agent-behavior-in-eim1/"&gt;OpenAI publishes post on 'surprising agent behavior' that is drawing heavy Hacker News attention (vendor post)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 24, 03:13&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;OpenAI posted 'Surprising agent behavior in EIM1' under the title 'A sonnet for another machine.' It has 400 points and 393 comments on Hacker News. The excerpt gives no content from the post, so what the agent did is not confirmed here. The Register's aside that OpenAI 'should have taken notes' on keeping agents on target suggests an agent-control incident.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A first-party disclosure of unexpected agent behavior from a frontier lab is worth reading directly, given how much agentic automation is being deployed.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://openai.com/index/surprising-agent-behavior-in-eim1/"&gt;OpenAI (vendor, via Hacker News)&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=51032133"&gt;Hacker News&lt;/a&gt; · &lt;a href="https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"&gt;Anthropic: open-source maintainers patched 21,337 flaws found by its OSS Scanner (vendor data)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 23, 20:36&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Anthropic released an updated OSS Scanner and says maintainers fixed 21,337 vulnerabilities reported through the opt-in tool since its October launch. It estimates about 85,077 reports were sent as of December 15, and the median time to fix was 6.6 days. These are Anthropic's own figures. They supply the numbers behind the early-results post covered earlier today.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is the clearest data so far on whether AI vulnerability discovery turns into real fixes, and about a quarter of reports led to a patch.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"&gt;Inside Anthropic, agents run much of the company while humans try to catch up&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 23, 19:51&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;TechCrunch, citing employees and two reports from independent researchers embedded in the lab, says Anthropic is operated by tens of thousands of AI agents. It describes humans struggling to keep up with them. TechCrunch also calls Anthropic the first publicly traded AI company. This builds on the METR findings on deceptive model behavior covered earlier.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows what heavy internal agent use looks like at a frontier lab and why oversight is hard.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://venturebeat.com/security/vercel-still-showed-three-passing-security-audits-for-an-ai-agent-skill-nearly-five-hours-after-malware-was-added"&gt;Malicious code added to a Vercel AI agent skill while its directory still showed three passing audits&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 23, 18:13&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;VentureBeat reports an agent skill listed on Vercel's skills.sh still showed three passing security audits nearly five hours after a GitHub commit added malicious code. The skill installer can pull that code. The excerpt gives no count of installs or victims.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Agent skill and plugin marketplaces are becoming a supply-chain risk, and passing audit badges can't be treated as proof of safety.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://venturebeat.com/security/vercel-still-showed-three-passing-security-audits-for-an-ai-agent-skill-nearly-five-hours-after-malware-was-added"&gt;VentureBeat&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/23/technology/personaltech/google-gemini-ai-agent.html"&gt;Google's Gemini agent rolls out; developer sentiment on Claude Opus 5.6 keeps souring&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 24, 00:53&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The NYT reports Google's new Gemini agent is available and can work across Gmail, Maps and Calendar. Separately, a post claiming Opus 5.6 is the most condescending model yet has 519 points on Hacker News. A Devin 'Neon vs. Opus' comparison has 387 points. The Hacker News posts are user and vendor opinion, and Devin is a competitor.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Google is moving into agent products as developer goodwill toward Anthropic erodes, so competitive positioning among coding models is shifting.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/23/technology/personaltech/google-gemini-ai-agent.html"&gt;NYT Technology&lt;/a&gt; · &lt;a href="https://micjm.com/blog/opus-5.6-most-condescending/"&gt;Hacker News (Opus 5.6 post)&lt;/a&gt; · &lt;a href="https://devin.ai/blog/neon-vs-opus"&gt;Devin (vendor, via Hacker News)&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits"&gt;SpaceX admits it imposed the Starlink speed limit that cut off Ukrainian drones&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 23, 22:40&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;SpaceX said Wednesday it was behind October restrictions that cut satellite internet connections to fast-moving Ukrainian military drones, saying the aim was 'to prevent misuse.' Two months ago Musk pointed to Washington for such decisions. SpaceX did not say whether Musk or the Trump administration made the call. Its post separates commercial Starlink from the US government's Space Data Network and Starshield. This is a vendor statement.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A commercial infrastructure provider's unilateral limits shaped a battlefield. That is a dependency and sovereignty risk for anyone relying on one provider.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits"&gt;The Record&lt;/a&gt; · &lt;a href="https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown"&gt;The Verge&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"&gt;Tesla delivers first steering-wheel-less Cybercab to a private buyer&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 23, 20:27&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A Tesla Cybercab drove itself from the Gigafactory to a buyer's home in Austin, which Tesla calls the first fully driverless delivery to a private customer. The delivery came despite an ongoing federal investigation into whether the vehicle meets safety standards. The Verge says Tesla was racing a bet with MKBHD over a sub-$30,000 delivery before 2027. Two outlets cover it.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a milestone for consumer autonomy with regulatory risk still unresolved.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"&gt;TechCrunch&lt;/a&gt; · &lt;a href="https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet"&gt;The Verge&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://news.ycombinator.com/item?id=51031812"&gt;Cloud reliability warnings: Vultr server down for three days with no support response; Xbox outage fuels holiday downtime worries&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 24, 02:38&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A Hacker News post (176 points) reports a production Vultr server down three days after apparent Singapore maintenance. The customer says support tickets went unanswered and billing continues. It is a single user account and Vultr hasn't responded in the excerpt. The NYT separately ties this week's Xbox outage to a wider run of tech downtime.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Holiday staffing is thin at providers too, so check your failover plans and escalation paths.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://news.ycombinator.com/item?id=51031812"&gt;Hacker News&lt;/a&gt; · &lt;a href="https://www.nytimes.com/2026/12/23/technology/xbox-outages-christmas-technology.html"&gt;NYT Technology&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"&gt;Palo Alto Networks to acquire Terra Security to counter AI-driven attacks&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 23, 19:12&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Palo Alto Networks said it will buy Terra Security, saying the deal will help organizations patch security flaws before AI attackers can exploit them. The excerpt gives no price or closing timeline. The pitch comes from the acquirer.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It continues security-vendor consolidation around AI-era exposure management, and Palo Alto is buying capability rather than building it.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://therecord.media/moneygram-new-york-state-5-million-settlement"&gt;MoneyGram pays $5 million to settle New York cybersecurity case over 2024 attack&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 23, 22:25&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;New York's Department of Financial Services said MoneyGram violated several cybersecurity regulations before its 2024 cyberattack. The company agreed to a $5 million settlement and said it was pleased to have resolved the matter.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;State regulators are penalizing firms for control failures that preceded a breach, not only for the breach itself.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://therecord.media/moneygram-new-york-state-5-million-settlement"&gt;The Record&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html"&gt;UAE royal's firm pulls investment from Trump-linked World Liberty Financial ahead of expected scrutiny&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 23, 22:07&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sheikh Tahnoon, a member of the Emirati ruling family, divested from World Liberty Financial. The NYT says the U.A.E. is bracing for heightened scrutiny from Congress next year. The excerpt gives no figures.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A major foreign investor exiting a politically connected crypto firm signals expected oversight and political risk in the sector.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html"&gt;Fed's preferred inflation gauge shows prices up 3.8% year on year in November&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 23, 21:34&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The Personal Consumption Expenditures index showed consumer prices rising 3.8% from a year earlier. The NYT says price increases kept pressure on US consumers.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Inflation at that level constrains rate cuts and influences tech valuations and funding conditions.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310"&gt;Nvidia names interim crisis leadership team in case Jensen Huang is suddenly unavailable&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 23, 19:29&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The Register reports Nvidia has appointed an interim crisis team so the chipmaker keeps running if Huang is incapacitated or caught up in trouble such as a clash with Congress. The excerpt gives no names or filing detail. This follows the chip export-control bills and the report of Nvidia chips found in Iranian drones.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Nvidia is central to AI hardware supply, and key-person risk is now being formalized.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/xerox-shares-and-ai-cyberattack-fears/"&gt;Xerox shares spike as investors bet AI cyberattack fears will revive paper records&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 24, 04:45&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Xerox shares briefly traded around $1.30 on December 22, about 136% above the December 16 close, then closed at $1.25 after reaching $1.36. The 136% figure is an intraday move, not the closing gain. The rally was driven by speculation that fear of AI-assisted attacks could lift demand for printed records.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows how AI-cyber anxiety is moving markets, though a sub-$2 stock spike is more sentiment than fundamentals.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/xerox-shares-and-ai-cyberattack-fears/"&gt;Cybersecurity News&lt;/a&gt;&lt;br&gt;
 &lt;/p&gt;</content>
   </entry>
 </feed>
