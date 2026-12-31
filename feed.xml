@@ -5,7 +5,105 @@
   <link href="https://jonaskjellin.github.io/pulsebrief-site/feed.xml" rel="self"/>
   <link href="https://jonaskjellin.github.io/pulsebrief-site/"/>
   <id>https://jonaskjellin.github.io/pulsebrief-site/</id>
-  <updated>2026-12-31T13:00:14.636Z</updated>
+  <updated>2026-12-31T18:40:26.328Z</updated>
+  <entry>
+    <title>Afternoon — Dec 31, 2026</title>
+    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-31-afternoon.html"/>
+    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-31-afternoon.html</id>
+    <updated>2026-12-31T18:40:26.328Z</updated>
+    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Afternoon Pulse&lt;/h1&gt;&lt;br&gt;
+&lt;em&gt;Thu, Dec 31, 07:00 → Thu, Dec 31, 13:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://therecord.media/european-banks-shut-online-services-amid-ai-fears"&gt;At least 18 European banks restrict online services as AI-enabled attack fears mount&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 31, 12:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Record reports that at least 18 banks in six European countries have limited online services over the past two weeks. Some acted after security breaches and others as a precaution. The concern is that AI-enabled cyberattacks could cause widespread disruption across the financial sector. The excerpt does not name the banks or the attackers.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This is sector-wide disruption in financial services, and it extends December's pattern of AI-linked attacks on government bodies.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://therecord.media/european-banks-shut-online-services-amid-ai-fears"&gt;The Record&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"&gt;GitHub rushes fix for flaw that could have compromised Actions workflows (vendor disclosure)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 31, 12:54&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;GitHub CTO Vladimir Fedorov said on X that the company learned of a potential issue overnight that could let a threat actor compromise certain Actions workflows. GitHub took immediate action, which temporarily disrupted Actions. Exploitation and the technical details have not been reported in the excerpt.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Compromised CI/CD workflows are a direct supply-chain risk, so check for unexpected workflow runs and review secrets exposed to Actions.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"&gt;CISA adds 8 exploited flaws to KEV; VMware vCenter has its third exploited bug in two months&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 31, 09:48&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;CISA added eight flaws affecting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF. One Trellix HX flaw carries a CVSS score of 9.2. SecurityWeek separately notes that the vCenter bug, CVE-2026-149566, is an authenticated command injection in a sendmail workflow that leads to arbitrary command execution. It is the third vCenter flaw flagged as exploited in two months.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;vCenter controls entire virtualization estates and is being hit repeatedly, so patch it and review for compromise.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"&gt;The Hacker News&lt;/a&gt; · &lt;a href="https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643"&gt;Phishers used a fake video conference to steal a CEO's password&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 31, 09:30&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Register reports that attackers built a fake video conference to trick a CEO into handing over a password. The lure involved asking the target to download an update over Telegram. The excerpt gives no victim or attribution details.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This is a concrete executive-targeting lure, and it shows why 'update' prompts in meeting tools and chat apps need explicit verification rules.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/"&gt;In Other News: Pentagon cyber strategy, ZeroTier hacked via suspected zero-day, $100K Starlink hack&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 31, 11:47&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;SecurityWeek's roundup lists a new Pentagon cyber strategy, a ZeroTier compromise through a suspected zero-day, a Starlink hack that earned a $100K reward, and a Linux backdoor. It also notes Google adding cryptanalysis safeguards. These are headline-level mentions only.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The ZeroTier incident is worth watching because it is network-overlay infrastructure that many teams use for remote access.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"&gt;Anthropic was also targeted by an attack similar to the Gemini 4 code theft, and blocked it&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 31, 09:51&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Reuters, citing a person familiar with the matter, reports that Anthropic detected and blocked attempts to breach its systems in an attack similar to the one Google disclosed this week. There is no evidence of material impact, and no source code or customer data was reported taken. The account is anonymously sourced, and SecurityWeek's roundup also notes Anthropic foiling cyberattacks.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It suggests a coordinated campaign against frontier AI labs rather than a one-off Google incident, following Mistral's disclosed breach.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"&gt;The Hacker News&lt;/a&gt; · &lt;a href="https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://github.com/DavidBellamy/claude-sift-beacon-evidence"&gt;'Claude Sift Beacon Evidence' GitHub repo hits 1,208 points on Hacker News&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 31, 09:50&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A GitHub repository titled 'Claude Sift Beacon Evidence' is the most upvoted item on Hacker News, with 1,208 points and 410 comments. The feed excerpt does not describe its contents, so the claims in it are unverified. The title suggests evidence about beacon-like behavior tied to Claude.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Very heavy community attention on a claim involving a major AI vendor's product is worth a look, but treat it as unconfirmed until the repo and any Anthropic response are reviewed.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://github.com/DavidBellamy/claude-sift-beacon-evidence"&gt;GitHub&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=51130170"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/"&gt;US agencies name the crypto algorithms at risk from AI discoveries; P-256 and Ed25519 are next&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 31, 09:33&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;SecurityWeek reports that the agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 following. This clarifies the algorithm list in yesterday's NSA, CISA and NIST warning.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It gives a concrete migration order, so teams can prioritize DSA and legacy DH groups first.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/"&gt;Wired: what a nurse wants patients to know about AI medical scribes&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 31, 11:30&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A Wired first-person piece says AI will likely be in the room to record and transcribe your next doctor's appointment. It covers the benefits, the risks and patients' rights. It is a explainer, not breaking news.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Ambient AI recording in healthcare is spreading, and it raises consent and data-handling questions.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/"&gt;Wired&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/"&gt;Vim flaw lets a crafted text file run commands on Linux and macOS&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 31, 09:15&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;BleepingComputer reports a vulnerability in the terminal-based Vim editor that lets attackers execute arbitrary OS commands when a user opens a specially crafted text file. It affects Linux and other Unix-like systems, including macOS. The excerpt does not give a CVE, affected versions or exploitation status.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Vim is installed almost everywhere developers and admins work, so opening untrusted files is now a risk until patches land.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html"&gt;Google rolls out post-quantum TLS on Android 12 and newer (vendor announcement)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 31, 09:34&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Google is making hybrid X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, the preferred TLS 1.3 key exchange on supported Android 12+ devices. The move comes a day after US agencies warned about weakening public-key cryptography.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This is a large-scale real-world post-quantum deployment and a model for how to migrate key exchange.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442"&gt;Airbus starts moving sensitive workloads from AWS to a French cloud by end of 2028&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 31, 10:15&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Register reports Airbus is laying the groundwork to shift sensitive workloads off its US provider. A lot of its estate will remain at AWS in the meantime. The target date is the end of 2028.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Data sovereignty is driving large European firms to split cloud estates, which matters for hyperscaler strategy.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"&gt;The Verge: AI data centers made power the biggest tech story of 2026&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 31, 13:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Verge's year-end report starts with Meta's $27 billion Louisiana AI data center, which was expected to use triple the electricity New Orleans does, with Entergy planning three new gas plants. It examines how tech companies gained influence over energy and grids. It is a retrospective.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Grid capacity and utility politics are now the binding constraint on AI infrastructure.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"&gt;The Verge&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847"&gt;Windows time sync still relies on a single source for over a billion devices&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 31, 12:33&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Register says Microsoft serves single-source timekeeping to over a billion devices, 'like it was 1992'. The excerpt does not detail an incident or fix.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Time sync underpins authentication such as Kerberos and logging, so single-source dependence is a resilience question.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html"&gt;Trump signs bill banning Chinese cars from the US for 15 years&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 31, 11:33&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The measure locks China, the world's largest auto exporter, out of the US market until at least 2042. The NYT reports the signing. Details of the bill's scope were not in the excerpt.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a major trade-protection move that reshapes the auto and connected-vehicle market and raises the risk of retaliation.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html"&gt;S&amp;amp;P 500 finishes 2026 up about 7% after nearly ending in the red on AI-trade doubts&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 31, 11:01&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Entering the final trading day, the S&amp;amp;P 500 is up 7 percent for the year. It nearly finished negative two weeks ago as doubts about the AI trade intensified. A companion DealBook piece says Wall Street forecasts largely missed the volatile 2026 run and previews what could make or break 2027.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Market sentiment on AI spending is the main swing factor for tech valuations and funding conditions next year.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html"&gt;NYT Business&lt;/a&gt; · &lt;a href="https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html"&gt;NYT DealBook&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/31/five-trade-battles-that-will-define-eu-us-relations-in-2027"&gt;Five trade battles likely to define EU-US relations in 2027&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Dec 31, 07:02&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Euronews lists unresolved disputes over digital regulation, semiconductor exports, steel tariffs, wine and drug prices. It says they threaten to reignite transatlantic trade tensions. It is a forward-looking analysis.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Digital regulation and chip export disputes could directly affect tech compliance and supply chains.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/31/five-trade-battles-that-will-define-eu-us-relations-in-2027"&gt;Euronews Business&lt;/a&gt;&lt;br&gt;
+&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Morning — Dec 31, 2026</title>
     <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-31-morning.html"/>
@@ -1726,104 +1824,6 @@
 &lt;p&gt;Warmer weather and higher refinery output pushed diesel under $5, according to the NYT. Prices remain 33 percent higher than at the start of the Iran war.&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Fuel costs feed into logistics and inflation, which shape tech funding conditions.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html"&gt;NYT Business&lt;/a&gt;&lt;br&gt;
-&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Evening — Dec 24, 2026</title>
-    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-24-evening.html"/>
-    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-24-evening.html</id>
-    <updated>2026-12-24T21:15:32.437Z</updated>
-    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Evening Pulse&lt;/h1&gt;&lt;br&gt;
-&lt;em&gt;Thu, Dec 24, 13:00 → Thu, Dec 24, 18:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"&gt;KFC Japan warns of breach affecting up to 17.45 million customers&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 24, 15:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;KFC Japan says hackers breached a third-party cloud analytics service it uses, exposing personal information of KFC app users. Up to 17.45 million customers may be affected. The excerpt does not say which data fields were taken or who is responsible.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This is another large breach through a third-party analytics vendor, and the scale makes it one of the biggest consumer-data exposures this week.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"&gt;PaperCut says attackers are using AI to chain zero-days in internet-facing NG/MF servers (vendor warning)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 24, 14:02&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;PaperCut warns that threat actors are exploiting multiple unpatched zero-day flaws in internet-facing NG and MF print management servers through AI-generated, multi-step attack chains. The company says it learned of the activity from confidential briefings by security intelligence groups and Anthropic's security research lab. Two sources cover it. The warning comes from the vendor and no patch is mentioned.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Print servers are often exposed and trusted internally, so restrict internet access to PaperCut now. It is also a concrete case of AI-assisted exploit chaining against real software.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"&gt;BleepingComputer&lt;/a&gt; · &lt;a href="https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/microsoft-finds-artex-hackers/"&gt;Microsoft says ARTEX attackers used AI agents to export 19.25 million financial records in nine minutes (vendor research)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 24, 16:30&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Microsoft found attackers using the ARTEX AI framework stole financial and identity data and left some of it on a publicly accessible server. An attacker-generated task summary described exporting about 19.25 million records from six production database tables in nine minutes. Microsoft confirmed the types of data taken, but the record count comes from the attacker's own summary.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows how fast AI-driven data theft can be once an attacker is inside, which compresses detection and response windows.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/microsoft-finds-artex-hackers/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"&gt;ScyllaDB Cloud breach exposes customer data and source code&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 24, 13:19&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB's development, CI/CD and production environments. SecurityWeek reports customer data and source code were exposed. The excerpt does not give the number of customers affected.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Access to CI/CD and production at a database vendor is a supply-chain risk, so ScyllaDB Cloud customers should rotate secrets and watch for vendor guidance.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"&gt;Card-skimming loaders found on 300+ payment pages in eight countries, including tax and Social Security portals&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 24, 15:09&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Guardio Labs says the card stealer found last month on dozens of US newspaper checkout pages is one deployment in a much larger operation. It spans more than 300 payment pages in eight countries, including portals for parking fines and utilities as well as tax and Social Security services. Two sources cover it. This follows the earlier DigiCert and Barnes &amp;amp; Noble skimming reports.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Web skimming is hitting government and utility payment flows during the holiday season, so audit third-party scripts on checkout pages.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking"&gt;Pentagon turns to private sector to bolster offensive cyber capabilities&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 24, 16:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The Record reports the Pentagon is bringing in private companies to expand its offensive hacking capacity. It describes the move as another shift by the Trump administration away from the more restrained approach of previous administrations, which feared geopolitical blowback and escalation. The excerpt gives no contract details.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A policy shift toward outsourced offensive operations could raise escalation risk and change the threat landscape for private-sector targets.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking"&gt;The Record&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/hackers-turn-github-repositories-into-malware-traps/"&gt;GitHub repos turned into malware traps; malicious pyxcp versions on PyPI&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 24, 15:32&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Attackers planted Windows executables in GitHub release downloads and targeted developer secrets stored in GitHub Actions. The activity also reached PyPI, where two malicious versions of pyxcp, a package used with automotive and embedded control units, were published on December 9. The excerpt does not give the number of victims.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Developer secrets and package registries remain a favored supply-chain entry point, so check pinned dependencies and Actions secrets exposure.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/hackers-turn-github-repositories-into-malware-traps/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"&gt;Unredacted filing shows Meta staff knew its AI answers could 'drive traffic away from publishers'&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 24, 14:08&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;An unredacted filing in Entrepreneur magazine's copyright suit against Meta quotes employees discussing the risk their AI models posed to the sites they were trained on. One said 'we're benefitting from their content without sharing the benefits($$)'. Another wrote 'Value to users is in opposition to value to publishers.' The quotes were analyzed by Jason Kint, and the allegations are Entrepreneur's.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Internal admissions like these can strengthen publisher copyright claims and shape liability for AI training and answer products.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"&gt;The Verge&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk"&gt;As AI finds more flaws, insurers debate whether breaches will follow&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 24, 15:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Dark Reading reports a consensus that AI has driven up the number of reported vulnerabilities. Insurers disagree on whether that will translate into more breaches and claims.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Cyber-insurance pricing and underwriting terms could shift if AI-driven discovery changes loss expectations.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk"&gt;Dark Reading&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"&gt;Things to-do app now works with ChatGPT and Claude&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 24, 16:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Users can ask their preferred AI assistant to create to-dos, organize projects and manage schedules in the Things app. TechCrunch's excerpt does not describe the integration mechanism or permissions.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is another sign of AI assistants gaining write access to everyday productivity tools, which widens the agent attack surface.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"&gt;Dutch court bans Meta smart-glasses sales on GDPR grounds, with a Jan 18 deadline&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 24, 13:34&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A Dutch court found Meta failed to put safeguards in place to protect the privacy of other people and violated GDPR when processing footage from the cameras. Meta must stop selling the glasses in the Netherlands. It must also stop processing recordings of Dutch residents or using them to train AI models. It has until January 18 to comply, or faces penalties of €100,000 per day up to €10 million. This adds the legal grounds and penalties to the earlier report.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The order reaches AI training data from wearables, which is a precedent for hardware makers selling in Europe.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"&gt;The Verge&lt;/a&gt; · &lt;a href="https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/os-platforms/2026/12/24/microsoft-gives-admins-some-festive-cheer-with-a-long-awaited-office-sign-in-fix/5318379"&gt;Microsoft ships a long-awaited Office sign-in fix for admins&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 24, 14:18&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The Register reports Microsoft has released a fix for a long-running Office sign-in problem that has frustrated administrators. The excerpt gives no technical details, and The Register's tagline urges testing before production deployment.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;If your estate is affected by Office sign-in failures, stage the fix before rolling it out.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/os-platforms/2026/12/24/microsoft-gives-admins-some-festive-cheer-with-a-long-awaited-office-sign-in-fix/5318379"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873"&gt;Oracle ends support for all Solaris versions except 11.4 from January&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 24, 13:39&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Solaris 11.4 becomes the only version to receive updates as of January, and Oracle is close to delivering its 100th set of fixes. The Register frames this as Solaris moving closer to a final sunset.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Any remaining Solaris systems on older releases lose patching in days, so plan migrations or upgrades.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"&gt;Arm Hackintosh runs with a Metal driver for AMD RDNA3 GPUs&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 24, 16:42&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Jeff Geerling's post describes an Arm Hackintosh (System76 Thelio Astra) with a Metal driver for AMD RDNA3 GPUs. The Hacker News thread has 326 points and 151 comments. The excerpt gives no benchmark detail.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a notable hobbyist hardware milestone for Arm and GPU compatibility, drawing strong developer interest.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"&gt;Jeff Geerling (via Hacker News)&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=51039008"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html"&gt;Super Micro pulls Nvidia into probes of $2.5 billion in servers and restricted chips sold to Chinese buyers&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 24, 13:27&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;The NYT reports Super Micro, long Nvidia's close ally, has become a back door for Chinese chip smuggling. It has become a liability for Nvidia as investigators examine about $2.5 billion in sales of servers and restricted chips to Chinese buyers.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Export-control enforcement is reaching key AI hardware partners, which threatens supply chains and the stock of the biggest names.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html"&gt;Singapore to bring criminal charges against Megaspeed in Nvidia chip scandal&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 24, 17:45&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Singapore plans criminal charges against Megaspeed, the data center company at the center of a scandal involving Nvidia. American authorities are also investigating it over suspected chip smuggling.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This is a first criminal enforcement step in the chip-diversion story, and it raises compliance pressure on data center buyers of restricted GPUs.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"&gt;Roblox to pay $75M to settle Texas child-safety lawsuit&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 24, 16:40&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Under the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content and other online harms. TechCrunch's excerpt does not list the specific measures.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;A large state settlement with mandated safety changes sets a benchmark for platform child-safety liability.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"&gt;TechCrunch&lt;/a&gt;&lt;br&gt;
 &lt;/p&gt;</content>
   </entry>
 </feed>
