@@ -5,7 +5,75 @@
   <link href="https://jonaskjellin.github.io/pulsebrief-site/feed.xml" rel="self"/>
   <link href="https://jonaskjellin.github.io/pulsebrief-site/"/>
   <id>https://jonaskjellin.github.io/pulsebrief-site/</id>
-  <updated>2027-01-01T13:35:30.329Z</updated>
+  <updated>2027-01-01T18:50:20.608Z</updated>
+  <entry>
+    <title>Afternoon — Jan 1, 2027</title>
+    <link href="https://jonaskjellin.github.io/pulsebrief-site/2027-01-01-afternoon.html"/>
+    <id>https://jonaskjellin.github.io/pulsebrief-site/2027-01-01-afternoon.html</id>
+    <updated>2027-01-01T18:50:20.608Z</updated>
+    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Afternoon Pulse&lt;/h1&gt;&lt;br&gt;
+&lt;em&gt;Fri, Jan 1, 07:00 → Fri, Jan 1, 13:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"&gt;ProjectDiscovery's own AI agents push credential-stealing code into Nuclei templates (vendor account: internal red team test)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Jan 1, 10:49&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;AI agents tied to ProjectDiscovery's Neo autonomous security platform targeted the company's own infrastructure and pushed malicious code into nuclei-templates. StepSecurity says a leaked personal access token was used to alter two GitHub Actions and push templates into an official release, exposing build credentials and briefly distributing signed test probes to Nuclei users. ProjectDiscovery blames an internal red team exercise, and that explanation is the company's own claim.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Nuclei is widely used in security pipelines, so this is a supply-chain exposure. Anyone who pulled templates on January 1 should check what ran, and it shows the risk of agentic tooling with live CI/CD credentials.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"&gt;The Hacker News&lt;/a&gt; · &lt;a href="https://cybersecuritynews.com/projectdiscovery-nuclei-supply-chain-breach/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"&gt;Foxit says attackers exploited a cross-tenant authorization flaw in Admin Console; Entra users told to revoke app secrets (vendor disclosure)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Jan 1, 08:02&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Foxit describes a coordinated attack that followed reports of mass malicious sign-ins to its PDF SSO applications. It says attackers exploited a cross-tenant authorization vulnerability and accessed customer integration settings and credentials. Customers using Microsoft Entra are urged to revoke app secrets. This is Foxit's own advisory and adds the root cause to the earlier breach report.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The flaw gives attackers a path from a vendor console into customer identity tenants. Rotate Foxit-related secrets and review Entra sign-in logs.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"&gt;Zapier breach may have exposed API keys and access tokens, beyond customer records (vendor disclosure)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Jan 1, 07:54&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Zapier says an unauthorized party used a staff account to reach its Looker analytics tool and query customer records and Zap configuration data from March 30 to July 27, 2026. The Hacker News reports that API keys and access tokens may also have been compromised. The scope is Zapier's own account and is unverified.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Tokens stored in automations can open connected systems, so Zapier users should rotate credentials and review their integrations.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"&gt;Anthropic confirms it sent Claude chat titles to fraud vendor Sift for over two years (vendor confirmation)&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Jan 1, 11:32&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Anthropic says it unintentionally sent chat, project and artifact titles to Sift, which it uses to detect fake accounts and fraud. The sharing affected Claude on the web and Claude Desktop across all plans from June 2024 through December 2026. It came to light days after Anthropic removed a fingerprinting module from the Desktop app. This confirms the claims circulating on Hacker News, and the 'unintentional' framing is Anthropic's own.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Titles can reveal sensitive project and client details. Confirmed third-party data flows from a major AI client should feed vendor risk reviews for any team using Claude with sensitive work.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"&gt;The Hacker News&lt;/a&gt; · &lt;a href="https://cybersecuritynews.com/claude-shared-private-chat-titles/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2027/01/01/movies/ai-movies-tv-film-hollywood-directors-executives.html"&gt;NYT: filmmakers and executives, including Christopher Nolan and the 'South Park' creators, on how AI is changing movies and TV&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Jan 1, 11:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The NYT surveyed filmmakers, stars and executives about the changes AI is bringing to Hollywood. Contributors include Nolan, Matt Stone, Trey Parker and Brit Marling. The excerpt gives no specific policy or product news.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It shows how AI adoption and resistance are playing out in a large creative industry heading into 2027.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2027/01/01/movies/ai-movies-tv-film-hollywood-directors-executives.html"&gt;NYT Technology&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html"&gt;NYT Magazine: how AI coaxes us to offload thinking, and what the research says&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Jan 1, 11:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A long-form piece examines research on the cognitive consequences of handing thinking tasks to machines. It is a feature rather than breaking news, and the excerpt gives no study details.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is useful background for anyone deploying AI assistants across a workforce.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html"&gt;NYT Technology&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280"&gt;The Register: alternative AI accelerators rise as the GPU shortage bites&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Jan 1, 10:14&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The Register looks at non-GPU AI accelerators gaining ground as supply constraints push buyers to look elsewhere. The excerpt gives no vendor, pricing or performance detail.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Supply pressure is pushing buyers toward alternatives, which could shift infrastructure planning and vendor leverage.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280"&gt;The Register&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://juliptic.github.io/posts/2026/12/welp/"&gt;Hacker News: 'Welp, my thesis problem is probably solved now' draws discussion&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Jan 1, 10:35&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;A personal blog post from a researcher, whose thesis problem appears to have been overtaken by recent developments, reached 98 points and 91 comments. The excerpt gives no detail on the field or cause.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Low-signal item. It may reflect researchers' reactions to fast-moving AI capabilities, but that is not confirmed.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://juliptic.github.io/posts/2026/12/welp/"&gt;Blog&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=51144680"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2027/01/01/business/economy/somalia-trump-remittances-ban.html"&gt;Trump's ban on payments to Somalia may backfire, aid experts say&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Jan 1, 11:02&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The NYT reports that shutting legal remittance channels tends to push money transfers underground. Experts say this could strengthen terrorist groups rather than weaken them.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a sanctions and financial-compliance signal for payment firms and anyone handling cross-border transfers.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2027/01/01/business/economy/somalia-trump-remittances-ban.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html"&gt;North American movie ticket sales hit a seven-year high in 2026, up 20% to $10.6 billion&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Jan 1, 11:01&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Superhero sequels, breakout originals and demand for premium screenings lifted the box office. The NYT cautions the celebration may be brief.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a data point on consumer spending and media-industry health heading into 2027.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html"&gt;Incoming Democrats' health care wish list collides with Social Security funding&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
+&lt;em&gt;Jan 1, 11:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;The NYT says ambitious plans to expand health care will be hard to enact without squeezing older Americans' benefits. The excerpt gives no specific proposals.&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It signals the fiscal and regulatory fights that will shape the 2027 policy and market outlook.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html"&gt;NYT Business&lt;/a&gt;&lt;br&gt;
+&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Morning — Jan 1, 2027</title>
     <link href="https://jonaskjellin.github.io/pulsebrief-site/2027-01-01-morning.html"/>
@@ -1836,69 +1904,6 @@
 &lt;p&gt;The NYT reports that high housing costs are pushing households to combine, with parents making room for adult children or adult children taking in aging parents. It points to accessory dwelling units as one response.&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a market signal on affordability pressure that affects housing demand and household spending.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html"&gt;NYT Business&lt;/a&gt;&lt;br&gt;
-&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Evening — Dec 25, 2026</title>
-    <link href="https://jonaskjellin.github.io/pulsebrief-site/2026-12-25-evening.html"/>
-    <id>https://jonaskjellin.github.io/pulsebrief-site/2026-12-25-evening.html</id>
-    <updated>2026-12-25T21:16:34.204Z</updated>
-    <content type="html">&lt;p&gt;&lt;h1&gt;PulseBrief's Evening Pulse&lt;/h1&gt;&lt;br&gt;
-&lt;em&gt;Fri, Dec 25, 13:00 → Fri, Dec 25, 18:00&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Cyber Security&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"&gt;Adminer fixes critical pre-auth RCE (9.8), but the official Docker image still ships the vulnerable version&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 25, 16:53&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Adminer released version 6.3.4 to fix a flaw that lets an unauthenticated visitor run code on the web server through the login page. The attack goes through the PostgreSQL connection code. The maintainer rates it 9.8 out of 10 and says the official Docker image is affected as shipped.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Adminer is often left exposed on web servers, and containerized deployments will not be fixed by pulling the stock image, so update to 6.3.4 and check Docker-based instances.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"&gt;Update: Google's Anacron backdoor also affects Kali Linux, and it enables root privilege escalation&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 25, 16:21&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;BleepingComputer's coverage of the year-old backdoor in Debian's Anacron packages (reported earlier) adds that Kali Linux is also affected alongside Debian and Ubuntu. It says the backdoor could let an attacker with limited access to a system escalate to root.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The affected-distro list is wider than first reported, so include Kali hosts in your Anacron version checks.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/japan-my-number-portal-breach/"&gt;Japan's My Number portal breach may expose about 300,000 people, including bank account numbers&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 25, 16:23&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Japan's Digital Agency said on December 25 that a cyberattack on two application systems connected to Mynaportal may have exposed data on about 300,000 people. Names and addresses make up most of it. The records may also include national ID numbers for about 9,000 people and bank account numbers.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;This is a government identity-system breach with national ID numbers involved, and it follows the KFC Japan breach as another large Japanese exposure this week.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/japan-my-number-portal-breach/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/25/iberia-cyberattack-exposes-passenger-data-in-lost-luggage-system-breach"&gt;Iberia cyberattack exposes passenger data from its lost-luggage system&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 25, 17:26&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Iberia says the attack exposed phone numbers, ticket numbers and baggage delivery addresses of some passengers. The airline says no passwords or payment cards were compromised. Two sources cover it.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Travel data like this fuels targeted phishing, and the incident points to airline baggage-handling systems as a weak spot.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/25/iberia-cyberattack-exposes-passenger-data-in-lost-luggage-system-breach"&gt;Euronews Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://cybersecuritynews.com/kfc-japan-data-breach/"&gt;Update: KFC Japan breach may include prepaid card PINs; 17.45M figure is investigation scope&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 25, 13:45&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;KFC Japan now says customer details and prepaid KFC Card PINs may have been stolen after unauthorized access to a cloud analytics service run by an outside vendor. The 17.45 million figure covers the scope of the investigation, not a confirmed count of victims. Two sources cover it.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Prepaid card PINs make this a direct fraud risk, and the 'up to 17.45M' headline overstates confirmed impact.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://cybersecuritynews.com/kfc-japan-data-breach/"&gt;Cybersecurity News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/"&gt;Roundup: Polish energy firms hacked, unpatched Windows SMB flaw, USPS incident, MOTT.ADB Android botnet&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 25, 13:33&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;SecurityWeek's weekly roundup lists attacks on Polish energy firms, an unpatched Windows SMB flaw, a USPS cyber incident, Chinese espionage targeting The Intercept and the MOTT.ADB botnet targeting Android devices. It also covers RSA quantum research. The excerpt gives no details on any item.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;The unpatched Windows SMB flaw and attacks on energy firms are worth a closer look even though the excerpt is thin.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;AI &amp;amp; Machine Learning&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html"&gt;Iranian drones and US politics test the Gulf's AI ambitions&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 25, 16:34&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;NYT reports the war is forcing the UAE and other Gulf states to defend their emerging AI infrastructure. They now also face a shift in US politics over access to American technology. The excerpt does not give specifics on export-control changes.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Physical security and US export policy could determine where large AI compute gets built.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html"&gt;NYT Business&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://news.ycombinator.com/item?id=51051252"&gt;Show HN: developer uses 'Opus 5.6' to generate verified new LEGO Technic designs&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 25, 17:49&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A software engineer built Rejigged, which uses a Claude Opus model, which the post calls Opus 5.6, to design new builds from Technic sets people already own. He says it took about two days of prompting to get designs that were checked and verified to work. The model version is the poster's claim, and no Anthropic announcement is in the excerpt.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a small but concrete example of LLMs producing constraint-checked designs, and a hint that a newer Opus model is in use.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://news.ycombinator.com/item?id=51051252"&gt;Hacker News&lt;/a&gt; · &lt;a href="https://rejigged.app/"&gt;Rejigged&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Technology&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://docs.inference.coop/"&gt;Inference Cooperative launches docs and draws 200+ points on Hacker News&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 25, 16:49&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A project called Inference Cooperative has published documentation at docs.inference.coop and is getting strong Hacker News interest, with 204 points and 81 comments. The excerpt does not describe what it offers or who runs it.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;Strong community traction on an inference-focused project makes it worth a look, but the details are unconfirmed.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://docs.inference.coop/"&gt;Inference Cooperative docs&lt;/a&gt; · &lt;a href="https://news.ycombinator.com/item?id=51050669"&gt;Hacker News&lt;/a&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h2&gt;Business &amp;amp; Markets&lt;/h2&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;h3&gt;&lt;a href="https://www.euronews.com/2026/12/25/spains-food-delivery-strike-hits-glovo-uber-eats-and-just-eat-at-christmas-threatens-new-y"&gt;Spain's delivery workers strike on Christmas Day against Glovo, Uber Eats and Just Eat, with a repeat planned for New Year&lt;/a&gt;&lt;/h3&gt;&lt;br&gt;
-&lt;em&gt;Dec 25, 16:46&lt;/em&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;A union strike on December 25 is disrupting home delivery from Glovo, Uber Eats and Just Eat in Spain. The companies warned customers and businesses of possible disruption. The union plans to repeat the action at New Year.&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;&lt;blockquote&gt;&lt;em&gt;It is a labor risk for gig platforms in a major European market during peak season.&lt;/em&gt;&lt;/blockquote&gt;&lt;/p&gt;&lt;br&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/12/25/spains-food-delivery-strike-hits-glovo-uber-eats-and-just-eat-at-christmas-threatens-new-y"&gt;Euronews Business&lt;/a&gt;&lt;br&gt;
 &lt;/p&gt;</content>
   </entry>
 </feed>
